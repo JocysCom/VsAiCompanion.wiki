@@ -1,10 +1,10 @@
 ### Introduction
 
-We're at a time where mastering how to interact with AI is one of the keys to unlocking its full potential.
+We're living in a time where knowing how to effectively interact with AI is crucial to harnessing its full potential.
 
-- Ask right questions
-- Provide right hints
-- Supply right data
+1. Ask the right questions.
+2. Give the right hints.
+3. Provide the right data.
 
 ### Practical AI mastering tips
 
@@ -32,3 +32,10 @@ Solution: Supply AI with examples of well-documented company code from previous 
    "Refer to these examples of clean and well-documented code for crafting your solution:"
    - Repository Link: https://company.com/solution/repo/clean-code-examples
    - Local Directory: C:\Projects\Company\clean-code-examples
+
+Problem: AI generates code suggestions that do not match the current code.
+Solution: Provide AI with multiple relevant files.
+   - Hint AI in VS Extension: "Analyse all open documents."
+   - Hint AI in Application: "Analyse all of these files:"
+     - UI: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml
+     - Code: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml.cs
