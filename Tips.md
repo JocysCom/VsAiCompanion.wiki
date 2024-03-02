@@ -1,5 +1,3 @@
-### Introduction
-
 We're living in a time where knowing how to effectively interact with AI is crucial to harnessing its full potential.
 
 1. Ask the right questions.
