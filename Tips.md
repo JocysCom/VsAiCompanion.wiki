@@ -41,3 +41,29 @@ We're living in a time where knowing how to effectively interact with AI is cruc
    - Hint AI in Application: "Analyze all of these files:"
      - UI: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml
      - Code: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml.cs
+
+**Problem**: The AI generates generic and self-explanatory code comments.
+**Solution**: To improve the quality of comments, follow these steps:
+
+1. Enable the `GetSelection` and `GetOpenDocuments` functions on the `[Plugins]\[VisualStudio]` tab in Visual Studio.
+2. Open the relevant files in Visual Studio.
+3. Select the code block that you want to comment.
+4. Paste the prompt below and click the "Send" button.
+
+```text
+Task 1:
+
+   Get current selection. Get open documents.
+
+Task 2:
+
+   a) Analyze the selected code block within the open documents.
+
+   b) Determine the business context of the code.
+
+   c) Comment directly on the selected code block, focusing on the underlying business logic and its interactions with other system components. Ensure comments are insightful, avoiding the explanation of self-evident technical details. Comments must be clear, succinct, and free of superfluous technical terms.
+
+   d) Output the updated selection with the newly added comments.
+```
+
+Note: This request may slow down the response time of the AI and incur higher costs, depending on the size of the relevant files
