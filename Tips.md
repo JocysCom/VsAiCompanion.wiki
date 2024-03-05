@@ -42,7 +42,7 @@ We're living in a time where knowing how to effectively interact with AI is cruc
      - UI: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml
      - Code: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml.cs
 
-**Problem**: The AI generates generic and self-explanatory code comments.
+**Problem**: The AI generates generic and self-explanatory code comments.<br/>
 **Solution**: To improve the quality of comments, follow these steps:
 
 1. Enable the `GetSelection` and `GetOpenDocuments` functions on the `[Plugins]\[VisualStudio]` tab in Visual Studio.
