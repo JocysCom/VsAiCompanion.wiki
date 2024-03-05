@@ -3,7 +3,7 @@ We're living in a time where knowing how to effectively interact with AI is cruc
 1. Ask the right questions.
 2. Give the right hints.
 3. Provide the right data.
-4. Provide the right access.
+4. Provide the right tools.
 
 ### Practical AI mastering tips
 
