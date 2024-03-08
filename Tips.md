@@ -71,5 +71,5 @@ Note: This request may slow down the response time of the AI and incur higher co
 
 ### GPT-4 Issues
 
-**Problem**: The AI only processes the beginning of the file when the input context is large.
+**Problem**: The AI only processes the beginning of the file when the input context is large.<br />
 **Solution**: Hint AI, "Analyze the entire file until the end."
