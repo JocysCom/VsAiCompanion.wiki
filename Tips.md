@@ -68,3 +68,8 @@ Task 2:
 ```
 
 Note: This request may slow down the response time of the AI and incur higher costs, depending on the size of the relevant files
+
+### GPT-4 Issues
+
+**Problem**: The AI only processes the beginning of the file when the input context is large.
+**Solution**: Hint AI, "Analyze the entire file until the end."
