@@ -12,6 +12,8 @@ In the realm of application development, artificial intelligence (AI) is increas
 
 The application provides AI with varied access levels, from zero permissions to having the same full permissions that a human user has.
 
+<img alt="Manage access risk level" src="/JocysCom/VsAiCompanion/wiki/Home/ai_companion_access_risk_level.png">
+
 ## Risk Level
 
 The `Risk Level` categorizes the types of access and capabilities AI can have:
