@@ -1,4 +1,4 @@
-# AI Access and Execution Levels in Applications
+# AI Access and Execution Levels
 
 The modern landscape of application development increasingly integrates artificial intelligence (AI) not merely as an external consultant but as an integral component with the capability to perform tasks akin to a human user. This paradigm shift necessitates the development of systems that can meticulously define and manage the access levels of AI within applications. It is crucial that only trusted and vetted AI is employed given the range of permissions from no access to full user-equivalent access. The system designed for these applications ensures that the AI can operate safely and effectively, from reading internal data to executing operations previously reserved for human operators.
 
