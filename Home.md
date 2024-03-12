@@ -1,10 +1,12 @@
 # Concept
 
-This application is built on the idea that Artificial Intelligence (AI) should be treated like a team member rather than just a simple tool. This perspective demands that security measures focus on the AI itself, not just the application it's part of. Imagine hiring a person to operate a piece of heavy machinery: you evaluate and trust the operator, not just the machinery. The same principle applies to AI.
+This application is built on the idea that Artificial Intelligence (AI) should be viewed like a crew member rather than just a simple tool. It is because the power of AI lies not only in telling or consulting but in actually doing and achieving. This perspective demands that security measures focus on the AI itself, not just the application it's part of. Imagine hiring a person to operate a piece of heavy machinery: you evaluate and trust the operator, not just the machinery. The same principle applies to AI.
 
 ## AI Access and Execution Levels 
 
-In the realm of application development, artificial intelligence (AI) is increasingly being integrated not just as a tool but as an essential component that can perform tasks much like a human does. It's essential to use only AI that has been thoroughly checked and trusted, especially since it might have various permissions, from none to having full access similar to a human user.
+In the realm of application development, artificial intelligence (AI) is increasingly integrated not just as a tool but as an essential component capable of performing tasks similar to a human. It's crucial to use AI that has been thoroughly verified and trusted, especially since it might have varying permissions, ranging from restricted to full access akin to a human user.
+
+<i>Modern robots operated by AI are no longer science fiction. These robots have access to capabilities similar to humans, so security concepts must be tailored to be the same as for intelligent, autonomous beings such as humans.</i>
 
 <img alt="Sci-Fi: Star Trek: Data and Jean Luc Picard" src="/JocysCom/VsAiCompanion/wiki/Home/star_trek_data_and_jean_luc_picard.jpg" width="256" height="144"> <img alt="Sci-Fi: The Orville: Issac and captain Ed Mercer" src="/JocysCom/VsAiCompanion/wiki/Home/orville_issac_and_captain_ed_mercer.jpg" width="256" height="144"> <img alt="Real Life: Elon Musk as Tesla Optimus" src="/JocysCom/VsAiCompanion/wiki/Home/real_life_elon_musk_and_tesla_robot.jpg" width="256" height="144">
 
