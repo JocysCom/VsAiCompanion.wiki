@@ -4,6 +4,8 @@
 
 Open \[Fine-Tuning\] tab and click on \[Add New\] button:
 
+<img alt="Add new Fine-Tuning" src="Feature---Fine-Tuning/image001.jpg" width="173" height="60">
+
 ![](Feature---Fine-Tuning/image001.jpg){width="173" height="60"}
 
 Type the fine-tuning name, for example, the company name \"Doughnut
