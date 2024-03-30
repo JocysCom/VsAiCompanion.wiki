@@ -1,0 +1,1 @@
+Embeddings allow to search for content based on its meaning. AI can utilize embeddings to find relevant information and files.
