@@ -8,7 +8,7 @@ In the realm of application development, artificial intelligence (AI) is increas
 
 <i>Modern robots operated by AI are no longer science fiction. These robots have access to capabilities similar to humans, so security concepts must be tailored to be the same as for intelligent, autonomous beings such as humans.</i>
 
-<img alt="Sci-Fi: Star Trek: Data and Jean Luc Picard" src="/JocysCom/VsAiCompanion/wiki/Home/star_trek_data_and_jean_luc_picard.jpg" width="256" height="144"> <img alt="Sci-Fi: The Orville: Issac and captain Ed Mercer" src="/JocysCom/VsAiCompanion/wiki/Home/orville_issac_and_captain_ed_mercer.jpg" width="256" height="144"> <img alt="Real Life: Elon Musk as Tesla Optimus" src="/JocysCom/VsAiCompanion/wiki/Home/real_life_elon_musk_and_tesla_robot.jpg" width="256" height="144">
+<img alt="Sci-Fi: Star Trek: Data and Jean Luc Picard" src="../Home/star_trek_data_and_jean_luc_picard.jpg" width="256" height="144"> <img alt="Sci-Fi: The Orville: Issac and captain Ed Mercer" src="/JocysCom/VsAiCompanion/wiki/Home/orville_issac_and_captain_ed_mercer.jpg" width="256" height="144"> <img alt="Real Life: Elon Musk as Tesla Optimus" src="/JocysCom/VsAiCompanion/wiki/Home/real_life_elon_musk_and_tesla_robot.jpg" width="256" height="144">
 
 ### Overview
 
