@@ -20,7 +20,7 @@ Applications can store embedding data in two types of databases:
 
 To create an Embeddings Database, go to the [Embeddings] tab.
 
-<img alt="Add new Embeddings" src="Feature-‐-Embeddings/Embeddings.png" width="510" height="330">
+<img alt="Add new Embeddings" src="Feature---Embeddings/Embeddings.png" width="510" height="330">
 
 1. Click the [+] button in the list to create a new Embeddings Item.
 2. Rename the new item.
