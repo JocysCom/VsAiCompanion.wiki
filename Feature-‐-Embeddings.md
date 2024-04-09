@@ -41,7 +41,7 @@ Testing:
 
 To create a chat with an embeddings database, follow these steps:
 
-<img alt="Add new Embeddings" src="Feature-‐-Embeddings/Embeddings_Tasks.png" width="510" height="330">
+<img alt="Add new Embeddings" src="Feature---Embeddings/Embeddings_Tasks.png" width="510" height="330">
 
 1. Go to the [Tasks] tab.
 2. Click on the [Chat] button or click the [+] button in the list to create a new task item.
