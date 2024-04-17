@@ -13,6 +13,9 @@ We're living in a time where knowing how to effectively interact with AI is cruc
 **Problem**: AI stumbles on multi-layered tasks requiring decomposition into manageable steps.<br/>
 **Solution**: Hint AI, "Please break down this problem into a series of step-by-step actions."
 
+**Problem**: Initial AI-generated responses may sometimes lack depth, precision, or full alignment with user expectations.<br/>
+**Solution**: Use this prompt after the first answer: "Revise and improve your response to the prompt."
+
 **Problem**: AI lacks understanding of the project's core or file system layout.<br/>
 **Solution**: Create WIKI page with project overview, its structure, and aims. Hint AI:
 
