@@ -46,6 +46,13 @@ We're living in a time where knowing how to effectively interact with AI is cruc
      - UI: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml
      - Code: C:\Projects\Company\Solution\Project\Controls\MyUserControl.xaml.cs
 
+### GPT-4 Issues
+
+**Problem**: The AI only processes the beginning of the file when the input context is large.<br />
+**Solution**: Hint AI, "Analyze the entire file until the end."
+
+### Visual Studio
+
 **Problem**: The AI generates generic and self-explanatory code comments.<br/>
 **Solution**: To improve the quality of comments, follow these steps:
 
@@ -71,8 +78,3 @@ Task 2:
 ```
 
 Note: This request may slow down the response time of the AI and incur higher costs, depending on the size of the relevant files
-
-### GPT-4 Issues
-
-**Problem**: The AI only processes the beginning of the file when the input context is large.<br />
-**Solution**: Hint AI, "Analyze the entire file until the end."
