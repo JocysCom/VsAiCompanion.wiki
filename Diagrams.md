@@ -5,7 +5,7 @@ APP
 │    USER (UI)
 │◄── prompt text
 │
-│    EMBEDDING API (HTTPS)
+│    EMBEDDING API (HTTPS, TEXT-EMBEDDING-ADA-002)
 ├──► prompt text
 │◄── prompt vectors
 │
@@ -13,7 +13,7 @@ APP
 ├──► prompt vectors
 │◄── relevant documents
 │
-│    CHAT API (HTTPS)
+│    CHAT API (HTTPS, GPT-4)
 ├──► prompt text + relevant documents
 │◄── function calls 
 │
@@ -22,7 +22,7 @@ APP
 ├──► function calls
 │◄── function results
 │
-│    CHAT API (HTTPS)
+│    CHAT API (HTTPS, GPT-4)
 ├──► prompt text + relevant documents + function results
 │◄── prompt results or if more function calls, GOTO FC
 │
