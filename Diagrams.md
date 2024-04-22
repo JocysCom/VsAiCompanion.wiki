@@ -7,7 +7,7 @@ APP
 │    USER (UI)
 │◄── prompt text
 │
-│    EMBEDDING API (TEXT-EMBEDDING-ADA-002, HTTPS TCP 443)
+│    EMBEDDING API (TEXT-EMBEDDING-ADA-002, HTTPS, TCP 443)
 ├──► prompt text
 │◄── prompt vectors
 │
@@ -15,7 +15,7 @@ APP
 ├──► prompt vectors
 │◄── relevant documents
 │
-│    CHAT API (GPT-4, HTTPS TCP 443)
+│    CHAT API (GPT-4, HTTPS, TCP 443)
 ├──► chat history: prompt text + relevant documents
 │◄── function calls 
 │
@@ -24,7 +24,7 @@ APP
 ├──► function calls
 │◄── function results
 │
-│    CHAT API (GPT-4, HTTPS TCP 443)
+│    CHAT API (GPT-4, HTTPS, TCP 443)
 ├──► chat history: prompt text + relevant documents + function results
 │◄── prompt results or if more function calls, GOTO FC
 │
