@@ -1,5 +1,7 @@
 ### Communication
 
+Flow diagram, illustrating the communication process within a desktop AI application. It maps out the sequential interactions between the user interface (UI), the application (APP), various external APIs for embedding and chatting purposes, a database, and the operating system for executing function calls.
+
 ```
 APP
 │    USER (UI)
