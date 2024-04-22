@@ -12,7 +12,7 @@ AI COMPANION (C# APP)
 ├──► prompt text
 │◄── prompt vectors
 │
-│    EMBEDDING DATABASE (SQL, TCP 1433)
+│    EMBEDDING DATABASE (SQL, File or TCP 1433)
 ├──► prompt vectors
 │◄── relevant documents
 │
