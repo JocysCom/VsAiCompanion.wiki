@@ -16,7 +16,7 @@ APP
 │◄── relevant documents
 │
 │    CHAT API (HTTPS, GPT-4)
-├──► prompt text + relevant documents
+├──► chat history: prompt text + relevant documents
 │◄── function calls 
 │
 :FC
@@ -25,7 +25,7 @@ APP
 │◄── function results
 │
 │    CHAT API (HTTPS, GPT-4)
-├──► prompt text + relevant documents + function results
+├──► chat history: prompt text + relevant documents + function results
 │◄── prompt results or if more function calls, GOTO FC
 │
 │    USER (UI)
