@@ -1,5 +1,6 @@
 ### Communication
 
+```
 APP
 │    USER (UI)
 │◄── prompt text
@@ -27,4 +28,4 @@ APP
 │
 │    USER (UI)
 └──► prompt results
-
+```
