@@ -23,7 +23,7 @@ APP
 │◄── function results
 │
 │    CHAT API (HTTPS)
-├──► text + docs + function results
+├──► prompt text + relevant documents + function results
 │◄── prompt results or if more function calls, GOTO FC
 │
 │    USER (UI)
