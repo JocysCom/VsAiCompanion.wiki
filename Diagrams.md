@@ -20,7 +20,7 @@ APP
 │◄── function calls 
 │
 :FC
-│    EXECUTION (OS)
+│    EXECUTION (APP or OS)
 ├──► function calls
 │◄── function results
 │
