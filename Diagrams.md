@@ -30,4 +30,11 @@ Flow diagram, illustrating the communication process within a desktop AI applica
     │
     │    USER (UI)
     └──► prompt results
+
+- AI COMPANION - Intelligent assistance application
+- USER - End-user interface
+- EMBEDDING API - Translates words into numbers that represents meaning.
+- EMBEDDING DATABASE - Storage for embeddings
+- CHAT API - Conversational language model
+- EXECUTION - Command execution service
 ```
