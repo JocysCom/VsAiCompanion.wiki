@@ -10,10 +10,10 @@ Flow diagram, illustrating the communication process within a desktop AI applica
     │
     │    EMBEDDING API (TEXT-EMBEDDING-ADA-002, https://azure-openai-sandbox-001.openai.azure.com/)
     ├──► prompt text
-    │◄── prompt vectors
+    │◄── prompt embedding vectors
     │
     │    EMBEDDING DATABASE (SQL, File or tcp://10.0.230.4:1433)
-    ├──► prompt vectors
+    ├──► prompt embedding vectors
     │◄── relevant documents
     │
     │    CHAT API (GPT-4, HTTPS, https://azure-openai-sandbox-001.openai.azure.com/)
