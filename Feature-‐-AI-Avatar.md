@@ -17,6 +17,3 @@ Yes, you can start with a free version of the Azure Cognitive Services Speech se
 8. After the resource is deployed, go to it by clicking on **"Go to resource"**.
 9. Under the **Resource Management** section, click on **"Keys and Endpoint"**. Here, you'll find two keys provided; you can use either **Key 1** or **Key 2** in your applications.
 10. You will also see the **Endpoint** URL; the region is the part of this URL immediately following `https://`. For example, if your endpoint URL is `https://westus.api.cognitive.microsoft.com/`, then your service region is `westus`.
-
-### Checking Service Regions with C# (Current Limitation)
-As of my last update, performing a direct C# SDK call to list all available Azure Cognitive Services Speech service regions dynamically isn't straightforward. The regions are typically static, closely matching Azure's global regions but as mentioned, there isn't a dedicated method in the Cognitive Services Speech SDK for fetching this list programmatically.
