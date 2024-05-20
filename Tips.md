@@ -1,3 +1,13 @@
+# Table of Contents
+
+1. [How to Effectively Interact with AI](#how-to-effectively-interact-with-ai)
+2. [Practical AI Mastering Tips](#practical-ai-mastering-tips)
+3. [GPT-4 Issues](#gpt-4-issues)
+4. [Visual Studio](#visual-studio)
+5. [Top 5 Practical Tips to Avoid Being Replaced by AI](#top-5-practical-tips-to-avoid-being-replaced-by-ai)
+6. [How to Apply These Tips](#how-to-apply-these-tips)
+
+
 We're living in a time where knowing how to effectively interact with AI is crucial to harnessing its full potential.
 
 1. Ask the right questions.
