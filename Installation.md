@@ -19,6 +19,11 @@ Before installing the extension, ensure that you have the following prerequisite
 ## Confirming Installation
 To confirm that the installation was successful, you should see the VS AI Companion option in the **View** menu or a related toolbar icon depending on how the extension is integrated into the IDE.
 
+## User Settings
+
+User settings are stored in the `%APPDATA%\Jocys.com\VS AI Companion\` folder. For example:
+`C:\Users\MyUser\AppData\Roaming\Jocys.com\VS AI Companion\`
+
 ## Troubleshooting
 If you encounter any issues during the installation process, please consult the FAQs and Troubleshooting section of this wiki or contact support via the [GitHub Issue Tracker](https://github.com/JocysCom/VsAiCompanion/issues).
 
