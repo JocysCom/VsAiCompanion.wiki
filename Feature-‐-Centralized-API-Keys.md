@@ -1,4 +1,13 @@
-# Feature: Centralized API Keys
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Setup Azure AD / Entra ID](#setup-azure-ad--entra-id)
+  - [Step 1: Creating AI Administrators Group](#step-1-creating-ai-administrators-group)
+  - [Step 2: Granting Access to AI Administrators Group](#step-2-granting-access-to-ai-administrators-group)
+  - [Step 3: Creating the Azure Key Vault](#step-3-creating-the-azure-key-vault)
+  - [Step 4: Store Secrets in Key Vault](#step-4-store-secrets-in-key-vault)
+  - [Step 5: Creating AI Users Group](#step-5-creating-ai-users-group)
+  - [Step 6: Granting Access to AI Users Group](#step-6-granting-access-to-ai-users-group)
 
 This feature is available starting from version 1.11.06.
 
