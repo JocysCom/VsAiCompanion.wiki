@@ -8,9 +8,9 @@ This document provides a step-by-step guide on setting up centralized API keys i
 
 ## Setup Azure AD / Entra ID
 
-If you don't have the correct permissions to create a Key Vault or manage keys, secrets, and certificates, you can create an 'AI Administrators' group and assign the required roles and members to it.
-
 ### Step 1: Creating `AI Administrators` Group
+
+Optional step: If you don't have the correct permissions to create a Key Vault or manage keys, secrets, and certificates, you can create an 'AI Administrators' group and assign the required roles and members to it.
 
 1. **Navigate to Azure AD / Entra ID:**
    - Go to the Azure portal (https://portal.azure.com).
