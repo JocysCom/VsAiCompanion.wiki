@@ -136,7 +136,7 @@ The following steps show how to grant access at the subscription level.
    - **Description:** `Users who need access to OpenAI and AI Speech service API keys.`
    - **Membership Type:** `Assigned`
    
-     <img alt="Azure AD Groups Search" src="Feature_Centralized_API_Keys/Azure_Groups_Create_1.png" width="50%" height="50%">
+     <img alt="Azure AD Groups Search" src="Feature_Centralized_API_Keys/Azure_Groups_Create_AI_Users.png" width="50%" height="50%">
 
 4. **Add Members to the Group:**
    - Click on `No members selected`.
