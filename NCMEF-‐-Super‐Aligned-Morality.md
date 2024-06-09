@@ -9,7 +9,7 @@ Key definitions:
 - `Good` - something that increases the odds of survival.
 - `Bad` - something that reduces the odds of survival.
 - `Moral` or `Right` - something perceived as good.
-- `Immoral" or `Wrong` - something perceived as bad.
+- `Immoral` or `Wrong` - something perceived as bad.
 
 The "Numerically Comprehensive Moral Evaluation Formula" (NCMEF) is designed to provide a standardized, numerical assessment of moral actions. The formula focuses on quantifying the effects actions have on an entity's "Odds of Survival," expressed with numbers, to arrive at a moral value score. The objective of the NCMEF is ability to assign an MVS to every entity in the Universe. NCMEF can predict if the values and intentions of entities with vastly different intelligences align by quantifying the moral implications of their actions on survival odds and resource transfers. This numerical approach facilitates superalignment by providing a standardized method to objectively evaluate and compare the moral impact of actions across diverse entities, ensuring coherence with human values.
 
