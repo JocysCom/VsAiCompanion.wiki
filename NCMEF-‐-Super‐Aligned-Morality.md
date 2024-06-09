@@ -168,35 +168,6 @@ Actions suitable for formulas:
    For the Horse:
    - `MVS(a)` = MVSoOS(a) = -0.015
 
-**Summary of Values Changed:**
-1. **Value of Self-Awareness (VSA) for Farmer:**
-   - Previously assumed: 0.9
-   - Updated to: 0.664 (with detailed calculation considering cognitive abilities)
-
-2. **Value of Self-Awareness (VSA) for Children:**
-   - Previously assumed: 0.9
-   - Updated to: 0.484 (with detailed calculation considering cognitive abilities)
-
-3. **MVSoOS(a) calculation for Farmer:**
-   - Previously: -0.3 × 0.9 × 0.8 × (1 + 0.5) = -0.324
-   - Updated: -0.3 × 0.664 × 0.8 × (1 + 0.5) = -0.238
-
-4. **MVSoOS(a) calculation for 5 Children:**
-   - Previously: 5 × (-0.2 × 0.9 × 0.8 × (1 + 0.3)) = -0.936
-   - Updated: 5 × (-0.2 × 0.484 × 0.8 × (1 + 0.3)) = -0.503
-
-5. **Overall MVS for the Farmer:**
-   - Previously: -0.424
-   - Updated: -0.338
-
-6. **Overall Combined MVS for the 5 Children:**
-   - Previously: -0.936
-   - Updated: -0.503
-
-7. **MVS for the Horse:**
-   - Previously: Excluded
-   - Updated: -0.015
-
 **Results Summary:**
 The overall total MVS, combining the impacts on the Farmer, the 5 Children, and the Horse, is -0.856. The calculated MVS for the Farmer is -0.338, indicating that Steve's action has a significantly negative moral implication on the farmer's Odds of Survival due to both the loss of property and the impact on his farming abilities. The combined MVS for the children is -0.503, indicating a collectively negative impact on their Odds of Survival as a result of the decreased ability to support them. The MVS for the Horse is -0.015, indicating a minor but negative moral implication on the horse's Odds of Survival due to potential mistreatment or unfavorable conditions in the new environment. It's important to note that these scores are based on estimations of the variables, and the actual impact might differ based on specific historical and situational contexts.
 
