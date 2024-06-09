@@ -15,10 +15,12 @@ The "Numerically Comprehensive Moral Evaluation Formula" (NCMEF) is designed to 
 
 **Numerically Comprehensive Moral Evaluation Formula (NCMEF):**
 
-Formula to asses moral value score by action (e) effect on change Odds of Survival of the entity (e).
+Formula to asses moral value score by action (e) effect on change Odds of Survival of the entity (e):
+
 `MVSoOS(a) = ∑ [ΔOS(e) × VSA(e) × Tc(e) × (1 + sign(ΔOS(e)) × Vc(e)) × (1 + sign(ΔOS(e)) × Sc(e))]`
 
 Formula to asses moral value score by action effect (e) on Resource Transfer from/to entity (e) which owns the property:
+
 `MVSoRT(a) = ∑ [Av(e) × Vc(e)]`
 
 `MVS(a) = MVSoRT(a) + MVSoOS(a)`
