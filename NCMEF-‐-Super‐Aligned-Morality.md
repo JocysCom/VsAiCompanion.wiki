@@ -15,13 +15,15 @@ The "Numerically Comprehensive Moral Evaluation Formula" (NCMEF) is designed to 
 
 **Numerically Comprehensive Moral Evaluation Formula (NCMEF):**
 
-Formula to asses moral value score by action (e) effect on change Odds of Survival of the entity (e):
+Formula to assess moral value score by the effect of action (a) on the change in the Odds of Survival of the entity (e):
 
 `MVSoOS(a) = ∑ [ΔOS(e) × VSA(e) × Tc(e) × (1 + sign(ΔOS(e)) × Vc(e)) × (1 + sign(ΔOS(e)) × Sc(e))]`
 
-Formula to asses moral value score by action effect (e) on Resource Transfer from/to entity (e) which owns the property:
+Formula to assess moral value score by the effect of action (a) on the Resource Transfer from/to entity (e) that owns the property:
 
 `MVSoRT(a) = ∑ [Av(e) × Vc(e)]`
+
+Formula to assess the overall moral value score of action (a):
 
 `MVS(a) = MVSoRT(a) + MVSoOS(a)`
 
@@ -58,7 +60,7 @@ The value of self-awareness of the entity can be calculated by adding cognitive 
     - **Complex Problem-Solving:** Demonstrates problem-solving abilities that involve integrating knowledge from multiple domains and predicting outcomes over long periods (e.g., solving problems requiring an understanding of interactions between multiple complex systems, such as predicting and managing the evolution of multiple species over millennia). (Score: 0.125)
     - **Basic Simulation:** Ability to simulate and understand the logic and behavior of simpler life forms or systems (e.g., anticipating the movement of a simple organism). (Score: 0.1)
     - **Advanced Simulation:** Ability to simulate and understand the experiences, logic, and behavior of complex life forms similar to oneself, including empathy or relationships between entities (e.g., predicting social interactions, understanding emotional responses). (Score: 0.15)
-    - **Complex Multilife Simulation:** Ability to simulate and understand the experiences, logic, and behavior of multiple different life forms of varying complexities, including their physical experiences (e.g., simulating the interactions and life experiences of different life forms). (Score: 0.167)
+    - **Complex Simulation:** Ability to simulate and understand the experiences, logic, and behavior of multiple different life forms of varying complexities, including their physical experiences (e.g., simulating the interactions and life experiences of different life forms). (Score: 0.167)
     - **Basic Planning:** Capable of planning basic events and scenarios (e.g., planning daily activities). (Score: 0.05)
     - **Advanced Planning:** Capable of planning complex events and scenarios, including those involving other entities (e.g., organizing a project involving multiple people or steps). (Score: 0.1)
     - **Complex Planning:** Advanced planning involving prediction and integration of actions from multiple entities over extended periods (e.g., devising a multi-generational plan to terraform a planet, accounting for biological, geological, and atmospheric changes over centuries). (Score: 0.125)
