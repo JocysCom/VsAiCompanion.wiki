@@ -4,17 +4,13 @@ The embedding feature enables searching for content based on its meaning. AI can
 
 Applications can store embedding data in two types of databases:
 
-1. Microsoft SQL Server - An enterprise-grade database.<br />
-   https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+1. [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - an enterprise-grade database.<br />
+   [Microsoft SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) - for management and administration.<br />
    
-   Microsoft SQL Server Management Studio (SSMS) - For management and administration.<br />
-   https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms
 
-2. SQLite - The most widely used portable database engine globally.<br />
-   https://www.sqlite.org
+2. [SQLite](https://www.sqlite.org) - the most widely used portable database engine globally.<br />
+   [SQLite Studio](https://sqlitestudio.pl) - to browse and edit SQLite database files.<br />
    
-   To browse and edit SQLite database files, you can use SQLite Studio.<br />
-   https://sqlitestudio.pl
    
 ### Create AI Embeddings Database
 
