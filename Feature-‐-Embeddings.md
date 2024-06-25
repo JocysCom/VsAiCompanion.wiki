@@ -22,7 +22,7 @@ To create an Embeddings Database, go to the [Embeddings] tab.
 2. Rename the new item.
 3. Select an AI service.
 4. Select an AI embedding model.
-5. Browse to the folder containing the context data. Supported file types include plain text, Word documents, Excel, and PDF files.
+5. Browse to the folder containing the context data (text, Word or Excel documents, PDF files, etc.).
 6. Specify a unique Group Name for your data.
 7. Assign a unique Group flag to customize which data will be used for the specified group name.
 8. Click the [Process] button.
