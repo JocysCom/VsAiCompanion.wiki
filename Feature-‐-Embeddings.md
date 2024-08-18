@@ -14,19 +14,28 @@ Applications can store embedding data in two types of databases:
    
 ### Create AI Embeddings Database
 
+For example, let's say you want to import a folder with company documents into the AI database:
+
+- `{AppUserData}\FineTuning\CyberNet Solutions\Documents`
+   <img alt="Add new Embeddings" src="Feature_-_Embeddings/Embeddings_Source_Folder.png" width="162" height="142" />
+
+   Note: By default, the import will assign the `Documents` root folder name as the group name and the names of subfolders as the group flag (sub-group) for the data in the database. Files in the `Documents` root folder will be assigned to the `.` sub-group.
+
 To create an Embeddings Database, go to the [Embeddings] tab.
 
-<img alt="Add new Embeddings" src="Feature_-_Embeddings/Embeddings.jpg" width="510" height="330" />
+<img alt="Add new Embeddings" src="Feature_-_Embeddings/Embeddings_Configure.png" width="600" height="520" />
 
 1. Click the [+] button in the list to create a new Embeddings Item.
-2. Rename the new item.
+2. Rename the new Embedding item.
 3. Select an AI service.
 4. Select an AI embedding model.
 5. Browse to the folder containing the context data (text, Word or Excel documents, PDF files, etc.).
-6. Specify a unique Group Name for your data.
-7. Assign a unique Group flag to customize which data will be used for the specified group name.
+6. Optonal: Specify a unique Group Name for your data. Will be used to filter the data during search.
+   Default: Use use the source folder name. 
+7. Optional: Assign a unique Group Flag (sub-Group). Will be used to filter the data during search.
+   Default: Use use the source sub-folder name. 
 8. Click the [Process] button.
-9. Optionally provide additional instructions for the data.
+9. Provide AI Prompt instructions for the data.
 
 Testing:
 
@@ -37,13 +46,20 @@ Testing:
 
 To create a chat with an embeddings database, follow these steps:
 
-<img alt="Add new Embeddings Task" src="Feature_-_Embeddings/Embeddings_Task.jpg" width="510" height="330" />
+<img alt="Add new Embeddings Task" src="Feature_-_Embeddings/Embeddings_Task.png" width="600" height="520" />
 
-1. Go to the [Tasks] tab.
-2. Click on the [Chat] button or click the [+] button in the list to create a new task item.
-3. Optionally, you can rename the chat item.
-4. Inside the Chat panel, select the [Embeddings] tab.
-5. Check the box that says "[x] Use Embeddings" to enable it.
-6. Type in the same Group Name that you used when creating the embedding database.
+1. Open [Tasks] tab, and click the [+] button in the list to create a new task item.
+2. Optional: rename the chat Task item.
+3. Inside the Chat panel, select the [Embeddings] tab.
+4. Check the box that says `[x] Use Embeddings` to enable it. Select the Embeddings item from the dropdown list.
+5. Optional: Specify search goup name and select sub groups to filter the search data.
+   Default Group Name: Empty, do search on all data groups.
+   Default Group Flag: Empty, do search on all data sub-groups.
 
 From this moment onwards, the app will provide the AI with the most relevant information from the embeddings database for processing.
+
+#### Tips
+
+You can use this prompt to inform the AI to use the embeddings database for searching:
+
+`Utilize embedding search to locate relevant data and enhance the response.`
