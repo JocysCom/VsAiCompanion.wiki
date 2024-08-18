@@ -17,6 +17,7 @@ Applications can store embedding data in two types of databases:
 For example, let's say you want to import a folder with company documents into the AI database:
 
 - `{AppUserData}\FineTuning\CyberNet Solutions\Documents`
+
    <img alt="Add new Embeddings" src="Feature_-_Embeddings/Embeddings_Source_Folder.png" width="162" height="142" />
 
    Note: By default, the import will assign the `Documents` root folder name as the group name and the names of subfolders as the group flag (sub-group) for the data in the database. Files in the `Documents` root folder will be assigned to the `.` sub-group.
