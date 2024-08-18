@@ -16,7 +16,7 @@ Applications can store embedding data in two types of databases:
 
 To create an Embeddings Database, go to the [Embeddings] tab.
 
-<img alt="Add new Embeddings" src="Feature-‐-Embeddings/Embeddings.jpg" width="510" height="330" />
+<img alt="Add new Embeddings" src="Feature_-_Embeddings/Embeddings.jpg" width="510" height="330" />
 
 1. Click the [+] button in the list to create a new Embeddings Item.
 2. Rename the new item.
@@ -37,7 +37,7 @@ Testing:
 
 To create a chat with an embeddings database, follow these steps:
 
-<img alt="Add new Embeddings Task" src="Feature-‐-Embeddings/Embeddings_Task.jpg" width="510" height="330" />
+<img alt="Add new Embeddings Task" src="Feature_-_Embeddings/Embeddings_Task.jpg" width="510" height="330" />
 
 1. Go to the [Tasks] tab.
 2. Click on the [Chat] button or click the [+] button in the list to create a new task item.

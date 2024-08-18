@@ -30,7 +30,7 @@ Optional step: If you don't have the correct permissions to create a Key Vault o
    - Click on the `Groups` menu item.
    - Click on the `+ New Group` button.
    
-     <img alt="Azure AD Groups Search" src="Feature-‐-Centralized-API-Keys/Azure_Groups_Create_0.png" width="50%" height="50%">
+     <img alt="Azure AD Groups Search" src="Feature_-_Centralized-API-Keys/Azure_Groups_Create_0.png" width="50%" height="50%">
    
 3. **Configure Group Details:**
    - **Group Type:** `Security`
@@ -38,7 +38,7 @@ Optional step: If you don't have the correct permissions to create a Key Vault o
    - **Description:** `Users that manage Key Vaults, OpenAI, and AI Speech service API keys.`
    - **Membership Type:** `Assigned`
    
-     <img alt="Azure AD Groups Search" src="Feature-‐-Centralized-API-Keys/Azure_Groups_Create_AI_Administrators.png" width="50%" height="50%">
+     <img alt="Azure AD Groups Search" src="Feature_-_Centralized-API-Keys/Azure_Groups_Create_AI_Administrators.png" width="50%" height="50%">
 
 4. **Add Members to the Group:**
    - Click on `No members selected`.
@@ -61,17 +61,17 @@ The following steps show how to grant access at the subscription level.
    - Click on `Access Policies (IAM)`.
    - Click on `+ Add`, then `+ Add Role Assignment`.
   
-     <img alt="Add Access Policies" src="Feature-‐-Centralized-API-Keys/Azure_Subscription_Access_Add.png" width="50%" height="50%">
+     <img alt="Add Access Policies" src="Feature_-_Centralized-API-Keys/Azure_Subscription_Access_Add.png" width="50%" height="50%">
 
 3. **Configure Access Policy:**
    - Configure the access policy:
    - **Role:** Search and select `Key Vault Reader` role. Press `[Next]`.
 
-     <img alt="Add Access Policies Role" src="Feature-‐-Centralized-API-Keys/Azure_Subscription_Access_Add_Role.png" width="50%" height="50%">
+     <img alt="Add Access Policies Role" src="Feature_-_Centralized-API-Keys/Azure_Subscription_Access_Add_Role.png" width="50%" height="50%">
 
    - **Members:** Select `User, groupp or service principal`, click `+ Select members` and add `AI Administrators` group.
 
-     <img alt="Add Access Policies Member" src="Feature-‐-Centralized-API-Keys/Azure_Subscription_Access_Add_Members.png" width="50%" height="50%">
+     <img alt="Add Access Policies Member" src="Feature_-_Centralized-API-Keys/Azure_Subscription_Access_Add_Members.png" width="50%" height="50%">
 
 4. **Save the Access Policy:**
    - Click on `[Next]` and then `[Review + assign]` to apply the access policy.
@@ -89,7 +89,7 @@ The following steps show how to grant access at the subscription level.
 1. **Navigate to Key Vaults:**
    - In the Azure portal, search for `Key Vaults` and select `Key Vaults`.
 
-     <img alt="Azure Key Vaults Search" src="Feature-‐-Centralized-API-Keys/Azure_KeyVaults_Search.png" width="50%" height="50%">
+     <img alt="Azure Key Vaults Search" src="Feature_-_Centralized-API-Keys/Azure_KeyVaults_Search.png" width="50%" height="50%">
 
 2. **Create a New Key Vault:**
    - Click on the `+ Create` button.
@@ -101,7 +101,7 @@ The following steps show how to grant access at the subscription level.
    - **Region:** Select the region closest to your users.
    - **Pricing Tier:** `Standard`
 
-     <img alt="Azure Key Vaults Create" src="Feature-‐-Centralized-API-Keys/Azure_KeyVaults_Create.png" width="50%" height="50%">
+     <img alt="Azure Key Vaults Create" src="Feature_-_Centralized-API-Keys/Azure_KeyVaults_Create.png" width="50%" height="50%">
 
 4. **Review and Create:**
    - Click on `Review + create`.
@@ -112,7 +112,7 @@ The following steps show how to grant access at the subscription level.
 1. **Navigate to the Secrets Section:**
    - In the Key Vault (`company-ai-api-key-vault`), click on `Secrets`.
 
-     <img alt="Azure Key Vaults Create" src="Feature-‐-Centralized-API-Keys/Azure_KeyVault_Secrets_Generate.png" width="50%" height="50%">
+     <img alt="Azure Key Vaults Create" src="Feature_-_Centralized-API-Keys/Azure_KeyVault_Secrets_Generate.png" width="50%" height="50%">
 
 2. **Add New Secrets:**
    - Click on `+ Generate/Import`.
@@ -120,7 +120,7 @@ The following steps show how to grant access at the subscription level.
    - **Value:** (Enter the OpenAI API key)
    - Click on `Create`.
 
-     <img alt="Azure Key Vaults Create" src="Feature-‐-Centralized-API-Keys/Azure_KeyVault_Secrets_Generate_ApiKey.png" width="50%" height="50%">
+     <img alt="Azure Key Vaults Create" src="Feature_-_Centralized-API-Keys/Azure_KeyVault_Secrets_Generate_ApiKey.png" width="50%" height="50%">
 
    Repeat the process to add:
    - **Secret Name:** `ms-speech-service-api-key`
@@ -137,7 +137,7 @@ The following steps show how to grant access at the subscription level.
    - Click on the `Groups` menu item.
    - Click on the `+ New Group` button.
    
-     <img alt="Azure AD Groups Search" src="Feature-‐-Centralized-API-Keys/Azure_Groups_Create_0.png" width="50%" height="50%">
+     <img alt="Azure AD Groups Search" src="Feature_-_Centralized-API-Keys/Azure_Groups_Create_0.png" width="50%" height="50%">
    
 3. **Configure Group Details:**
    - **Group Type:** `Security`
@@ -145,7 +145,7 @@ The following steps show how to grant access at the subscription level.
    - **Description:** `Users who need access to OpenAI and AI Speech service API keys.`
    - **Membership Type:** `Assigned`
    
-     <img alt="Azure AD Groups Search" src="Feature-‐-Centralized-API-Keys/Azure_Groups_Create_AI_Users.png" width="50%" height="50%">
+     <img alt="Azure AD Groups Search" src="Feature_-_Centralized-API-Keys/Azure_Groups_Create_AI_Users.png" width="50%" height="50%">
 
 4. **Add Members to the Group:**
    - Click on `No members selected`.
@@ -165,17 +165,17 @@ The following steps show how to grant access at the subscription level.
    - In the Key Vault settings, click on `Access Policies`.
    - Click on `+ Add`, then `+ Add Role Assignment`.
   
-     <img alt="Add Access Policies" src="Feature-‐-Centralized-API-Keys/Azure_KeyVault_Access_Add.png" width="50%" height="50%">
+     <img alt="Add Access Policies" src="Feature_-_Centralized-API-Keys/Azure_KeyVault_Access_Add.png" width="50%" height="50%">
 
 3. **Configure Access Policy:**
    - Configure the access policy:
    - **Role:** Search and select `Key Vault Reader` role. Press `[Next]`.
 
-     <img alt="Add Access Policies Role" src="Feature-‐-Centralized-API-Keys/Azure_KeyVault_Access_Add_Role.png" width="50%" height="50%">
+     <img alt="Add Access Policies Role" src="Feature_-_Centralized-API-Keys/Azure_KeyVault_Access_Add_Role.png" width="50%" height="50%">
 
    - **Members:** Select `User, groupp or service principal`, click `+ Select members` and add `AI Users` group.
 
-     <img alt="Add Access Policies Member" src="Feature-‐-Centralized-API-Keys/Azure_KeyVault_Access_Add_Members.png" width="50%" height="50%">
+     <img alt="Add Access Policies Member" src="Feature_-_Centralized-API-Keys/Azure_KeyVault_Access_Add_Members.png" width="50%" height="50%">
 
 4. **Save the Access Policy:**
    - Click on `[Next]` and then `[Review + assign]` to apply the access policy.
