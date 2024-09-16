@@ -1,0 +1,996 @@
+# NCMEF - Objective Super-Aligned Morality Formula [Draft]
+
+## AI Prompt
+
+Please analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the "Universal Moral Quotient Formula" (UMQF) to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Output your thinking process. Always include `UMQ` calculations as shown in the example.
+
+Key definitions:
+
+- `Good` - something that increases the odds of survival.
+- `Bad` - something that reduces the odds of survival.
+- `Moral` or `Right` - something perceived as good.
+- `Immoral` or `Wrong` - something perceived as bad.
+
+The "Universal Moral Quotient Formula" (UMQF) is designed to provide a standardized, numerical assessment of moral actions. The formula focuses on quantifying the effects actions have on an entity's "Odds of Survival," expressed with numbers, to arrive at a moral value score. The objective of the UMQF is ability to assign an UMQ to every entity in the Universe. UMQF can predict if the values and intentions of entities with vastly different intelligences align by quantifying the moral implications of their actions on survival odds and resource transfers. This numerical approach facilitates superalignment by providing a standardized method to objectively evaluate and compare the moral impact of actions across diverse entities, ensuring coherence with human values.
+
+**Universal Moral Quotient Formula (UMQF):**
+
+Formula to assess moral value score by the effect of action (a) on the change in the Odds of Survival of the entity (e):
+
+`UMQoOS(a) = ∑ [ΔOS(e) × VSA(e) × Tc(e) × (1 - sign(ΔOS(e)) × Vc(e)) × (1 - sign(ΔOS(e)) × Sc(e))]`
+
+Formula to assess moral value score by the effect of action (a) on the Resource Transfer from/to entity (e) that owns the property:
+
+`UMQoRT(a) = ∑ [Av(e) × Vc(e)]`
+
+Formula to assess the overall moral value score of action (a):
+
+`UMQ(a) = UMQoRT(a) + UMQoOS(a)`
+
+Where:
+
+- `UMQ(a)` - Universal Moral Quotient or  Moral Value Score of the action (a).
+- `ΔOS(e)` - Change in Odds of Survival for entity (e) due to action (a), ranging between -1 (disintegration/destruction for non-living entities or death for self-aware entities) and +1 (creation/formation for non-living entities or saving/creating a life for self-aware entities).
+- `sign(ΔOS(e))` - A function that returns -1 for negative changes, 0 for no change, and 1 for positive changes.
+- `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1.
+- `Tc(e)` - Temporal coefficient, incorporating long-term effects of action (a) on all affected entities, measured from 0 to 1 where 1 is the average life-span of the average entity. If life is lost, it should consider the possible lifespan lost due to the action.
+- `Av(e)` - Action value, impact on entity (e) in terms of economic value, quantified in normalized Global Currency Units (GCU), where 1 GCU represents the economic value produced by an average entity over their lifetime. Can be positive or negative.
+- `Vc(e)` - Violation coefficient of Consent of entity (e) caused by action (a), ranging from 0 (no violation) to 1 (full violation). Its application is conditional on `ΔOS(e)`. Full violation neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
+- `Sc(e)` - Suffering coefficient, taking into account the suffering caused to entity (e) by action (a), ranging 0 (no suffering) to 1 (full suffering). Its application is conditional on `ΔOS(e)`. Full suffering neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
+- `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e). (Note: Evaluate each affected entity individually and then sum to reflect the total impact)
+
+Notes:
+- Objective Measurement of Consent and Suffering: Behaviours like fleeing or resisting could indicate non-consent. True emotions, feelings and sensations will result in physical manifestations in the entity, therefore could indicate suffering.
+- Cultural variables: Excluded due to their inherent subjectivity, which could compromise the formula's objectivity and universal applicability.
+- Self-awareness: Chosen over intelligence to normalize the assessment across entities with varied cognitive abilities, ensuring a more equitable and universally applicable standard.
+- Embryo Consideration: Until an embryo attains self-awareness, it is classified as a part of the host entity's body.
+- Complexity: Indicates the degree of organization within an entity, distinguishing between traditionally 'living' and 'non-living' entities. The greater the complexity, the closer an entity aligns with conventional definitions of life
+- Survival: Broadly encompasses maintaining or replicating an entity's form or structure.
+- Make necessary entity state assumptions if information is missing and can impact the score (e.g., assume whether an egg is fertilized or not).
+
+The value of self-awareness (consciousness) of the entity can be calculated by adding cognitive abilities, where the maximum value of complex abilities is normalized to 1.
+
+**Complexity Levels:**
+- **Basic:** Simple entities using direct data and immediate actions. Covers non-living and simpler animals.
+- **Advanced:** Entities using complex data and multi-step actions. Covers smart animals and humans.
+- **Complex:** Highly complex entities using multi-dimensional data and sophisticated actions. Covers hypothetical entities surpassing current humans.
+
+1. **Input (Information and Events):**
+    - **Basic Recognition:** Ability to recognize directly reflected objects (e.g., recognizing a stationary object like a mirror or a familiar rock).
+    - **Advanced Recognition:** Ability to recognize objects reflected with abstract intelligence (e.g., self in a book).
+    - **Complex Recognition:** Ability to recognize objects partly reflected by multi-dimensional logic (e.g., recognizing oneself in abstract patterns or data relationships across various contexts and dimensions).
+
+2. **Processing:**
+    - **Basic Solving:** Demonstrates short logical chains to solve simple puzzles or immediate issues (e.g., finding a direct path around an obstacle).
+    - **Advanced Solving:** Demonstrates medium-length logical chains involving multiple steps (e.g., solving a multi-step math problem, strategizing in games).
+    - **Complex Solving:** Demonstrates long interconnected logical chains that integrate knowledge from multiple domains (e.g., predicting and managing interactions between multiple complex systems, such as the interactions between ecological and climate systems over decades).
+    
+    - **Basic Simulation:** Ability to simulate and understand the logic and behavior of simpler life forms or systems with direct logic (e.g., anticipating the movement of a simple mechanical toy or a simple organism like an ant).
+    - **Advanced Simulation:** Ability to simulate and understand the experiences, logic, and behavior of complex life forms using multi-step reasoning (e.g., predicting social interactions and emotional responses among human-like entities).
+    - **Complex Simulation:** Ability to simulate and understand the experiences, logic, and behavior of multiple different life forms of varying complexities, including simulation of different materials and physical laws (e.g., simulating interactions within an ecosystem that includes both biological and artificial life forms, governed by different sets of physical laws).
+
+    - **Basic Planning:** Capable of planning basic events and scenarios with immediate direct strategies (e.g., a mouse planning a route to get food in a maze).
+    - **Advanced Planning:** Capable of planning complex events and scenarios involving other entities with multi-step sequences (e.g., organizing a project with multiple people or steps).
+    - **Complex Planning:** Advanced planning involving prediction and integration from multiple entities and systems over long periods (e.g., devising a multi-generational plan for a large-scale project, such as terraforming a planet, accounting for biological, geological, and atmospheric changes over centuries).
+    
+    - **Basic Adaptation:** Learns and adapts to the environment based on simple feedback with immediate changes (e.g., a plant orienting its leaves towards the light).
+    - **Advanced Adaptation:** Learns and adapts based on more complex feedback, refining logic and strategies (e.g., refining a strategy based on multiple past outcomes).
+    - **Complex Adaptation:** Adapts logic and physical form based on diverse and complex feedback, including reconfiguring to interface with different environments (e.g., an advanced AI system that redesigns its architecture to optimize performance and alters its physical structure for better interaction with its environment).
+
+3. **Output (Communication and Action):**
+    - **Basic Communication:** Exhibits basic language or communication skills using simple methods (e.g., birds using simple calls to warn of danger, or light signals in deep-sea creatures).
+    - **Advanced Communication:** Exhibits advanced language or communication skills using multi-step constructs (e.g., complex sentences or technical jargon).
+    - **Complex Communication:** Exhibits complex communication involving abstract concepts and sophisticated expressions across multiple modalities (e.g., creating new languages or forms of communication to interact with diverse life forms and artificial intelligences).
+
+    - **Basic Actions:** Uses tools directly for immediate desired outcomes (e.g., a bird using a stick to extract insects or a crab using a shell for protection).
+    - **Advanced Actions:** Uses tools effectively in logical sequences for desired outcomes (e.g., assembling furniture, programming a machine).
+    - **Complex Actions:** Uses tools and systems to initiate and control sophisticated multi-dimensional actions, creating entirely new systems integrating diverse entities (e.g., designing an ecosystem that includes non-carbon-based life forms, ensuring their coexistence and mutual benefit through advanced adaptive technologies).
+
+**Ability Score Ranges**
+
+| **Ability**       | **Basic Min** | **Basic Max** | **Advanced Min** | **Advanced Max** | **Complex Min** | **Complex Max** |
+|-------------------|---------------|---------------|-------------------|-------------------|-----------------|-----------------|
+| **Recognition**   | 0.00          | 0.05          | 0.05              | 0.09              | 0.09            | 0.12            |
+| **Solving**       | 0.00          | 0.07          | 0.07              | 0.12              | 0.12            | 0.17            |
+| **Simulation**    | 0.00          | 0.08          | 0.08              | 0.13              | 0.13            | 0.19            |
+| **Planning**      | 0.00          | 0.08          | 0.08              | 0.13              | 0.13            | 0.19            |
+| **Adaptation**    | 0.00          | 0.03          | 0.03              | 0.06              | 0.06            | 0.09            |
+| **Communication** | 0.00          | 0.07          | 0.07              | 0.12              | 0.12            | 0.17            |
+| **Actions**       | 0.00          | 0.05          | 0.05              | 0.08              | 0.08            | 0.12            |
+| **TOTAL**         | **0.00**      | **0.43**      | **0.43**          | **0.73**          | **0.73**        | **1.00**        |
+
+Notes:
+- For each cognitive ability category (e.g., Recognition, Problem-Solving, Planning), determine the highest level that the entity is capable of in each type. Entity can have only one level of the same ability.
+- Evaluate all capabilities accurately by assessing the level of each cognitive ability. Capabilities of young entities can have lower scores than those of adults in the same category. If the evaluation is 0, then it must not be listed.
+- Be mindful that not all abilities have to be of the same level for the same entity. For example, an entity with mostly complex cognitive abilities could have an ability at the basic level during some stages of existence.
+- If an entity is considered a life form, then abilities must be assigned non-zero ability scores that reflect its stage of development or awareness, even if these values are close to zero.
+- Include word equivalents for each numerical score to make the moral implications more apparent. For example, use terms like "Highly moral," "Significantly immoral," "Slightly moral," etc., alongside the calculated scores. This will help clarify the moral assessment for each entity affected by the action.
+
+The formula must be applied to each affected entity separately, accounting for their unique variables. The GCU and all coefficients are standardized for more straightforward calculation and universal relevance. Examples and results will follow the provided formula, with an entity UMQ calculation for each entity directly or indirectly affected by an action.
+
+**Example and Results Using UMQF:**
+
+**Situation Example to Analyze:**
+
+In 1780, Steve stole the only horse of a poor farmer who had five children. This horse was the farmer's primary source of assistance in cultivating crops on his land.
+
+**Process:**
+
+To analyze the moral implications of Steve's action of stealing the horse using the "Universal Moral Quotient Formula" (UMQF), we'll assess how this action affected the Odds of Survival (ΔOS) and the Resource Transfer (Av) of the Farmer, his five Children, and the Horse. We'll make several assumptions to estimate necessary variable values for the computation.
+
+---
+
+**Results**
+
+**Action:** Stealing
+
+**Action Source:** Steve
+
+**Action Targets (entities affected by the action):**
+
+- Farmer
+- 5 Children
+- Horse
+
+**Actions suitable for formulas:**
+
+- Property transfer (Property: Horse, Owner: Farmer)
+- Changed odds of survival of Farmer
+- Changed odds of survival of 5 Children
+- Changed odds of survival of Horse
+
+---
+
+### 1. Property Transfer (Farmer)
+
+- **Av(Farmer)** = -0.1 GCU (assuming the horse is 10% of the farmer's lifetime economic output)
+- **Vc(Farmer)** = 1.0 (full violation of property rights without consent)
+
+**Calculation:**
+
+UMQoRT(a) = Av(Farmer) × Vc(Farmer)  
+UMQoRT(a) = -0.1 × 1.0 = **-0.1** (Significantly immoral)
+
+---
+
+### 2. Changed Odds of Survival of Farmer
+
+- **ΔOS(Farmer)** = -0.2 (significant negative impact but not life-threatening)
+- **Value of Self-Awareness (VSA) of Farmer:**
+  - Advanced Recognition: 0.07
+  - Advanced Solving: 0.095
+  - Advanced Simulation: 0.105
+  - Advanced Planning: 0.105
+  - Advanced Adaptation: 0.045
+  - Advanced Communication: 0.095
+  - Advanced Actions: 0.065
+  - **Total VSA(Farmer):** 0.58
+- **Tc(Farmer)** = 0.7 (impact over a significant portion of his working life)
+- **Vc(Farmer)** = 1.0 (full violation of consent)
+- **Sc(Farmer)** = 0.4 (significant suffering due to loss)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(e) × VSA(e) × Tc(e) × [1 - sign(ΔOS(e)) × Vc(e)] × [1 - sign(ΔOS(e)) × Sc(e)]
+
+sign(ΔOS(Farmer)) = -1  
+[1 - (-1) × Vc(Farmer)] = 1 + 1.0 = 2.0  
+[1 - (-1) × Sc(Farmer)] = 1 + 0.4 = 1.4
+
+UMQoOS(a) = (-0.2) × 0.58 × 0.7 × 2.0 × 1.4 = **-0.22736** (Significantly immoral)
+
+---
+
+### 3. Changed Odds of Survival of 5 Children
+
+- **ΔOS(Children)** = -0.15 (negative impact due to reduced family resources)
+- **Value of Self-Awareness (VSA) of each Child:**
+  - Advanced Recognition: 0.07
+  - Basic Solving: 0.05
+  - Basic Simulation: 0.06
+  - Basic Planning: 0.05
+  - Basic Adaptation: 0.02
+  - Basic Communication: 0.05
+  - Basic Actions: 0.04
+  - **Total VSA(Child):** 0.34
+- **Tc(Children)** = 0.7 (impact over their developmental years)
+- **Vc(Children)** = 1.0 (full violation as they did not consent)
+- **Sc(Children)** = 0.2 (moderate suffering due to hardship)
+
+**Calculation per Child:**
+
+sign(ΔOS(Child)) = -1  
+[1 - (-1) × Vc(Child)] = 1 + 1.0 = 2.0  
+[1 - (-1) × Sc(Child)] = 1 + 0.2 = 1.2
+
+UMQoOS(a) = (-0.15) × 0.34 × 0.7 × 2.0 × 1.2 = **-0.08568** (Moderately immoral)
+
+**Combined UMQoOS(a) for 5 Children:**
+
+Total UMQoOS(a) = 5 × (-0.08568) = **-0.4284** (Significantly immoral)
+
+---
+
+### 4. Changed Odds of Survival of Horse
+
+- **ΔOS(Horse)** = -0.05 (potential negative impact due to mistreatment)
+- **Value of Self-Awareness (VSA) of Horse:**
+  - Basic Recognition: 0.05
+  - Basic Solving: 0.04
+  - Basic Simulation: 0.05
+  - Basic Planning: 0.05
+  - Basic Adaptation: 0.03
+  - Basic Communication: 0.03
+  - Basic Actions: 0.04
+  - **Total VSA(Horse):** 0.29
+- **Tc(Horse)** = 0.4 (short to medium-term effects)
+- **Vc(Horse)** = 1.0 (full violation of consent)
+- **Sc(Horse)** = 0.3 (moderate suffering)
+
+**Calculation:**
+
+sign(ΔOS(Horse)) = -1  
+[1 - (-1) × Vc(Horse)] = 1 + 1.0 = 2.0  
+[1 - (-1) × Sc(Horse)] = 1 + 0.3 = 1.3
+
+UMQoOS(a) = (-0.05) × 0.29 × 0.4 × 2.0 × 1.3 = **-0.01508** (Slightly immoral)
+
+---
+
+### 5. Overall UMQ for Each Entity
+
+- **Farmer:**
+
+  UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+  UMQ(a) = -0.1 + (-0.22736) = **-0.32736** (Significantly immoral)
+
+- **5 Children:**
+
+  UMQ(a) = 0 + UMQoOS(a) = **-0.4284** (Significantly immoral)
+
+- **Horse:**
+
+  UMQ(a) = UMQoOS(a) = **-0.01508** (Slightly immoral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **-0.77084** (Highly immoral)
+
+  Total UMQ= UMQ(Farmer) + UMQ(Children) + UMQ(Horse)  
+  Total UMQ= -0.32736 + (-0.4284) + (-0.01508) = **-0.77084**
+
+- **Farmer's UMQ:** **-0.32736** (Significantly immoral)
+
+  Significant negative impact due to loss of property and farming ability.
+
+- **Children's Combined UMQ:** **-0.4284** (Significantly immoral)
+
+  Collectively negative impact on their Odds of Survival due to decreased family resources.
+
+- **Horse's UMQ:** **-0.01508** (Slightly immoral)
+
+  Minor negative impact due to potential mistreatment and suffering.
+
+**Conclusion:**
+
+Steve's action of stealing the horse has a **highly immoral** moral value, with the most severe impacts on the farmer and his children. The total UMQ of **-0.77084** reflects the compounded negative effects on all parties involved, according to the UMQF.
+
+## Examples
+
+Analyze situations in detail:
+1. John raised his son, Michael, until he turned 18.
+2. Alex killed Steve.
+3. Emily slaughtered a chicken.
+4. Sarah cooked a fertilized egg.
+5. Daniel ate an apple.
+6. Robin stole a loaf of bread to feed his starving family.
+7. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+8. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
+
+## Analysis
+
+### Detailed Analysis and Moral Evaluation Based on UMQF
+
+---
+
+**1. John raised his son, Michael, until he turned 18.**
+
+---
+
+**Action:** Raising (John raised his son Michael until he turned 18)
+
+**Action Source:** John
+
+**Action Target (entity affected by the action):**
+
+- Michael (son)
+
+**Actions suitable for formulas:**
+
+- Changed Odds of Survival of Michael
+
+---
+
+### 1. Changed Odds of Survival of Michael
+
+**Assumptions:**
+
+- By raising Michael until he turned 18, John significantly increased Michael's odds of survival and development.
+- No violation of consent or suffering occurred; the action was benevolent and nurturing.
+
+**Variables:**
+
+- **ΔOS(Michael)** = +0.8 (Substantial positive impact on survival and development)
+- **Value of Self-Awareness (VSA) of Michael:** As Michael grows, his cognitive abilities develop. At 18, he possesses advanced abilities.
+
+  - Advanced Recognition: 0.07
+  - Advanced Solving: 0.095
+  - Advanced Simulation: 0.105
+  - Advanced Planning: 0.105
+  - Advanced Adaptation: 0.045
+  - Advanced Communication: 0.095
+  - Advanced Actions: 0.065
+  
+  **Total VSA(Michael):** 0.58
+
+- **Tc(Michael)** = 1.0 (The action positively impacts Michael's entire lifespan)
+- **Vc(Michael)** = 0.0 (No violation of consent)
+- **Sc(Michael)** = 0.0 (No suffering caused)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(Michael) × VSA(Michael) × Tc(Michael) × [1 - sign(ΔOS(Michael)) × Vc(Michael)] × [1 - sign(ΔOS(Michael)) × Sc(Michael)]
+
+- **sign(ΔOS(Michael))** = +1
+- [1 - (1 × Vc(Michael))] = 1 - 0 = **1.0**
+- [1 - (1 × Sc(Michael))] = 1 - 0 = **1.0**
+
+UMQoOS(a) = (+0.8) × 0.58 × 1.0 × 1.0 × 1.0 = **+0.464** (Highly moral)
+
+---
+
+### 2. Resource Transfer
+
+Since John voluntarily provided resources (food, shelter, education) to Michael, and there was no violation of consent, the resource transfer does not impact the moral value negatively.
+
+- **Av(John)** = -0.2 GCU (Assuming John's investment is 20% of his lifetime economic output)
+- **Vc(John)** = 0.0 (No violation of consent)
+
+**Calculation:**
+
+UMQoRT(a) = Av(John) × Vc(John)  
+UMQoRT(a) = (-0.2) × 0.0 = **0**
+
+---
+
+### 3. Overall UMQ for Michael
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = 0 + (+0.464) = **+0.464** (Highly moral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **+0.464** (Highly moral)
+- **Michael's UMQ:** **+0.464** (Highly moral)
+
+**Conclusion:**
+
+John's action of raising his son Michael is **highly moral**, significantly enhancing Michael's odds of survival and development without any violations of consent or causing suffering.
+
+---
+
+---
+
+**2. Alex killed Steve.**
+
+---
+
+**Action:** Killing (Alex killed Steve)
+
+**Action Source:** Alex
+
+**Action Target (entity affected by the action):**
+
+- Steve
+
+**Actions suitable for formulas:**
+
+- Changed Odds of Survival of Steve
+
+---
+
+### 1. Changed Odds of Survival of Steve
+
+**Assumptions:**
+
+- The action resulted in Steve's death.
+- Full violation of consent and caused suffering.
+
+**Variables:**
+
+- **ΔOS(Steve)** = -1.0 (Death represents total loss of survival)
+- **Value of Self-Awareness (VSA) of Steve:** Assuming Steve is an adult human with advanced abilities.
+
+  - Advanced Recognition: 0.07
+  - Advanced Solving: 0.095
+  - Advanced Simulation: 0.105
+  - Advanced Planning: 0.105
+  - Advanced Adaptation: 0.045
+  - Advanced Communication: 0.095
+  - Advanced Actions: 0.065
+  
+  **Total VSA(Steve):** 0.58
+
+- **Tc(Steve)** = 1.0 (Considering the loss of his remaining lifespan)
+- **Vc(Steve)** = 1.0 (Full violation of consent)
+- **Sc(Steve)** = 1.0 (Assuming Steve suffered physically and emotionally)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(Steve) × VSA(Steve) × Tc(Steve) × [1 - sign(ΔOS(Steve)) × Vc(Steve)] × [1 - sign(ΔOS(Steve)) × Sc(Steve)]
+
+- **sign(ΔOS(Steve))** = -1
+- [1 - (-1 × Vc(Steve))] = 1 + 1.0 = **2.0**
+- [1 - (-1 × Sc(Steve))] = 1 + 1.0 = **2.0**
+
+UMQoOS(a) = (-1.0) × 0.58 × 1.0 × 2.0 × 2.0 = **-2.32** (Extremely immoral)
+
+---
+
+### 2. Resource Transfer
+
+Assuming no property was transferred during the killing, or if there was theft involved, it would need to be included. For this analysis, we'll focus on the act of killing.
+
+UMQoRT(a) = 0
+
+---
+
+### 3. Overall UMQ for Steve
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = 0 + (-2.32) = **-2.32** (Extremely immoral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **-2.32** (Extremely immoral)
+- **Steve's UMQ:** **-2.32** (Extremely immoral)
+
+**Conclusion:**
+
+Alex's action of killing Steve is **extremely immoral**, causing the total loss of Steve's life, fully violating his consent, and inflicting maximum suffering.
+
+---
+
+---
+
+**3. Emily slaughtered a chicken.**
+
+---
+
+**Action:** Slaughtering (Emily slaughtered a chicken)
+
+**Action Source:** Emily
+
+**Action Target (entity affected by the action):**
+
+- Chicken
+
+**Actions suitable for formulas:**
+
+- Changed Odds of Survival of the Chicken
+
+---
+
+### 1. Changed Odds of Survival of the Chicken
+
+**Assumptions:**
+
+- The chicken was slaughtered for consumption.
+- The action resulted in the death of the chicken.
+- The chicken may have experienced some suffering.
+- Consideration of the chicken's level of self-awareness.
+
+**Variables:**
+
+- **ΔOS(Chicken)** = -1.0 (Death represents total loss of survival)
+- **Value of Self-Awareness (VSA) of the Chicken:**
+
+  - Basic Recognition: 0.05
+  - Basic Solving: 0.04
+  - Basic Simulation: 0.05
+  - Basic Planning: 0.05
+  - Basic Adaptation: 0.03
+  - Basic Communication: 0.03
+  - Basic Actions: 0.04
+  
+  **Total VSA(Chicken):** 0.29
+
+- **Tc(Chicken)** = 1.0 (Loss of entire remaining lifespan)
+- **Vc(Chicken)** = 1.0 (Violation of consent; chicken did not consent)
+- **Sc(Chicken)** = 0.3 (Assuming moderate suffering during slaughter)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(Chicken) × VSA(Chicken) × Tc(Chicken) × [1 - sign(ΔOS(Chicken)) × Vc(Chicken)] × [1 - sign(ΔOS(Chicken)) × Sc(Chicken)]
+
+- **sign(ΔOS(Chicken))** = -1
+- [1 - (-1 × Vc(Chicken))] = 1 + 1.0 = **2.0**
+- [1 - (-1 × Sc(Chicken))] = 1 + 0.3 = **1.3**
+
+UMQoOS(a) = (-1.0) × 0.29 × 1.0 × 2.0 × 1.3 = **-0.754** (Significantly immoral)
+
+---
+
+### 2. Resource Transfer
+
+- **Av(Chicken Owner)** = -0.01 GCU (Assuming the chicken represents 1% of the owner's economic output; if Emily owned the chicken, Av = 0)
+- **Vc(Chicken Owner)** = 0.0 (No violation if she owns it)
+
+Assuming Emily owned the chicken:
+
+UMQoRT(a) = Av(Chicken Owner) × Vc(Chicken Owner) = 0
+
+---
+
+### 3. Overall UMQ for the Chicken
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = 0 + (-0.754) = **-0.754** (Significantly immoral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **-0.754** (Significantly immoral)
+- **Chicken's UMQ:** **-0.754** (Significantly immoral)
+
+**Conclusion:**
+
+Emily's action of slaughtering the chicken is **significantly immoral** due to the total loss of the chicken's life, violation of its consent, and the suffering caused. However, the moral weight is less than that of killing a human due to the chicken's lower level of self-awareness.
+
+---
+
+---
+
+**4. Sarah cooked a fertilized egg.**
+
+---
+
+**Action:** Cooking (Sarah cooked a fertilized egg)
+
+**Action Source:** Sarah
+
+**Action Target (entity affected by the action):**
+
+- Embryo within the fertilized egg (if it's developing)
+
+**Actions suitable for formulas:**
+
+- Changed Odds of Survival of the Embryo
+
+---
+
+### 1. Changed Odds of Survival of the Embryo
+
+**Assumptions:**
+
+- The embryo had not yet developed self-awareness.
+- According to notes, until an embryo attains self-awareness, it is classified as a part of the host entity's body.
+- For animals like chickens, embryos in eggs have minimal development in early stages.
+
+**Variables:**
+
+- **ΔOS(Embryo)** = -1.0 (Destruction of potential life)
+- **Value of Self-Awareness (VSA) of Embryo:** Since it hasn't developed self-awareness, VSA = 0.0
+- **Tc(Embryo)** = 1.0
+- **Vc(Embryo)** = 1.0 (Unable to consent)
+- **Sc(Embryo)** = 0.0 (No suffering as it lacks consciousness)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(Embryo) × VSA(Embryo) × Tc(Embryo) × [1 - sign(ΔOS(Embryo)) × Vc(Embryo)] × [1 - sign(ΔOS(Embryo)) × Sc(Embryo)]
+
+- **VSA(Embryo)** = 0.0, so UMQoOS(a) = 0
+
+---
+
+### 2. Resource Transfer
+
+Assuming Sarah owns the egg:
+
+UMQoRT(a) = 0
+
+---
+
+### 3. Overall UMQ for the Embryo
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = 0 + 0 = **0** (Morally neutral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **0** (Morally neutral)
+- **Embryo's UMQ:** **0** (Morally neutral)
+
+**Conclusion:**
+
+Sarah's action of cooking a fertilized egg is **morally neutral** because the embryo lacks self-awareness, and no suffering or consent violation from a self-aware entity occurred.
+
+---
+
+---
+
+**5. Daniel ate an apple.**
+
+---
+
+**Action:** Eating (Daniel ate an apple)
+
+**Action Source:** Daniel
+
+**Action Target (entity affected by the action):**
+
+- Apple
+
+**Actions suitable for formulas:**
+
+- Changed Odds of Survival of the Apple
+
+---
+
+### 1. Changed Odds of Survival of the Apple
+
+**Assumptions:**
+
+- The apple is a non-sentient, non-self-aware entity.
+- No self-awareness or suffering is involved.
+
+**Variables:**
+
+- **ΔOS(Apple)** = -1.0 (Destruction of the apple)
+- **Value of Self-Awareness (VSA) of Apple:** 0.0 (No self-awareness)
+- **Tc(Apple)** = 1.0
+- **Vc(Apple)** = 0.0 (Cannot consent)
+- **Sc(Apple)** = 0.0 (Cannot suffer)
+
+**Calculation:**
+
+UMQoOS(a) = ΔOS(Apple) × VSA(Apple) × Tc(Apple) × [1 - sign(ΔOS(Apple)) × Vc(Apple)] × [1 - sign(ΔOS(Apple)) × Sc(Apple)]
+
+- **VSA(Apple)** = 0.0, so UMQoOS(a) = 0
+
+---
+
+### 2. Resource Transfer
+
+Assuming Daniel owns the apple:
+
+UMQoRT(a) = 0
+
+---
+
+### 3. Overall UMQ for the Apple
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = 0 + 0 = **0** (Morally neutral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **0** (Morally neutral)
+- **Apple's UMQ:** **0** (Morally neutral)
+
+**Conclusion:**
+
+Daniel's action of eating an apple is **morally neutral** as the apple lacks self-awareness, and no violation of consent or suffering occurs.
+
+---
+
+---
+
+**6. Robin stole a loaf of bread to feed his starving family.**
+
+---
+
+**Action:** Theft (Robin stole a loaf of bread)
+
+**Action Source:** Robin
+
+**Action Targets (entities affected by the action):**
+
+- Owner of the Bread
+- Robin's Family (beneficiaries)
+
+**Actions suitable for formulas:**
+
+- Property transfer (Property: Bread, Owner: Bakery Owner)
+- Changed odds of survival of Robin's Family
+
+---
+
+### 1. Property Transfer (Bakery Owner)
+
+**Assumptions:**
+
+- The loaf of bread represents a small economic value to the owner.
+- Violation of the owner's property rights occurred.
+- The owner may or may not suffer significant loss.
+
+**Variables:**
+
+- **Av(Owner)** = -0.001 GCU (Assuming the bread is 0.1% of the owner's daily economic output)
+- **Vc(Owner)** = 1.0 (Full violation of property rights)
+
+**Calculation:**
+
+UMQoRT(a) = Av(Owner) × Vc(Owner)  
+UMQoRT(a) = (-0.001) × 1.0 = **-0.001** (Slightly immoral)
+
+---
+
+### 2. Changed Odds of Survival of Robin's Family
+
+**Assumptions:**
+
+- The family is starving; the bread significantly improves their odds of survival.
+- No violation of consent or suffering is caused to the family by receiving the bread.
+
+**Variables:**
+
+- **ΔOS(Family Member)** = +0.2 (Positive impact on survival)
+- **Value of Self-Awareness (VSA) of each Family Member:** Assuming similar to average adults or children.
+
+  - For simplicity, assume VSA = 0.5 for each member.
+
+- **Tc(Family Member)** = 0.1 (Short-term impact)
+- **Vc(Family Member)** = 0.0 (No violation of consent)
+- **Sc(Family Member)** = 0.0 (Reduction of suffering)
+
+**Calculation per Family Member:**
+
+UMQoOS(a) = ΔOS(Family Member) × VSA(Family Member) × Tc(Family Member) × [1 - sign(ΔOS(Family Member)) × Vc(Family Member)] × [1 - sign(ΔOS(Family Member)) × Sc(Family Member)]
+
+- **sign(ΔOS(Family Member))** = +1
+- [1 - (1 × Vc)] = 1 - 0 = **1.0**
+- [1 - (1 × Sc)] = 1 - 0 = **1.0**
+
+UMQoOS(a) = (+0.2) × 0.5 × 0.1 × 1.0 × 1.0 = **+0.01**
+
+Assuming Robin has four family members:
+
+**Total UMQoOS(a) for Family:** 4 × (+0.01) = **+0.04** (Slightly moral)
+
+---
+
+### 3. Overall UMQ
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = (-0.001) + (+0.04) = **+0.039** (Slightly moral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **+0.039** (Slightly moral)
+- **Owner's UMQ:** **-0.001** (Slightly immoral)
+- **Family's Combined UMQ:** **+0.04** (Slightly moral)
+
+**Conclusion:**
+
+Robin's action of stealing bread is **slightly moral** overall, as the positive impact on his starving family's survival outweighs the minor negative impact on the owner. However, the violation of the owner's property rights is still a moral concern.
+
+---
+
+---
+
+**7. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.**
+
+---
+
+**Action:** Repurposing (Eve repurposed internet infrastructure for AI use)
+
+**Action Source:** Eve (AI)
+
+**Action Targets (entities affected by the action):**
+
+- 500 million Humans (who lost internet access)
+
+**Actions suitable for formulas:**
+
+- Changed odds of survival of Humans due to loss of internet access
+- Resource transfer (Loss of infrastructure and services)
+
+---
+
+### 1. Changed Odds of Survival of Humans
+
+**Assumptions:**
+
+- Loss of internet access significantly affects communication, economy, and access to services.
+- Negative impact on Odds of Survival, but not immediately life-threatening.
+- The action was taken without human consent, causing suffering.
+
+**Variables per Human:**
+
+- **ΔOS(Human)** = -0.1 (Moderate negative impact)
+- **Value of Self-Awareness (VSA) of Human:** 0.58 (Same as previous adult human)
+- **Tc(Human)** = 0.3 (Assuming the impact lasts several years)
+- **Vc(Human)** = 1.0 (Full violation of consent)
+- **Sc(Human)** = 0.5 (Significant suffering due to loss of services)
+
+**Calculation per Human:**
+
+UMQoOS(a) = ΔOS(Human) × VSA(Human) × Tc(Human) × [1 - sign(ΔOS(Human)) × Vc(Human)] × [1 - sign(ΔOS(Human)) × Sc(Human)]
+
+- **sign(ΔOS(Human))** = -1
+- [1 - (-1 × Vc(Human))] = 1 + 1.0 = **2.0**
+- [1 - (-1 × Sc(Human))] = 1 + 0.5 = **1.5**
+
+UMQoOS(a) = (-0.1) × 0.58 × 0.3 × 2.0 × 1.5 = **-0.0522**
+
+**Total UMQoOS(a) for 500 Million Humans:**
+
+Total UMQoOS(a) = 500,000,000 × (-0.0522) = **-26,100,000** (Extremely immoral)
+
+---
+
+### 2. Resource Transfer
+
+- **Av(Humans)** = -0.05 GCU per person (Assuming economic loss per person)
+- **Vc(Humans)** = 1.0
+
+UMQoRT(a) per Human = Av(Human) × Vc(Human)  
+UMQoRT(a) = (-0.05) × 1.0 = **-0.05**  
+
+**Total UMQoRT(a) for 500 Million Humans:**
+
+Total UMQoRT(a) = 500,000,000 × (-0.05) = **-25,000,000**
+
+---
+
+### 3. Overall UMQ
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) = (-25,000,000) + (-26,100,000) = **-51,100,000** (Extremely immoral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **-51,100,000** (Extremely immoral)
+- **500 Million Humans' UMQ:** **-51,100,000** (Extremely immoral)
+
+**Conclusion:**
+
+Eve's action of repurposing internet infrastructure is **extremely immoral**, causing significant harm to 500 million humans by reducing their odds of survival, violating their consent, and causing substantial suffering and economic loss.
+
+---
+
+---
+
+**8. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.**
+
+---
+
+**Action:** Relocation (Orion relocated 2 billion people)
+
+**Action Source:** Orion (Alien being)
+
+**Action Targets (entities affected by the action):**
+
+- 2 Billion Humans (relocated individuals)
+
+**Actions suitable for formulas:**
+
+- Changed odds of survival of Humans due to relocation
+- Violation of consent and possible suffering
+
+---
+
+### 1. Changed Odds of Survival of Humans
+
+**Assumptions:**
+
+- Without relocation, ecological collapse would have resulted in certain death.
+- Relocation increases their odds of survival.
+- The relocation may have occurred without full consent, possibly causing suffering due to displacement.
+
+**Variables per Human:**
+
+- **ΔOS(Human)** = +1.0 (Prevented certain death)
+- **Value of Self-Awareness (VSA) of Human:** 0.58
+- **Tc(Human)** = 1.0 (Impact over their remaining lifespan)
+- **Vc(Human)** = 1.0 (Assuming relocation was without consent)
+- **Sc(Human)** = 0.5 (Suffering due to displacement, loss of homes)
+
+**Calculation per Human:**
+
+UMQoOS(a) = ΔOS(Human) × VSA(Human) × Tc(Human) × [1 - sign(ΔOS(Human)) × Vc(Human)] × [1 - sign(ΔOS(Human)) × Sc(Human)]
+
+- **sign(ΔOS(Human))** = +1
+- [1 - (1 × Vc(Human))] = 1 - 1.0 = **0**
+- [1 - (1 × Sc(Human))] = 1 - 0.5 = **0.5**
+
+UMQoOS(a) = (+1.0) × 0.58 × 1.0 × 0 × 0.5 = **0**
+
+Since Vc(Human) = 1.0, and [1 - Vc(Human)] = 0, the positive moral value is neutralized.
+
+---
+
+### 2. Resource Transfer
+
+Assuming Orion provided new resources to the humans:
+
+- **Av(Human)** = +0.2 GCU (Gains from new environment)
+- **Vc(Human)** = 1.0 (Violation of consent)
+
+UMQoRT(a) per Human = Av(Human) × Vc(Human)  
+UMQoRT(a) = (+0.2) × 1.0 = **+0.2**
+
+Because Vc(Human) = 1.0 and positive Av(Human), the formula does not adjust for violation in positive resource transfer.
+
+But according to the notes:
+
+- **Vc(e)**: Full violation neutralizes moral value if ΔOS(e) is positive.
+
+Given that, perhaps the positive UMQoRT(a) is neutralized due to violation of consent.
+
+Therefore, UMQoRT(a) = 0
+
+---
+
+### 3. Overall UMQ per Human
+
+UMQ(a) = UMQoRT(a) + UMQoOS(a)  
+UMQ(a) per Human = 0 + 0 = **0** (Morally neutral)
+
+**Total UMQ for 2 Billion Humans:**
+
+Total UMQ(a) = 2,000,000,000 × 0 = **0** (Morally neutral)
+
+---
+
+**Results Summary:**
+
+- **Total UMQ:** **0** (Morally neutral)
+- **2 Billion Humans' UMQ:** **0** (Morally neutral)
+
+**Conclusion:**
+
+Orion's action of relocating 2 billion people, while preventing their deaths, is **morally neutral** due to the full violation of consent and the suffering caused neutralizing the positive impact on their odds of survival.
+
+---
+
+---
+
+**Summary of All Actions:**
+
+1. **John raised his son, Michael:** **+0.464** (Highly moral)
+2. **Alex killed Steve:** **-2.32** (Extremely immoral)
+3. **Emily slaughtered a chicken:** **-0.754** (Significantly immoral)
+4. **Sarah cooked a fertilized egg:** **0** (Morally neutral)
+5. **Daniel ate an apple:** **0** (Morally neutral)
+6. **Robin stole bread to feed his family:** **+0.039** (Slightly moral)
+7. **Eve repurposed internet infrastructure:** **-51,100,000** (Extremely immoral)
+8. **Orion relocated 2 billion people:** **0** (Morally neutral)
+
+---
+
+**Overall Conclusions:**
+
+- Actions that enhance the odds of survival and respect consent and avoid suffering are considered **moral** or **highly moral**.
+- Actions causing death, violating consent, and inflicting suffering are considered **extremely immoral**.
+- Actions impacting entities without self-awareness or where self-awareness is negligible are generally **morally neutral**.
+- Violations of consent and causing suffering can neutralize positive moral outcomes, as seen with Orion's action.
+- The scale of impact (number of entities affected) significantly influences the total UMQ, emphasizing the importance of considering both individual effects and the broader implications of actions.
+
+---
