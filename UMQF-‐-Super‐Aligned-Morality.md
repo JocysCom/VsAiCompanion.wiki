@@ -1,6 +1,6 @@
 # Universal Moral Quotient Formula (UMQF) [Draft]
 
-UMQF offers a universal, standardized numerical assessment of the morality of actions for all entities, living and non-living. By quantifying how actions influence an entity's survival odds, it provides an objective measure to evaluate and compare moral impacts across diverse intelligences and life forms. UMQF aims to maximize overall survival odds, promote evolution, and uphold freedoms. If entities use morality formulas that reduce their own survival chances, it indicates flaws in those formulas.
+UMQF offers a universal, standardized numerical assessment of the morality of actions for all entities, living and non-living. By quantifying how actions influence an entity's survival odds, it provides an objective measure to evaluate and compare moral impacts across diverse intelligences and life forms. UMQF aims to maximize overall survival odds, promote evolution, and uphold freedoms. If entities use morality formulas that reduce survival chances, it indicates flaws in those formulas.
 
 Far from perfect, but each new AI model is getting better and better at evaluating details.
 
