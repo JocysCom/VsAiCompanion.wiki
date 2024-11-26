@@ -1,6 +1,6 @@
 ### Getting a Free Viseme Subscription Key and Service Region
 
-Yes, you can start with a free version of the Azure Cognitive Services Speech service, which includes speech-to-text, text-to-speech, speech translation, and speaker recognition features. Here's how to get started with the free version and obtain your subscription key and service region:
+You can start with a free version of the Azure Cognitive Services Speech service, which includes speech-to-text, text-to-speech, speech translation, and speaker recognition features. Here's how to get started with the free version and obtain your subscription key and service region:
 
 #### Sign Up for Azure
 1. If you haven't already, sign up for a **free Azure account** at [Azure Free Account](https://azure.microsoft.com/en-us/free/). Azure provides new sign-ups with a range of free services and a credit you can use within the first 30 days.
