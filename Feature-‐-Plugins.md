@@ -2,7 +2,7 @@
 
 Supplying functions and tools to AI allows it to perform actions and retrieve information through natural English language requests. Below is a list of functions and examples of how you can use natural language to interact with them.
 
-<img alt="Plugins" src="Documents/Images/JocysComVsAiCompanion_Plugins.png"  width="600" height="600">
+<img alt="Plugins" src="Feature_‐_Plugins/JocysComVsAiCompanion_Plugins.png"  width="600" height="600">
 
 ---
 
