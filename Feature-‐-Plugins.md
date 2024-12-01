@@ -3,7 +3,7 @@
 Supplying functions and tools to AI allows it to perform actions and retrieve information through natural English language requests. Below is a list of functions and examples of how you can use natural language to interact with them.
 
 <img alt="Plugins" src="Feature_-_Plugins/JocysComVsAiCompanion_Plugins.png"  width="600" height="600">
-<img alt="Source Files" src="Feature_-_Fine-Tuning/SourceFiles.jpg" width="591" height="203">
+
 ---
 
 **CountTokens**: Counts tokens. Does not take into account special tokens.
