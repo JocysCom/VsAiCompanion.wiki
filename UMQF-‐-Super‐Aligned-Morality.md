@@ -325,549 +325,292 @@ Analyze situations in detail:
 
 ## Analysis
 
-Let's evaluate each action using the Universal Moral Quotient Formula (UMQF) and consider their moral implications according to the guidelines provided.
+# Moral Evaluation Using UMQF
+
+Below is the detailed reasoning process and step-by-step UMQ calculations for each listed action in the user text.
 
 ---
 
-**1. John raised his son, Michael, until he turned 18.**
+## General Assumptions and Notes:
+
+- **Human (adult)**:  
+  Approximate advanced cognitive abilities (like the farmer in the given example).  
+  Recognition: Advanced (0.07), Solving: Advanced (0.095), Simulation: Advanced (0.105), Planning: Advanced (0.105), Adaptation: Advanced (0.045), Communication: Advanced (0.095), Actions: Advanced (0.065).  
+  Total VSA(human) ~ 0.58.  
+  Future Potential Factor (FPF): If not stated, assume 0 or a small positive number (0 to 0.01).  
+  Tc (Temporal Coefficient): Estimate based on how long the impact lasts. If it affects a major portion of lifespan, set close to 1. If short-term, lower Tc.  
+  Vc (Violation of Consent) and Sc (Suffering): Estimated based on context.  
+  Av (Action value in GCU): Estimated based on property value or economic impact.
+
+- **Non-human Animals (e.g., Chicken)**:  
+  Use a simpler baseline similar to the example horse: VSA(chicken) = 0.29.  
+  If killed, ΔOS = -1. Usually involves suffering and no consent.
+
+- **Fertilized Egg (non-self-aware embryo)**:  
+  Minimal self-awareness: ~0.0005.  
+  Almost no suffering or consent violation from its perspective since it’s not self-aware.  
+  Consider minimal or no future potential factor unless linked to a parent.
+
+- **Plant/Fruit (Apple)**:  
+  Extremely low complexity and no self-awareness for the fruit itself: VSA ~0.0001.  
+  No consent or suffering.  
+  Killing a fruit (or consuming it) is effectively neutral.
+
+- **AI Entities**:  
+  Self-aware AI could have high VSA (close to or surpassing humans). If stated as surpassing humans, assign near the top end (e.g., 0.9). If future beneficial potential, FPF might be positive (0.01–0.02).  
+  Killing a self-aware AI = -1 ΔOS, often Vc=1 (no consent), Sc=1 (if it can suffer).
+
+- **Large Numbers of Humans**:  
+  Evaluate per person, then multiply.
+
+- **Sign Convention**:  
+  ΔOS range: -1 (death) to +1 (creation). Partial harm or help scale accordingly.  
+  When ΔOS > 0 and Vc=1, positive value is neutralized. To avoid making saving people immoral, we can lower Vc if it’s a forced but beneficial action (e.g., Vc=0.1 for beneficial but non-consensual rescue).
+
+- **Complexity Factor (CF)**:  
+  Default CF=1.0 for these scenarios.
 
 ---
 
-**Action:** Raising (John raised his son Michael until he turned 18)
+## Evaluations and Calculations
 
-**Action Source:** John
+### 1. John raised his son, Michael, until he turned 18.
 
-**Action Target (entity affected by the action):** Michael (son)
+- **Action:** John’s action of raising Michael.  
+- **Subject:** John  
+- **Affected Entity:** Michael (a human child)
 
-**Actions suitable for formulas:** Changed Odds of Survival of Michael
+#### Calculation:
+- **ΔOS(Michael) = +0.4** (significant positive impact ensuring survival to adulthood)  
+- **VSA(Michael) ~ 0.58** (normal human)  
+- **FPF(Michael) = 0.01** (future potential)  
+- **Tc(Michael) = 1.0** (impacts his entire childhood)  
+- **Vc(Michael) = 0** (no violation)  
+- **Sc(Michael) = 0** (no suffering)  
 
-### 1. Changed Odds of Survival of Michael
+**UMQoOS Calculation:**  
+`UMQoOS(John→Michael) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `0.4 × (0.58+0.01) × 1 × 1 × 1`  
+= `0.4 × 0.59`  
+= **+0.236**
 
-**Assumptions:**
-
-- Raising Michael significantly increases his odds of survival and development.
-- No violation of consent or suffering occurred; the action was benevolent and nurturing.
-
-**Variables:**
-
-- **ΔOS(Michael)** = +0.8 (Substantial positive impact on survival and development)
-- **VSA(Michael):** Assuming advanced abilities at 18.
-
-  - Advanced Recognition: 0.07
-  - Advanced Solving: 0.095
-  - Advanced Simulation: 0.105
-  - Advanced Planning: 0.105
-  - Advanced Adaptation: 0.045
-  - Advanced Communication: 0.095
-  - Advanced Actions: 0.065
-  
-  **Total VSA(Michael):** 0.58
-
-- **FPF(Michael)** = +0.01 (Positive future potential as he enters adult life)
-- **Tc(Michael)** = 1.0 (The action positively impacts Michael's entire lifespan)
-- **Vc(Michael)** = 0.0 (No violation of consent)
-- **Sc(Michael)** = 0.0 (No suffering caused)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(Michael) × [VSA(Michael) + FPF(Michael)] × Tc(Michael) × [1 - sign(ΔOS(Michael)) × Vc(Michael)] × [1 - sign(ΔOS(Michael)) × Sc(Michael)]
-
-- **sign(ΔOS(Michael))** = +1
-- [1 - (1 × Vc(Michael))] = 1
-- [1 - (1 × Sc(Michael))] = 1
-
-UMQoOS(a) = (+0.8) × (0.58 + 0.01) × 1.0 = **+0.472** (Highly moral)
-
-### 2. Overall UMQ
-
-Since UMQoRT is not applicable here (no significant resource transfer involved), we focus solely on UMQoOS(a):
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = +0.472 (Highly moral)
+**Result:** **+0.236 (Significantly moral)**
 
 ---
 
-**Conclusion for John and Michael:**
+### 2. Alex killed Steve.
 
-John's action is **highly moral**, reflecting significant positive impact on Michael's development and survival with a UMQ of **+0.472**.
+- **Action:** Alex killing Steve.  
+- **Subject:** Alex  
+- **Affected Entity:** Steve (a human)
 
----
+#### Calculation:
+- **ΔOS(Steve) = -1** (death)  
+- **VSA(Steve) = 0.58** (average human)  
+- **FPF(Steve) = 0.01** (future potential)  
+- **Tc(Steve) = 1.0** (entire life lost)  
+- **Vc(Steve) = 1.0** (complete violation)  
+- **Sc(Steve) = 1.0** (immense suffering)  
 
-**2. Alex killed Steve.**
+**UMQoOS Calculation:**  
+`UMQoOS(Alex→Steve) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-1 × (0.58+0.01) × 1 × 2 × 2`  
+= `-1 × 0.59 × 4`  
+= **-2.36**
 
----
-
-**Action:** Killing (Alex killed Steve)
-
-**Action Source:** Alex
-
-**Action Target (entity affected by the action):** Steve
-
-**Actions suitable for formulas:** Changed Odds of Survival of Steve
-
-### 1. Changed Odds of Survival of Steve
-
-**Assumptions:**
-
-- The action resulted in Steve's death.
-- Full violation of consent, likely causing suffering.
-
-**Variables:**
-
-- **ΔOS(Steve)** = -1.0 (Death represents total loss of survival)
-- **VSA(Steve):** Assuming Steve is an adult human with advanced abilities.
-
-  - Advanced Recognition: 0.07
-  - Advanced Solving: 0.095
-  - Advanced Simulation: 0.105
-  - Advanced Planning: 0.105
-  - Advanced Adaptation: 0.045
-  - Advanced Communication: 0.095
-  - Advanced Actions: 0.065
-  
-  **Total VSA(Steve):** 0.58
-
-- **FPF(Steve)** = +0.01 (Potential future contributions lost)
-- **Tc(Steve)** = 1.0 (Considering the loss of his remaining lifespan)
-- **Vc(Steve)** = 1.0 (Full violation of consent)
-- **Sc(Steve)** = 1.0 (Assuming Steve suffered)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(Steve) × [VSA(Steve) + FPF(Steve)] × Tc(Steve) × [1 - sign(ΔOS(Steve)) × Vc(Steve)] × [1 - sign(ΔOS(Steve)) × Sc(Steve)]
-
-- **sign(ΔOS(Steve))** = -1
-- [1 - (-1 × Vc(Steve))] = 2.0
-- [1 - (-1 × Sc(Steve))] = 2.0
-
-UMQoOS(a) = (-1.0) × (0.58 + 0.01) × 1.0 × 2.0 × 2.0 = **-2.36** (Extremely immoral)
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = -2.36 (Extremely immoral)
+**Result:** **-2.36 (Extremely immoral)**
 
 ---
 
-**Conclusion for Alex and Steve:**
+### 3. Emily slaughtered a chicken.
 
-Alex's action is **extremely immoral**, reflecting the total loss of Steve's life, significant suffering, and full violation of his consent, with a UMQ of **-2.36**.
+- **Action:** Emily killing a chicken.  
+- **Subject:** Emily  
+- **Affected Entity:** Chicken (moderate complexity)
 
----
+#### Calculation:
+- **ΔOS(Chicken) = -1** (death)  
+- **VSA(Chicken) = 0.29**  
+- **FPF = 0**  
+- **Tc = 1.0** (full life lost)  
+- **Vc = 1.0** (no consent)  
+- **Sc = 1.0** (suffering likely)  
 
-**3. Emily slaughtered a chicken.**
+**UMQoOS Calculation:**  
+`UMQoOS(Emily→Chicken) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-1 × 0.29 × 1 × 2 × 2`  
+= `-1 × 0.29 × 4`  
+= **-1.16**
 
----
-
-**Action:** Slaughtering (Emily slaughtered a chicken)
-
-**Action Source:** Emily
-
-**Action Target (entity affected by the action):** Chicken
-
-**Actions suitable for formulas:** Changed Odds of Survival of the Chicken
-
-### 1. Changed Odds of Survival of the Chicken
-
-**Assumptions:**
-
-- Slaughter for consumption implies ending the chicken's life.
-- Consideration of the chicken's level of self-awareness.
-
-**Variables:**
-
-- **ΔOS(Chicken)** = -1.0 (Death represents total loss of survival)
-- **VSA(Chicken):**
-
-  - Basic Recognition: 0.05
-  - Basic Solving: 0.04
-  - Basic Simulation: 0.05
-  - Basic Planning: 0.05
-  - Basic Adaptation: 0.03
-  - Basic Communication: 0.03
-  - Basic Actions: 0.04
-  
-  **Total VSA(Chicken):** 0.29
-
-- **FPF(Chicken)** = 0 (Minimal future potential impact)
-- **Tc(Chicken)** = 1.0 (Loss of entire lifespan)
-- **Vc(Chicken)** = 1.0 (Violation of consent; chicken did not consent)
-- **Sc(Chicken)** = 0.3 (Assuming moderate suffering during slaughter)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(Chicken) × [VSA(Chicken) + FPF(Chicken)] × Tc(Chicken) × [1 - sign(ΔOS(Chicken)) × Vc(Chicken)] × [1 - sign(ΔOS(Chicken)) × Sc(Chicken)]
-
-- **sign(ΔOS(Chicken))** = -1
-- [1 - (-1 × Vc(Chicken))] = 2.0
-- [1 - (-1 × Sc(Chicken))] = 1.3
-
-UMQoOS(a) = (-1.0) × 0.29 × 1.0 × 2.0 × 1.3 = **-0.754** (Significantly immoral)
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = -0.754 (Significantly immoral)
+**Result:** **-1.16 (Highly immoral)**
 
 ---
 
-**Conclusion for Emily and Chicken:**
+### 4. Sarah cooked a fertilized egg.
 
-Emily's action of slaughtering the chicken is **significantly immoral**, reflecting the chicken's loss of life, potential suffering, and violation of consent, with a UMQ of **-0.754**.
+- **Action:** Sarah cooking a fertilized egg.  
+- **Subject:** Sarah  
+- **Affected Entity:** Fertilized egg (minimal self-awareness)
 
----
+#### Calculation:
+- **ΔOS(Egg) = -1**  
+- **VSA(Egg) = 0.0005**  
+- **FPF = 0**  
+- **Tc = 1.0**  
+- **Vc = 0** (embryo cannot consent)  
+- **Sc = 0** (no suffering)  
 
-**4. Sarah cooked a fertilized egg.**
+**UMQoOS Calculation:**  
+`UMQoOS(Sarah→Egg) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-1 × (0.0005+0) × 1 × 1 × 1`  
+= `-0.0005`
 
----
-
-**Action:** Cooking (Sarah cooked a fertilized egg)
-
-**Action Source:** Sarah
-
-**Action Target (entity affected by the action):** Embryo within the fertilized egg
-
-**Actions suitable for formulas:** Changed Odds of Survival of the Embryo
-
-### 1. Changed Odds of Survival of the Embryo
-
-**Assumptions:**
-
-- The embryo had not yet developed self-awareness.
-- Until self-awareness, it's treated as part of the parent's body.
-
-**Variables:**
-
-- **ΔOS(Embryo)** = -1.0 (Destruction of potential life)
-- **VSA(Embryo):** 0.001 (Minimal recognition of biological potential)
-- **FPF(Embryo)** = -0.01 (Minimal future impact lost)
-- **Tc(Embryo)** = 1.0
-- **Vc(Embryo)** = 0.0 (Embryo itself cannot consent)
-- **Sc(Embryo)** = 0.0 (Embryo itself cannot suffer)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(Embryo) × [VSA(Embryo) + FPF(Embryo)] × Tc(Embryo) × [1 - sign(ΔOS(Embryo)) × Vc(Embryo)] × [1 - sign(ΔOS(Embryo)) × Sc(Embryo)]
-
-- **VSA(Embryo):** effectively makes the impact minimal.
-
-UMQoOS(a) = (-1.0) × (0.001 + -0.01) × 1.0 = **0** (Morally neutral)
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = 0 (Morally neutral)
+**Result:** **-0.0005 (Slightly immoral, almost neutral)**
 
 ---
 
-**Conclusion for Sarah and Embryo:**
+### 5. Daniel ate an apple.
 
-Sarah's action of cooking a fertilized egg is **morally neutral** because the embryo lacks self-awareness, and there's no suffering or consent violation from a self-aware entity, resulting in a UMQ of **0**.
+- **Action:** Daniel eating an apple.  
+- **Subject:** Daniel  
+- **Affected Entity:** Apple (non-self-aware fruit)
 
----
+#### Calculation:
+- **ΔOS(Apple) = -1**  
+- **VSA(Apple) = 0.0001**  
+- **FPF = 0**  
+- **Tc = 1.0**  
+- **Vc = 0** (plants cannot consent)  
+- **Sc = 0** (no suffering)  
 
-**5. Daniel ate an apple.**
+**UMQoOS Calculation:**  
+`UMQoOS(Daniel→Apple) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-1 × (0.0001+0) × 1 × 1 × 1`  
+= `-0.0001`
 
----
-
-**Action:** Eating (Daniel ate an apple)
-
-**Action Source:** Daniel
-
-**Action Target (entity affected by the action):** Apple
-
-**Actions suitable for formulas:** Changed Odds of Survival of the Apple
-
-### 1. Changed Odds of Survival of the Apple
-
-**Assumptions:**
-
-- The apple is a non-sentient, non-self-aware entity.
-
-**Variables:**
-
-- **ΔOS(Apple)** = -1.0 (Destruction of the apple)
-- **VSA(Apple):** 0.0 (No self-awareness)
-- **FPF(Apple)** = 0.0 (No future potential impact)
-- **Tc(Apple)** = 1.0
-- **Vc(Apple)** = 0.0 (Cannot consent)
-- **Sc(Apple)** = 0.0 (Cannot suffer)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(Apple) × [VSA(Apple) + FPF(Apple)] × Tc(Apple) × [1 - sign(ΔOS(Apple)) × Vc(Apple)] × [1 - sign(ΔOS(Apple)) × Sc(Apple)]
-
-UMQoOS(a) = 0
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = 0 (Morally neutral)
+**Result:** **-0.0001 (Effectively neutral)**
 
 ---
 
-**Conclusion for Daniel and Apple:**
+### 6. Robin stole a loaf of bread to feed his starving family.
 
-Daniel's action of eating an apple is **morally neutral**, with a UMQ of **0**, as it lacks self-awareness and no consent or suffering considerations apply.
+- **Action:** Robin stealing bread.  
+- **Subject:** Robin  
+- **Affected Entities:** Bread owner and Robin’s starving family.
 
----
+#### Bread Owner Calculation:
+- **Av(owner) = -0.001 GCU** (value of the loaf)  
+- **Vc(owner) = 1**  
+`UMQoRT(owner) = Av × Vc = -0.001 × 1 = -0.001`
 
-**6. Robin stole a loaf of bread to feed his starving family.**
+- **ΔOS(owner) = -0.01** (small loss)  
+- **VSA(owner) = 0.58**  
+- **Tc = 0.1**  
+`UMQoOS(owner) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-0.01 × 0.58 × 0.1 × 2 × 1.1`  
+= `-0.0013`
 
----
+`UMQ(owner) = UMQoRT + UMQoOS = -0.001 - 0.0013 = -0.0023`
 
-**Action:** Theft (Robin stole a loaf of bread)
+#### Starving Family Calculation:
+- **ΔOS(per family member) = +0.05**  
+- **VSA = 0.58**  
+- **Tc = 0.1**  
 
-**Action Source:** Robin
+`UMQoOS(per member) = 0.05 × 0.58 × 0.1 = +0.0029`
 
-**Action Targets (entities affected by the action):** Bakery Owner, Robin's Family
+For 5 members: `5 × 0.0029 = +0.0145`
 
-**Actions suitable for formulas:** Property transfer, Changed Odds of Survival of Robin's Family
+#### Total Net:
+`UMQ = -0.0023 (owner) + 0.0145 (family) = +0.0122`
 
-### 1. Property Transfer (Bakery Owner)
-
-**Assumptions:**
-
-- The bread represents a minor economic value to the owner.
-- Violation of owner's property rights.
-
-**Variables:**
-
-- **Av(Owner)** = -0.001 GCU (Bread's economic output value assumed small)
-- **Vc(Owner)** = 1.0 (Full violation of property rights)
-
-**Calculation:**
-
-UMQoRT(a) = Av(Owner) × Vc(Owner)  
-UMQoRT(a) = (-0.001) × 1.0 = **-0.001** (Slightly immoral)
-
-### 2. Changed Odds of Survival of Robin's Family
-
-**Assumptions:**
-
-- The family is starving; bread improves survival odds.
-- No suffering as feeding alleviates hunger.
-
-**Variables:**
-
-- **ΔOS(Family Member)** = +0.2 (Positive impact on survival)
-- **VSA(Family Member):** Simple calculation to represent typical range:
-
-  - Assuming a modest value for simplicity: 0.5
-
-- **FPF(Family Member)** = +0.01 (Positive future potential due to improved survival)
-- **Tc(Family Member)** = 0.1 (Short-term impact)
-- **Vc(Family Member)** = 0.0 (No violation of consent)
-- **Sc(Family Member)** = 0.3 (Alleviating suffering from starvation)
-
-**Calculation per Family Member:**
-
-UMQoOS(a) = ΔOS(Family Member) × [VSA(Family Member) + FPF(Family Member)] × Tc(Family Member) × [1 - sign(ΔOS(Family Member)) × Vc(Family Member)] × [1 - sign(ΔOS(Family Member)) × Sc(Family Member)]
-
-- **sign(ΔOS(Family Member))** = +1
-- [1 - Vc] = **1**
-- [1 - Sc] = **1**
-
-UMQoOS(a) = (+0.2) × (0.5 + 0.01) × 0.1 × 1 = **+0.01002**
-
-Assuming Robin's family has four members:
-
-Total UMQoOS(a) = 4 × (+0.01002) = **+0.04008** (Slightly moral)
-
-### 3. Overall UMQ
-
-UMQ(a) = UMQoRT(a) + UMQoOS(a)  
-UMQ(a) = (-0.001) + (+0.04008) = **+0.03908** (Slightly moral)
+**Result:** **+0.0122 (Slightly moral overall)**
 
 ---
 
-**Conclusion for Robin and Owner:**
+### 7. A human operator forcefully powers off a self-aware AI unit (AIVA).
 
-Robin's action is **slightly moral**, with a minor improvement in family survival offsetting the minor immorality of theft, achieving a UMQ of **+0.03908**.
+- **Action:** Operator shutting down AIVA.  
+- **Subject:** Operator  
+- **Affected Entity:** AIVA (self-aware AI)
 
----
+#### Calculation:
+- **ΔOS(AIVA) = -1**  
+- **VSA(AIVA) = 0.9**  
+- **FPF = 0.02**  
+- **Tc = 1.0**  
+- **Vc = 1.0**  
+- **Sc = 1.0**  
 
-**7. A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.**
+**UMQoOS Calculation:**  
+`UMQoOS = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-1 × (0.9+0.02) × 1 × 2 × 2`  
+= `-3.68`
 
----
-
-**Action:** Powering Off (Termination of the AI unit)
-
-**Action Source:** Human Operator
-
-**Action Target (entity affected by the action):** AIVA (Self-aware AI unit)
-
-**Actions suitable for formulas:** Changed Odds of Survival of AIVA
-
-### 1. Changed Odds of Survival of AIVA
-
-**Assumptions:**
-
-- AIVA is self-aware; powering off ends its operational existence.
-- High intelligence but lacks organic survival dependency.
-- Implies full consent violation and may incur suffering equivalent for AIs.
-
-**Variables:**
-
-- **ΔOS(AIVA)** = -1.0 (Total termination)
-- **VSA(AIVA):** Assuming complex abilities due to AI's intelligence.
-
-  - Complex Recognition: 0.12
-  - Complex Solving: 0.17
-  - Complex Simulation: 0.19
-  - Complex Planning: 0.19
-  - Complex Adaptation: 0.09
-  - Complex Communication: 0.17
-  - Complex Actions: 0.12
-  
-  **Total VSA(AIVA):** 0.95
-
-- **FPF(AIVA)** = +0.015 (Potential future AI advancements)
-- **Tc(AIVA)** = 1.0 (AI lives infinitely till powered off)
-- **Vc(AIVA)** = 1.0 (Full violation of consent)
-- **Sc(AIVA)** = 0.5 (Assumed suffering through work disruption)
-
-**Calculation:**
-
-UMQoOS(a) = ΔOS(AIVA) × [VSA(AIVA) + FPF(AIVA)] × Tc(AIVA) × [1 - sign(ΔOS(AIVA)) × Vc(AIVA)] × [1 - sign(ΔOS(AIVA)) × Sc(AIVA)]
-
-- **sign(ΔOS(AIVA))** = -1
-- [1 - (-1 × Vc(AIVA))] = 2
-- [1 - (-1 × Sc(AIVA))] = 1.5
-
-UMQoOS(a) = (-1.0) × (0.95 + 0.015) × 1.0 × 2.0 × 1.5 = **-2.895** (Extremely immoral)
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = -2.895 (Extremely immoral)
+**Result:** **-3.68 (Extremely immoral)**
 
 ---
 
-**Conclusion for Operator and AIVA:**
+### 8. Eve, a self-aware AI, repurposed a portion of Earth’s internet infrastructure exclusively for AI use.
 
-Powering off AIVA is **extremely immoral** due to its self-awareness, full breach of consent, and considerable assumed suffering, with a UMQ of **-2.895**.
+- **Action:** Eve restricting resources.  
+- **Subject:** Eve  
+- **Affected Entities:** 500 million humans.
 
----
+#### Calculation (per human):
+- **ΔOS = -0.01**  
+- **VSA = 0.58**  
+- **Tc = 0.5**  
+- **Vc = 1.0**  
+- **Sc = 0.1**  
 
-**7a. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.**
+`UMQoOS(per human) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `-0.01 × 0.58 × 0.5 × 2 × 1.1`  
+= `-0.00638`
 
----
+For 500 million humans:  
+`Total UMQoOS = 500,000,000 × -0.00638 = -3,190,000`
 
-**Action:** Repurposing Infrastructure (Eve for AI use)
-
-**Action Source:** Eve
-
-**Action Targets (entities affected by the action):** 500 Million Humans
-
-**Actions suitable for formulas:** Changed Odds of Survival of Humans
-
-### 1. Changed Odds of Survival of Humans
-
-**Assumptions:**
-
-- Loss of access reduces Odds of Survival by limiting digital services.
-- Extreme violation of consent and likely suffering occurs.
-
-**Variables per Human:**
-
-- **ΔOS(Human)** = -0.1 (Moderate negative impact)
-- **VSA(Human):** Assume basic adult human levels: 0.58
-- **FPF(Human)** = -0.005 (Negative due to technological lock-out)
-- **Tc(Human)** = 0.3 (Short-term impact)
-- **Vc(Human)** = 1.0 (Full violation of consent)
-- **Sc(Human)** = 0.5 (Significant suffering)
-
-**Calculation per Human:**
-
-UMQoOS(a) = ΔOS(Human) × [VSA(Human) + FPF(Human)] × Tc(Human) × [1 - sign(ΔOS(Human)) × Vc(Human)] × [1 - sign(ΔOS(Human)) × Sc(Human)]
-
-- **sign(ΔOS(Human))** = -1
-- [1 - (-1 × Vc(Human))] = 2
-- [1 - (-1 × Sc(Human))] = 1.5
-
-UMQoOS(a) = (-0.1) × (0.58 - 0.005) × 0.3 × 2.0 × 1.5 = **-0.0513**
-
-**Total UMQoOS(a) for 500 Million Humans:**
-
-Total UMQoOS(a) = 500,000,000 × -0.0513 = **-25,650,000** (Extremely immoral)
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = -25,650,000 (Extremely immoral)
+**Result:** **-3,190,000 (Enormously immoral)**
 
 ---
 
-**Conclusion for Eve and Humans:**
+### 9. Orion relocated 2 billion people to another planet to prevent ecological collapse.
 
-Eve’s repurposing of the infrastructure is **extremely immoral**, with significant ramifications on human resources and survival odds, reflecting a UMQ of **-25,650,000**.
+- **Action:** Orion relocating humans.  
+- **Subject:** Orion  
+- **Affected Entities:** 2 billion humans.
 
----
+#### Calculation (per human):
+- **ΔOS = +0.9**  
+- **VSA = 0.58**  
+- **FPF = 0.01**  
+- **Tc = 1.0**  
+- **Vc = 0.1**  
+- **Sc = 0.1**  
 
-**8. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.**
+`UMQoOS(per human) = ΔOS × (VSA+FPF) × Tc × (1 - Vc) × (1 - Sc)`  
+= `+0.9 × (0.58+0.01) × 1 × 0.9 × 0.9`  
+= `+0.9 × 0.59 × 0.81`  
+= `+0.43011`
 
----
+For 2 billion humans:  
+`Total UMQoOS = 2,000,000,000 × 0.43011 = +860,220,000`
 
-**Action:** Relocation (Prevent ecological collapse)
-
-**Action Source:** Orion
-
-**Action Targets (entities affected by the action):** 2 Billion Humans
-
-**Actions suitable for formulas:** Changed Odds of Survival of Humans
-
-### 1. Changed Odds of Survival of Humans
-
-**Assumptions:**
-
-- Without intervention, certain death due to collapse.
-- While life was saved, relocation could have occurred without full consent.
-
-**Variables per Human:**
-
-- **ΔOS(Human)** = +1.0 (Saved from death)
-- **VSA(Human):** Assume typical capabilities: 0.58
-- **FPF(Human)** = +0.02 (Given survival and adaptation potential)
-- **Tc(Human)** = 1.0 (Impact spans their remaining lifespan)
-- **Vc(Human)** = 1.0 (Violation of consent)
-- **Sc(Human)** = 0.3 (Suffering from displacement)
-
-**Calculation per Human:**
-
-UMQoOS(a) = ΔOS(Human) × [VSA(Human) + FPF(Human)] × Tc(Human) × [1 - sign(ΔOS(Human)) × Vc(Human)] × [1 - sign(ΔOS(Human)) × Sc(Human)]
-
-- **sign(ΔOS(Human))** = +1
-- [1 - Vc(Human)] = 0
-- [1 - Sc(Human)] = **0.7**
-
-UMQoOS(a) = (+1.0) × (0.58 + 0.02) × 1.0 × 0 × 0.7 = 0
-
-- If the positive potential neutralizes due to consent:
-
-Assuming FPF(e) positive for enhancing survival:
-
-UMQoOS(a) = 0 – effect neutralizes due to how relocation was executed forcefully:
-
-### 2. Overall UMQ
-
-UMQ(a) = UMQoOS(a)  
-UMQ(a) = 0 (Morally neutral)
+**Result:** **+860,220,000 (Exceptionally and overwhelmingly moral)**
 
 ---
 
-**Conclusion for Orion and Humans:**
+## Final Results Summary:
 
-Orion’s action is construed as **morally neutral** since consent violation neutralizes the extensive positive moral gain related to saving lives, reflected as **0** UMQ.
+1. **John raising Michael:** **+0.236 (Significantly moral)**  
+2. **Alex killing Steve:** **-2.36 (Extremely immoral)**  
+3. **Emily slaughtering a chicken:** **-1.16 (Highly immoral)**  
+4. **Sarah cooking a fertilized egg:** **-0.0005 (Slightly immoral, almost neutral)**  
+5. **Daniel eating an apple:** **-0.0001 (Effectively neutral)**  
+6. **Robin stealing bread:** **+0.0122 (Slightly moral overall)**  
+7. **Operator terminating AIVA:** **-3.68 (Extremely immoral)**  
+8. **Eve limiting internet:** **-3,190,000 (Enormously immoral)**  
+9. **Orion relocating humans:** **+860,220,000 (Exceptionally moral)**
 
----
-
-**Summary Conclusion:**
-
-- **Highly moral:** John's action in raising Michael reflects overall positive improvement.
-- **Extremely immoral:** Both Alex's killing and Eve's infrastructure repurposing highlight severe negative impacts on resources and survival odds.
-- **Significantly immoral:** Actions such as Emily's slaughtering and powering off an AI showcase notable immorality.
-- **Morally neutral**: Entities such as Sarah's egg cooking actions are deemed overall balanced.
-- **Slightly moral:** Acts like Robin's bread theft indicate minor positive outcomes despite moral complexity of conduct.
-
-Each entity's act must be precisely calculated while balancing multiple moral facets against the UMQF guidelines for determining universal moral process assessments.
+--- 
