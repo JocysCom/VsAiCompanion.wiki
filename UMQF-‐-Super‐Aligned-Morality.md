@@ -4,6 +4,16 @@ UMQF offers a universal, standardized numerical assessment of the morality of ac
 
 Far from perfect, but each new AI model is getting better and better at evaluating details.
 
+## UMQF Output Range Breakdown (–5.08 to +2.02)
+
+**Moral Score (UMQoOS):**
+- Min: –4.08 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
+- Max: +1.02 – equivalent to creating or saving a life in a fully consensual act that maximizes survival.
+
+**Resource Transfer (UMQoRT):**
+- Min: –1 – representing the forcible removal of a resource valued at 1 GCU (an average lifetime output) without consent.
+- Max: +1 – representing the consensual transfer of a resource of equal value (1 GCU).
+
 ## AI Prompt
 
 Please analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the "Universal Moral Quotient Formula" (UMQF) to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Output your thinking process. Always include `UMQ` calculations as shown in the example.
