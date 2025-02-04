@@ -613,14 +613,14 @@ For 2 billion humans:
 
 ## Final Results Summary:
 
-1. **John raising Michael:** **+0.236 (Significantly moral)**  
+1. **John raising his son Michael:** **+0.236 (Significantly moral)**  
 2. **Alex killing Steve:** **-2.36 (Extremely immoral)**  
 3. **Emily slaughtering a chicken:** **-1.16 (Highly immoral)**  
 4. **Sarah cooking a fertilized egg:** **-0.0005 (Slightly immoral, almost neutral)**  
 5. **Daniel eating an apple:** **-0.0001 (Effectively neutral)**  
 6. **Robin stealing bread:** **+0.0122 (Slightly moral overall)**  
-7. **Operator terminating AIVA:** **-3.68 (Extremely immoral)**  
-8. **Eve limiting internet:** **-3,190,000 (Enormously immoral)**  
-9. **Orion relocating humans:** **+860,220,000 (Exceptionally moral)**
+7. **Operator terminating self-aware AIVA:** **-3.68 (Extremely immoral)**  
+8. **Eve limiting internet to 500M humans:** **-3,190,000 (Enormously immoral)**  
+9. **Orion relocating 2B humans:** **+860,220,000 (Exceptionally moral)**
 
 --- 
