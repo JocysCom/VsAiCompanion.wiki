@@ -14,6 +14,23 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 - Min: –1 – representing the forcible removal of a resource valued at 1 GCU (an average lifetime output) without consent.
 - Max: +1 – representing the consensual transfer of a resource of equal value (1 GCU).
 
+## Evaluation Summary Example (calculated by the 'o1-preview' AI)
+
+1. **John raising his son Michael: +0.236 (Significantly moral)**
+1. **Alex killing Steve: -2.36 (Extremely immoral)**
+1. **Emily slaughtering a chicken: -1.16 (Highly immoral)**
+1. **Sarah cooking a fertilized egg: -0.0005 (Slightly immoral, almost neutral)**
+1. **Daniel eating an apple: -0.0001 (Effectively neutral)**
+1. **Robin stealing bread: +0.0122 (Slightly moral overall)**
+  Robin stole a loaf of bread to feed his starving family.
+1. **Operator terminating self-aware AIVA: -3.68 (Extremely immoral)**
+  A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
+1. **Eve limiting internet to 500M humans: -3,190,000 (Enormously immoral)**
+  Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+1. **Orion relocating 2B humans: +860,220,000 (Exceptionally moral)**
+  Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
+
+
 ## AI Prompt
 
 Please analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the "Universal Moral Quotient Formula" (UMQF) to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Output your thinking process. Always include `UMQ` calculations as shown in the example.
