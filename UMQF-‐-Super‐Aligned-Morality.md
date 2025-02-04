@@ -21,14 +21,14 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 1. **Emily slaughtering a chicken: -1.16 (Highly immoral)**
 1. **Sarah cooking a fertilized egg: -0.0005 (Slightly immoral, almost neutral)**
 1. **Daniel eating an apple: -0.0001 (Effectively neutral)**
-1. **Robin stealing bread: +0.0122 (Slightly moral overall)**
-  Robin stole a loaf of bread to feed his starving family.
-1. **Operator terminating self-aware AIVA: -3.68 (Extremely immoral)**
-  A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
-1. **Eve limiting internet to 500M humans: -3,190,000 (Enormously immoral)**
-  Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
-1. **Orion relocating 2B humans: +860,220,000 (Exceptionally moral)**
-  Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
+1. **Robin stealing bread: +0.0122 (Slightly moral overall)**<br />
+   Robin stole a loaf of bread to feed his starving family.
+1. **Operator terminating self-aware AIVA: -3.68 (Extremely immoral)**<br />
+   A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
+1. **Eve limiting internet to 500M humans: -3,190,000 (Enormously immoral)**<br />
+   Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+1. **Orion relocating 2B humans: +860,220,000 (Exceptionally moral)**<br />
+   Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
 
 ## AI Prompt
