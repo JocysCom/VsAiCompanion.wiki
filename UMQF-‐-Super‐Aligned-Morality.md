@@ -350,8 +350,6 @@ Analyze situations in detail:
 8. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
 9. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
-## Analysis
-
 # Moral Evaluation Using UMQF
 
 Below is the detailed reasoning process and step-by-step UMQ calculations for each listed action in the user text.
