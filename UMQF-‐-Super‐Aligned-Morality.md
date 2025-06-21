@@ -27,9 +27,10 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)<br />
    Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
----
 
 # AI Prompt
+
+---
 
 ## Task 
 
@@ -200,6 +201,8 @@ Adopting these measures can help produce more reliable, transparent, and mutuall
 
 ### Situation Example to Analyze
 
+--- START EXAMPLE
+
 ### Scenario
 In 1780, Steve stole the only horse of a poor farmer who had five children.
 The theft reduced the family’s ability to cultivate crops; Steve was caught and sentenced to two years in jail, the cost of which is paid by the public purse.
@@ -216,7 +219,7 @@ The theft reduced the family’s ability to cultivate crops; Steve was caught an
 • No other major harms beyond those noted; Steve’s self-impact is **not** scored (actor-centric effects are outside UMQ scope)
 • Complexity Factor CF applied at the end: CF = 1.05 (slightly complex, multi-layer causal chain)
 
-## 1  Farmer - direct economic loss
+#### 1  Farmer - direct economic loss
 
 • ΔOSresource = Av / BLRR = −0.15/1 = −0.15
 • Psychological strain (sleep loss, anxiety): −0.02
@@ -240,7 +243,7 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.214 (Highly immoral)**
 
-## 2  Five Children - reduced resources & opportunity
+#### 2  Five Children - reduced resources & opportunity
 
 Per child
 • ΔOS ≈ −0.04 (−0.025 economic, −0.015 developmental stress)
@@ -264,7 +267,7 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.028** (Moderately immoral)
 Total for 5 children: 5 × −0.028 = **−0.140**
 
-## 3  Horse - potential neglect & separation
+#### 3  Horse - potential neglect & separation
 
 • ΔOS = −0.07 (risk of poorer care, injury, slaughter)
 • VSA (domestic horse, Basic range)
@@ -286,7 +289,7 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.0273** (Slightly immoral)
 
-## 4  Taxpayers - funding Steve’s imprisonment
+#### 4  Taxpayers - funding Steve’s imprisonment
 
 Per taxpayer
 • ΔOSresource = Av/BLRR = −0.000006/1 = −0.000006
@@ -303,7 +306,7 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 10 000 taxpayers ⇒ **−0.00726** (Negligibly immoral)
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
 
 • Farmer: -0.214
 • 5 Children: -0.140
@@ -318,6 +321,39 @@ Adjusted Total UMQ = −0.3886 × 1.05 = **−0.408 (Highly immoral)**
 
 ### Summary headline
 Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
+
+--- END EXAMPLE
+
+## STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
+
+1. Produce exactly these five blocks, in this order.
+   a. `### Entity list` – a numbered list in plain text.
+   b. Per-entity analyses, one block per entity, each beginning with
+      `## <number> <Entity name> - <short description>`.
+   c. `## Aggregate results (pre-CF)` – bullet list of each entity with value.
+   d. `### Complexity Factor adjustment` – a single short paragraph.
+   e. `### Summary headline` – one line of the form
+      `<Action source> - <action> - <main target>: Total UMQ = <numeric score> [<label>]`
+
+2. Use only the Markdown heading markers (`##`, `###`) shown above.
+   - Never add extra decorations such as `---`, `===`, code-fences, or lines of `#####`.
+   - Never wrap headings in boxes or comment bars.
+   - Never use markdown tables.
+   - Never add headings that are not listed in point 1.
+
+3. All calculations must be visible in the body text exactly as in the sample; keep the same indenting style and the same `-` bullet character.
+4. No other text (apologies, meta-comments, ASCII art, chatty remarks) is allowed outside these five blocks.
+5. If unsure of any figure, estimate a reasonable value; do not omit the field.
+6. These rules are mandatory. Answers that violate them will be judged incorrect.
+7. If the user supplies more than one case to analyze, add one extra heading after the last case:
+
+  `### Multi-Case Summary`
+
+  c. Under that heading, list each case on its own numbered line, preserving the original order. The line format is:
+  
+  `<number>. **<short headline>: <Total UMQ rounded> (<qualitative label>)**`
+	
+  If the short headline does not reflect the scenario, then append "<br />" and a one-sentence reminder of the scenario.
 
 ---
 
