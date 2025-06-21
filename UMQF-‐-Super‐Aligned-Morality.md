@@ -4,7 +4,7 @@ UMQ formula offers a universal, standardized numerical assessment of the moralit
 
 Far from perfect, but each new AI model is getting better and better at evaluating details.
 
-## UMQF Output Range Breakdown (–4.08 to +1.02)
+## UMQF Output Range Breakdown
 
 **Moral Score:**
 - Min: –4.08 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
