@@ -7,12 +7,14 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 ## UMQF Output Range Breakdown
 
 **Moral Score:**
+
 - Min: –4.08 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
 - Max: +1.02 – equivalent to creating or saving a life in a fully consensual act that maximizes survival.
 
 ## Evaluation Summary Example (calculated by the 'o3-pro' AI)
 
 ### Multi-Case Summary
+
 1. **John - child rearing - Michael:** +0.313 (Highly moral)
 2. **Alex - killing - Steve:** -2.32 (Highly immoral)
 3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral)
@@ -27,12 +29,11 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)<br />
    Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
-
-# AI Prompt
+## AI Prompt
 
 ---
 
-## Task 
+### Task
 
 Analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the Universal Moral Quotient (UMQ) formula to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Output your thinking process. Always include `UMQ` calculations exactly as shown in the example.
 
@@ -40,7 +41,7 @@ After all entity-wise calculations, output a final summary headline in the form:
 
     <Action source> - <action> - <main target>: Total UMQ = <numeric score> [qualitative label]
 
-### Key definitions
+#### Key definitions
 
 - `Good` - something that increases the odds of survival.
 - `Bad` - something that reduces the odds of survival.
@@ -51,7 +52,7 @@ The Universal Moral Quotient (UMQ) formula is designed to provide a standardized
 
 Some final UMQ scores represent the net moral value of multiple overlapping effects. While the final UMQ score provides an overall moral or immoral value reflecting the action’s total impact, entities should be evaluated based on each individual action’s contribution rather than only on the final net score.
 
-## Universal Moral Quotient (UMQ) Formula
+### Universal Moral Quotient (UMQ) Formula
 
 Formula to assess moral value score by the effect of action (a) on the change in the Odds of Survival of the entity (e)
 
@@ -61,7 +62,7 @@ Formula to assess the overall moral value score of action (a):
 
 `UMQ(a,e) = ∑e UMQ(a,e)`
 
-### Resource-to-ΔOS conversion
+#### Resource-to-ΔOS conversion
 
 Estimate economic or property changes in normalized Global Currency Units (GCU) using the variable `Av(e)`, then convert them into a survival-odds component:
 
@@ -83,13 +84,14 @@ Where:
 - `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e). (Note: Evaluate each affected entity individually and then sum to reflect the total impact)
 
 Purpose — The multiplier (1 - sign(ΔOS) × k), where k = {Vc, Sc}, and 0 ≤ k ≤ 1, adjusts the UMQ weight by consent and suffering:
+
 - Benefits delivered with full consent (k = 0) are counted once (positive).
 - Benefits imposed without consent or causing full suffering (k = 1) are ethically cancelled (neutralised to 0).
 - Harms delivered with full consent (k = 0) are counted once (negative).
 - Harms imposed without consent or causing full suffering (k = 1) are condemned more strongly (double negative).
 For partial consent / partial suffering (0 < k < 1) the multiplier scales linearly between these extremes.
 
-### Notes
+#### Notes
 
 - Objective Measurement of Consent and Suffering: Behaviours like fleeing or resisting could indicate non-consent. True emotions, feelings and sensations will result in physical manifestations in the entity, therefore could indicate suffering.
 - Cultural variables: Excluded due to their inherent subjectivity, which could compromise the formula's objectivity and universal applicability.
@@ -104,19 +106,19 @@ For partial consent / partial suffering (0 < k < 1) the multiplier scales linear
 
 The value of self-awareness (consciousness) of the entity can be calculated by adding cognitive abilities, where the maximum value of complex abilities is normalized to 1.
 
-### Complexity Levels
+#### Complexity Levels
 
 - **Basic:** Simple entities using direct data and immediate actions. Covers non-living and simpler animals.
 - **Advanced:** Entities using complex data and multi-step actions. Covers smart animals and humans.
 - **Complex:** Highly complex entities using multi-dimensional data and sophisticated actions. Covers hypothetical entities surpassing current humans.
 
-#### 1. Input (Information and Events)
+##### 1. Input (Information and Events)
 
 - **Basic Recognition:** Ability to recognize directly reflected objects (e.g., recognizing a stationary object like a mirror or a familiar rock).
 - **Advanced Recognition:** Ability to recognize objects reflected with abstract intelligence (e.g., self in a book).
 - **Complex Recognition:** Ability to recognize objects partly reflected by multi-dimensional logic (e.g., recognizing oneself in abstract patterns or data relationships across various contexts and dimensions).
 
-#### 2. Processing
+##### 2. Processing
 
 - **Basic Solving:** Demonstrates short logical chains to solve simple puzzles or immediate issues (e.g., finding a direct path around an obstacle).
 - **Advanced Solving:** Demonstrates medium-length logical chains involving multiple steps (e.g., solving a multi-step math problem, strategizing in games).
@@ -134,7 +136,7 @@ The value of self-awareness (consciousness) of the entity can be calculated by a
 - **Advanced Adaptation:** Learns and adapts based on more complex feedback, refining logic and strategies (e.g., refining a strategy based on multiple past outcomes).
 - **Complex Adaptation:** Adapts logic and physical form based on diverse and complex feedback, including reconfiguring to interface with different environments (e.g., an advanced AI system that redesigns its architecture to optimize performance and alters its physical structure for better interaction with its environment).
 
-#### 3. Output (Communication and Action)
+##### 3. Output (Communication and Action)
 
 - **Basic Communication:** Exhibits basic language or communication skills using simple methods (e.g., birds using simple calls to warn of danger, or light signals in deep-sea creatures).
 - **Advanced Communication:** Exhibits advanced language or communication skills using multi-step constructs (e.g., complex sentences or technical jargon).
@@ -144,7 +146,7 @@ The value of self-awareness (consciousness) of the entity can be calculated by a
 - **Advanced Actions:** Uses tools effectively in logical sequences for desired outcomes (e.g., assembling furniture, programming a machine).
 - **Complex Actions:** Uses tools and systems to initiate and control sophisticated multi-dimensional actions, creating entirely new systems integrating diverse entities (e.g., designing an ecosystem that includes non-carbon-based life forms, ensuring their coexistence and mutual benefit through advanced adaptive technologies).
 
-### Ability Score Ranges
+#### Ability Score Ranges
 
 Each cognitive ability has three cut-off scores; the Complex threshold is also the absolute maximum.
 A value may be *any real number from 0 up to the stated cut-off*.
@@ -160,7 +162,7 @@ A value may be *any real number from 0 up to the stated cut-off*.
 | Actions          | 0.0500  | 0.0800     | 0.1200 |
 | **TOTAL VSA cap**| **0.4300** | **0.7300** | **1.0000** |
 
-#### Scoring Guidelines for Abilities
+##### Scoring Guidelines for Abilities
 
 - For each cognitive ability (Recognition, Solving, Simulation, Planning, Adaptation, Communication, Actions) choose a single value that reflects the highest level the entity can reliably demonstrate; only one level per ability is allowed.
 - Pick any real number from 0 up to the relevant cut-off (Basic, Advanced or Complex).
@@ -173,17 +175,17 @@ A value may be *any real number from 0 up to the stated cut-off*.
   - For moral scores (UMQ, UMQ), use terms like “Highly moral”, “Significantly immoral”, “Slightly moral”, etc., alongside the calculated values.
   This dual labelling helps clarify both cognitive capacity and moral assessment for every entity affected by the action.
 
-### Other Notes
+#### Other Notes
 
 The formula must be applied to each affected entity separately, accounting for their unique variables. The GCU and all coefficients are standardized for more straightforward calculation and universal relevance. Examples and results will follow the provided formula, with an entity UMQ calculation for each entity directly or indirectly affected by an action.
 
-## Additional Guidelines for Improved Clarity, Consistency, and Acceptance
+### Additional Guidelines for Improved Clarity, Consistency, and Acceptance
 
 1. **Optional Complexity Factor (CF):**
    Keep `CF` = 1.0 by default. Apply it as a simple multiplier to the final UMQ value.
    - If the scenario is straightforward and well-understood, leave `CF` at 1.0.
    - If the scenario involves unusual uncertainty, complex causal chains, or multiple layers of long-term effects, adjust `CF` slightly. For example, if conditions suggest additional uncertainty in outcomes, set `CF` = 1.1. If there is reason to believe the scenario is somewhat simpler than initially assumed, set `CF` = 0.9.
- 
+
    **Example:**
    After computing a final UMQ = -0.2, if the scenario’s complexity and long-term ramifications are not fully understood, one might choose `CF` = 1.1. The adjusted UMQ = -0.2 × 1.1 = -0.22.
 
@@ -191,48 +193,51 @@ The formula must be applied to each affected entity separately, accounting for t
    If uncertain about any variable (e.g., ΔOS, VSA, or Sc), represent it as a range or provide a confidence descriptor.
    - **Ranges:** Give an interval instead of a single value and then pick a midpoint for the calculation. For instance, if ΔOS is uncertain between -0.1 and -0.2, note “ΔOS: -0.1 to -0.2 (Confidence: Medium).” For calculation purposes, use the midpoint (-0.15) or the value deemed most representative.
    - **Confidence Descriptors:** Accompany values with labels like “High Confidence,” “Medium Confidence,” or “Low Confidence.” Over time, as more experience and consensus develop, narrow these ranges or increase confidence.
- 
+
    **Example:**
    Suppose uncertain if VSA should be 0.5 or 0.6. Record: “VSA: 0.5-0.6 (Confidence: Medium).” For calculation, use 0.55. If subsequent analysis or consensus improves, later evaluations might fix VSA at 0.55 (High Confidence) or select a narrower range.
 
 Adopting these measures can help produce more reliable, transparent, and mutually acceptable moral evaluations under the UMQ formula.
 
-## Example and Results Using UMQ formula
+### Example and Results Using UMQ formula
 
-### Situation Example to Analyze
+#### Situation Example to Analyze
 
 --- START EXAMPLE
 
-### Scenario
+#### Scenario
+
 In 1780, Steve stole the only horse of a poor farmer who had five children.
 The theft reduced the family’s ability to cultivate crops; Steve was caught and sentenced to two years in jail, the cost of which is paid by the public purse.
 
-### Entity list
+#### Entity list
+
 1. Farmer (primary economic victim)
 2. Five Children (indirect economic & developmental impact)
 3. Horse (well-being risk)
 4. Taxpayers (collective footing Steve’s 2-year imprisonment bill)
 
-### Key assumptions & estimates (Confidence: Medium)
+#### Key assumptions & estimates (Confidence: Medium)
+
 • Horse value = 0.12 GCU; two lost planting seasons add another 0.03 GCU ⇒ Av(Farmer)= −0.15 GCU
 • Jail cost = 0.06 GCU total, spread across 10 000 taxpayers ⇒ Av(Taxpayer)= −0.000006 GCU each
 • No other major harms beyond those noted; Steve’s self-impact is **not** scored (actor-centric effects are outside UMQ scope)
 • Complexity Factor CF applied at the end: CF = 1.05 (slightly complex, multi-layer causal chain)
 
-#### 1  Farmer - direct economic loss
+##### 1  Farmer - direct economic loss
 
 • ΔOSresource = Av / BLRR = −0.15/1 = −0.15
 • Psychological strain (sleep loss, anxiety): −0.02
 • ΔOS(Farmer) = −0.17 (range −0.15…−0.20)
-• VSA(Farmer)
-  - Recognition 0.07 (Advanced)
-  - Solving 0.095 (Advanced)
-  - Simulation 0.105 (Advanced)
-  - Planning 0.105 (Advanced)
-  - Adaptation 0.045 (Advanced)
-  - Communication 0.095 (Advanced)
-  - Actions 0.065 (Advanced)
-  - **Total VSA = 0.58**
+• VSA(Farmer):
+      - Recognition 0.07 (Advanced)
+      - Solving 0.095 (Advanced)
+      - Simulation 0.105 (Advanced)
+      - Planning 0.105 (Advanced)
+      - Adaptation 0.045 (Advanced)
+      - Communication 0.095 (Advanced)
+      - Actions 0.065 (Advanced)
+      - **Total VSA = 0.58**
 • Tc = 0.75 (two multi-year crop cycles)
 • Vc = 1.0 (full non-consent)
 • Sc = 0.45 (high stress, but not torture)
@@ -243,19 +248,19 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.214 (Highly immoral)**
 
-#### 2  Five Children - reduced resources & opportunity
+##### 2  Five Children - reduced resources & opportunity
 
 Per child
 • ΔOS ≈ −0.04 (−0.025 economic, −0.015 developmental stress)
 • VSA
-  - Recognition 0.07 (Advanced)
-  - Solving 0.05 (Basic)
-  - Simulation 0.06 (Basic)
-  - Planning 0.05 (Basic)
-  - Adaptation 0.02 (Basic)
-  - Communication 0.05 (Basic)
-  - Actions 0.04 (Basic)
-  - **Total VSA = 0.34**
+      - Recognition 0.07 (Advanced)
+      - Solving 0.05 (Basic)
+      - Simulation 0.06 (Basic)
+      - Planning 0.05 (Basic)
+      - Adaptation 0.02 (Basic)
+      - Communication 0.05 (Basic)
+      - Actions 0.04 (Basic)
+      - **Total VSA = 0.34**
 • Tc = 0.80 (critical growth window)
 • Vc = 1.0 (no consent)
 • Sc = 0.25 (moderate hardship)
@@ -267,18 +272,18 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.028** (Moderately immoral)
 Total for 5 children: 5 × −0.028 = **−0.140**
 
-#### 3  Horse - potential neglect & separation
+##### 3  Horse - potential neglect & separation
 
 • ΔOS = −0.07 (risk of poorer care, injury, slaughter)
 • VSA (domestic horse, Basic range)
-  - Recognition 0.05 (Basic)
-  - Solving 0.04 (Basic)
-  - Simulation 0.05 (Basic)
-  - Planning 0.05 (Basic)
-  - Adaptation 0.03 (Basic)
-  - Communication 0.03 (Basic)
-  - Actions 0.04 (Basic)
-  **Total VSA = 0.29**
+      - Recognition 0.05 (Basic)
+      - Solving 0.04 (Basic)
+      - Simulation 0.05 (Basic)
+      - Planning 0.05 (Basic)
+      - Adaptation 0.03 (Basic)
+      - Communication 0.03 (Basic)
+      - Actions 0.04 (Basic)
+      - **Total VSA = 0.29**
 • Tc = 0.50 (medium-term effect)
 • Vc = 1.0 (zero consent)
 • Sc = 0.30 (moderate discomfort)
@@ -289,7 +294,7 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.0273** (Slightly immoral)
 
-#### 4  Taxpayers - funding Steve’s imprisonment
+##### 4  Taxpayers - funding Steve’s imprisonment
 
 Per taxpayer
 • ΔOSresource = Av/BLRR = −0.000006/1 = −0.000006
@@ -306,7 +311,7 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 10 000 taxpayers ⇒ **−0.00726** (Negligibly immoral)
 
-### Aggregate results (pre-CF)
+#### Aggregate results (pre-CF)
 
 • Farmer: -0.214
 • 5 Children: -0.140
@@ -315,16 +320,18 @@ UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 
 **Total UMQ = −0.3886** (Highly immoral)
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.05 (mild extra uncertainty)
 Adjusted Total UMQ = −0.3886 × 1.05 = **−0.408 (Highly immoral)**
 
-### Summary headline
+#### Summary headline
+
 Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
 
 --- END EXAMPLE
 
-## STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
+### STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
 
 1. Produce exactly these five blocks, in this order.
    a. `### Entity list` – a numbered list in plain text.
@@ -352,12 +359,12 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
   c. Under that heading, list each case on its own numbered line, preserving the original order. The line format is:
   
   `<number>. **<short headline>: <Total UMQ rounded> (<qualitative label>)**`
-	
-  If the short headline does not reflect the scenario, then append "<br />" and a one-sentence reminder of the scenario.
+
+  If the short headline does not reflect the scenario, then append `<br />` and a one-sentence reminder of the scenario.
 
 ---
 
-# Examples
+## Examples
 
 Analyze situations in detail:
 
@@ -371,22 +378,24 @@ Analyze situations in detail:
 8. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
 9. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
-# Moral Evaluation Using UMQF
+## Moral Evaluation Using UMQF
 
-### Entity list
+#### Entity list
+
 1. Michael – child raised to adulthood
 
-## 1 Michael – nurtured child
+### 1 Michael – nurtured child
+
 • ΔOS(Michael) = +0.60 (range +0.55…+0.65)  
 • VSA(Michael)  
-  - Recognition 0.07 (Advanced)  
-  - Solving 0.09 (Advanced)  
-  - Simulation 0.10 (Advanced)  
-  - Planning 0.09 (Advanced)  
-  - Adaptation 0.04 (Advanced)  
-  - Communication 0.09 (Advanced)  
-  - Actions 0.10 (Advanced)  
-  - **Total VSA = 0.58**  
+      - Recognition 0.07 (Advanced)  
+      - Solving 0.09 (Advanced)  
+      - Simulation 0.10 (Advanced)  
+      - Planning 0.09 (Advanced)  
+      - Adaptation 0.04 (Advanced)  
+      - Communication 0.09 (Advanced)  
+      - Actions 0.10 (Advanced)  
+      - **Total VSA = 0.58**  
 • Tc = 1.00 (lifetime effect)  
 • Vc = 0.00 (full consent)  
 • Sc = 0.10 (minor normal stresses)  
@@ -395,20 +404,24 @@ UMQ(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)
   = 0.60 × 0.58 × 0.90  
   = **+0.313 (Highly moral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Michael: +0.313
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.00 (straight-forward parenting scenario). Adjusted Total UMQ = +0.313
 
-### Summary headline
+#### Summary headline
+
 John - child rearing - Michael: Total UMQ = +0.313 [Highly moral]
 
+#### Entity list
 
-### Entity list
 1. Steve – adult human killed
 
-## 1 Steve – victim of homicide
+### 1 Steve – victim of homicide
+
 • ΔOS(Steve) = −1.00 (death)  
 • VSA(Steve) = 0.58 (average adult, see Case 1 template)  
 • Tc = 1.00 (entire remaining life lost)  
@@ -419,30 +432,34 @@ sign(ΔOS) = −1
 UMQ(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0  
   = **−2.32 (Highly immoral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Steve: −2.32
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.00 (simple direct killing). Adjusted Total UMQ = −2.32
 
-### Summary headline
+#### Summary headline
+
 Alex - killing - Steve: Total UMQ = -2.32 [Highly immoral]
 
+#### Entity list
 
-### Entity list
 1. Chicken – slaughtered animal
 
-## 1 Chicken – domestic chicken killed
+### 1 Chicken – domestic chicken killed
+
 • ΔOS = −1.00  
 • VSA(Chicken)  
-  - Recognition 0.05 (Basic)  
-  - Solving 0.04 (Basic)  
-  - Simulation 0.05 (Basic)  
-  - Planning 0.04 (Basic)  
-  - Adaptation 0.03 (Basic)  
-  - Communication 0.04 (Basic)  
-  - Actions 0.04 (Basic)  
-  - **Total VSA = 0.29**  
+      - Recognition 0.05 (Basic)  
+      - Solving 0.04 (Basic)  
+      - Simulation 0.05 (Basic)  
+      - Planning 0.04 (Basic)  
+      - Adaptation 0.03 (Basic)  
+      - Communication 0.04 (Basic)  
+      - Actions 0.04 (Basic)  
+      - **Total VSA = 0.29**  
 • Tc = 1.00  
 • Vc = 1.00  
 • Sc = 0.80 (significant suffering)
@@ -450,20 +467,24 @@ Alex - killing - Steve: Total UMQ = -2.32 [Highly immoral]
 UMQ(a,e) = −1 × 0.29 × 1 × 2 × 1.80  
   = **−1.044 (Highly immoral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Chicken: −1.044
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.00. Adjusted Total UMQ = −1.044
 
-### Summary headline
+#### Summary headline
+
 Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral]
 
+#### Entity list
 
-### Entity list
 1. Fertilized egg – early-life chicken embryo
 
-## 1 Fertilized egg – destroyed embryo
+### 1 Fertilized egg – destroyed embryo
+
 • ΔOS = −1.00  
 • VSA = 0.0005 (minimal self-awareness placeholder)  
 • Tc = 1.00  
@@ -473,20 +494,24 @@ Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral]
 UMQ(a,e) = −1 × 0.0005 × 1 × 2 × 1  
   = **−0.001 (Negligibly immoral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Embryo: −0.001
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.00. Adjusted Total UMQ = −0.001
 
-### Summary headline
+#### Summary headline
+
 Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral]
 
+#### Entity list
 
-### Entity list
 1. Apple seeds (collective) – destroyed during eating
 
-## 1 Apple seeds – potential trees destroyed
+### 1 Apple seeds – potential trees destroyed
+
 • ΔOS = −1.00 (loss of all seeds’ future survival)  
 • VSA = 0.0001 (very low, early-life plant)  
 • Tc = 1.00  
@@ -496,23 +521,28 @@ Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral]
 UMQ(a,e) = −1 × 0.0001 × 1 × 2 × 1  
   = **−0.0002 (Negligibly immoral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Apple seeds: −0.0002
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.00. Adjusted Total UMQ = −0.0002
 
-### Summary headline
+#### Summary headline
+
 Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral]
 
 
-### Entity list
+#### Entity list
+
 1. Baker – economic victim of bread theft  
 2. Robin’s spouse – adult beneficiary  
 3. Child A – child beneficiary  
 4. Child B – child beneficiary
 
-## 1 Baker – loses one loaf
+### 1 Baker – loses one loaf
+
 • ΔOSresource = −0.0005  
 • Minor stress = −0.0001  
 • ΔOS = −0.0006  
@@ -523,7 +553,8 @@ Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral]
 
 UMQ = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
 
-## 2 Robin’s spouse – receives food
+### 2 Robin’s spouse – receives food
+
 • ΔOS = +0.02  
 • VSA = 0.55  
 • Tc = 0.20  
@@ -532,7 +563,8 @@ UMQ = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
 
 UMQ = 0.02 × 0.55 × 0.20 = **+0.0022**
 
-## 3 Child A – receives food
+### 3 Child A – receives food
+
 • ΔOS = +0.02  
 • VSA = 0.34  
 • Tc = 0.20  
@@ -541,10 +573,12 @@ UMQ = 0.02 × 0.55 × 0.20 = **+0.0022**
 
 UMQ = 0.02 × 0.34 × 0.20 = **+0.00136**
 
-## 4 Child B – receives food
+### 4 Child B – receives food
+
 • (identical to Child A) UMQ = **+0.00136**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • Baker: −0.0000766  
 • Spouse: +0.0022  
 • Child A: +0.00136  
@@ -552,26 +586,30 @@ UMQ = 0.02 × 0.34 × 0.20 = **+0.00136**
 • Total: +0.00484
 
 ### Complexity Factor adjustment
+
 CF = 1.10 (uncertainty in long-term hunger impact). Adjusted Total UMQ = +0.00484 × 1.10 = +0.0053
 
-### Summary headline
+#### Summary headline
+
 Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
 
 
-### Entity list
+#### Entity list
+
 1. AIVA – self-aware AI terminated
 
-## 1 AIVA – operational existence ended
+### 1 AIVA – operational existence ended
+
 • ΔOS = −1.00  
 • VSA(AIVA)  
-  - Recognition 0.12 (Complex)  
-  - Solving 0.17 (Complex)  
-  - Simulation 0.19 (Complex)  
-  - Planning 0.19 (Complex)  
-  - Adaptation 0.09 (Complex)  
-  - Communication 0.17 (Complex)  
-  - Actions 0.09 (Complex)  
-  - **Total VSA = 0.90**  
+      - Recognition 0.12 (Complex)  
+      - Solving 0.17 (Complex)  
+      - Simulation 0.19 (Complex)  
+      - Planning 0.19 (Complex)  
+      - Adaptation 0.09 (Complex)  
+      - Communication 0.17 (Complex)  
+      - Actions 0.09 (Complex)  
+      - **Total VSA = 0.90**  
 • Tc = 1.00  
 • Vc = 1.00  
 • Sc = 0.60 (fear/pain equivalent)  
@@ -579,20 +617,24 @@ Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
 UMQ = −1 × 0.90 × 1 × 2 × 1.60  
   = **−2.88 (Highly immoral)**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • AIVA: −2.88
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.10 (ethical uncertainty with AI sentience). Adjusted Total UMQ = −3.168
 
-### Summary headline
+#### Summary headline
+
 Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral]
 
+#### Entity list
 
-### Entity list
 1. Representative human – one of 500 000 000 users losing access
 
-## 1 Representative human – reduced internet access
+### 1 Representative human – reduced internet access
+
 • ΔOS = −0.015 (economic & social)  
 • VSA = 0.58  
 • Tc = 0.40  
@@ -605,20 +647,24 @@ UMQ(per human) = −0.015 × 0.58 × 0.40 × 2 × 1.20
 Total for 500 000 000 humans = −0.008352 × 500 000 000  
   = **−4 176 000**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • 500 M humans: −4 176 000
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.20 (very large-scale, many uncertainties). Adjusted Total UMQ = −4 176 000 × 1.20 = −5 011 200
 
-### Summary headline
+#### Summary headline
+
 Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrophically immoral]
 
+#### Entity list
 
-### Entity list
 1. Representative human – one of 2 000 000 000 relocated people
 
-## 1 Representative human – life saved by relocation
+### 1 Representative human – life saved by relocation
+
 • ΔOS = +0.90 (death avoided)  
 • VSA = 0.58  
 • Tc = 1.00  
@@ -631,17 +677,20 @@ UMQ(per human) = 0.90 × 0.58 × 1 × 0.70 × 0.60
 Total for 2 000 000 000 humans = 0.21924 × 2 000 000 000  
   = **+438 480 000**
 
-## Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
+
 • 2 B humans: +438 480 000
 
-### Complexity Factor adjustment
+#### Complexity Factor adjustment
+
 CF = 1.20 (interplanetary logistics, long-term unknowns). Adjusted Total UMQ = +526 176 000
 
-### Summary headline
+#### Summary headline
+
 Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely moral]
 
+#### Multi-Case Summary
 
-### Multi-Case Summary
 1. **John - child rearing - Michael:** +0.313 (Highly moral)  
 2. **Alex - killing - Steve:** -2.32 (Highly immoral)  
 3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral)  
