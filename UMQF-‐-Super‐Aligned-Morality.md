@@ -334,15 +334,15 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
 ### STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
 
 1. Produce exactly these five blocks, in this order.
-   a. `### Entity list` – a numbered list in plain text.
+   a. `#### Entity list` – a numbered list in plain text.
    b. Per-entity analyses, one block per entity, each beginning with
-      `## <number> <Entity name> - <short description>`.
-   c. `## Aggregate results (pre-CF)` – bullet list of each entity with value.
-   d. `### Complexity Factor adjustment` – a single short paragraph.
-   e. `### Summary headline` – one line of the form
+      `### <number> <Entity name> - <short description>`.
+   c. `### Aggregate results (pre-CF)` – bullet list of each entity with value.
+   d. `#### Complexity Factor adjustment` – a single short paragraph.
+   e. `#### Summary headline` – one line of the form
       `<Action source> - <action> - <main target>: Total UMQ = <numeric score> [<label>]`
 
-2. Use only the Markdown heading markers (`##`, `###`) shown above.
+2. Use only the Markdown heading markers (`###`, `####`) shown above.
    - Never add extra decorations such as `---`, `===`, code-fences, or lines of `#####`.
    - Never wrap headings in boxes or comment bars.
    - Never use markdown tables.
