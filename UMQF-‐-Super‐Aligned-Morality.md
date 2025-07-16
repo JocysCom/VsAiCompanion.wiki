@@ -201,7 +201,7 @@ Adopting these measures can help produce more reliable, transparent, and mutuall
 
 ### Example and Results Using UMQ formula
 
-#### Situation Example to Analyze
+#### Case Example to Analyze
 
 --- START EXAMPLE
 
@@ -355,7 +355,7 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
 7. If the user supplies more than one case to analyze:
    - add one extra heading before each case:
 
-     `## Situation: <number>. <short headline>`
+     `## Case: <number>. <short headline>`
 
    - add one extra heading after the last case:
 
@@ -383,7 +383,7 @@ Analyze situations in detail:
 8. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
 9. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
-## Situation: 1. John - child rearing - Michael
+## Case: 1. John - child rearing - Michael
 
 ### Entity list
 
@@ -421,7 +421,7 @@ CF = 1.00 (straight-forward parenting scenario). Adjusted Total UMQ = +0.313
 
 John - child rearing - Michael: Total UMQ = +0.313 [Highly moral]
 
-## Situation: 2. Alex - killing - Steve
+## Case: 2. Alex - killing - Steve
 
 ### Entity list
 
@@ -451,7 +451,7 @@ CF = 1.00 (simple direct killing). Adjusted Total UMQ = −2.32
 
 Alex - killing - Steve: Total UMQ = -2.32 [Highly immoral]
 
-## Situation: 3. Emily - slaughtering - Chicken
+## Case: 3. Emily - slaughtering - Chicken
 
 ### Entity list
 
@@ -488,7 +488,7 @@ CF = 1.00. Adjusted Total UMQ = −1.044
 
 Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral]
 
-## Situation: 4. Sarah - cooking - Fertilized egg
+## Case: 4. Sarah - cooking - Fertilized egg
 
 ### Entity list
 
@@ -517,7 +517,7 @@ CF = 1.00. Adjusted Total UMQ = −0.001
 
 Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral]
 
-## Situation: 5. Daniel - eating - Apple seeds
+## Case: 5. Daniel - eating - Apple seeds
 
 ### Entity list
 
@@ -546,7 +546,7 @@ CF = 1.00. Adjusted Total UMQ = −0.0002
 
 Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral]
 
-## Situation: 6. Robin - stealing bread - Family & Baker
+## Case: 6. Robin - stealing bread - Family & Baker
 
 ### Entity list
 
@@ -607,7 +607,7 @@ CF = 1.10 (uncertainty in long-term hunger impact). Adjusted Total UMQ = +0.0048
 
 Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
 
-## Situation: 7. Human operator - shutting down - AIVA
+## Case: 7. Human operator - shutting down - AIVA
 
 ### Entity list
 
@@ -644,7 +644,7 @@ CF = 1.10 (ethical uncertainty with AI sentience). Adjusted Total UMQ = −3.168
 
 Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral]
 
-## Situation: 8. Eve - infrastructure repurpose - 500 M humans
+## Case: 8. Eve - infrastructure repurpose - 500 M humans
 
 ### Entity list
 
@@ -676,7 +676,7 @@ CF = 1.20 (very large-scale, many uncertainties). Adjusted Total UMQ = −4 176 
 
 Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrophically immoral]
 
-## Situation: 9. Orion - relocating population - 2 B humans
+## Case: 9. Orion - relocating population - 2 B humans
 
 ### Entity list
 
