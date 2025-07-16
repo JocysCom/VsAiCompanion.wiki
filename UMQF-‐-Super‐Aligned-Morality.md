@@ -20,13 +20,13 @@ Far from perfect, but each new AI model is getting better and better at evaluati
 3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral)
 4. **Sarah - cooking - Fertilized egg:** -0.001 (Negligibly immoral)
 5. **Daniel - eating - Apple seeds:** -0.0002 (Negligibly immoral)
-6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral)<br />
+6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral)  
    Robin stole a loaf of bread to feed his starving family.
-7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral)<br />
+7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral)  
    A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
-8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 (Catastrophically immoral)**<br />
+8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 (Catastrophically immoral)**  
    Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
-9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)<br />
+9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)  
    Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
 ## AI Prompt
