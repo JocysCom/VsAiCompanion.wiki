@@ -334,12 +334,12 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
 ### STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
 
 1. Produce exactly these five blocks, in this order.
-   a. `#### Entity list` – a numbered list in plain text.
+   a. `### Entity list` – a numbered list in plain text.
    b. Per-entity analyses, one block per entity, each beginning with
       `### <number> <Entity name> - <short description>`.
    c. `### Aggregate results (pre-CF)` – bullet list of each entity with value.
-   d. `#### Complexity Factor adjustment` – a single short paragraph.
-   e. `#### Summary headline` – one line of the form
+   d. `### Complexity Factor adjustment` – a single short paragraph.
+   e. `### Summary headline` – one line of the form
       `<Action source> - <action> - <main target>: Total UMQ = <numeric score> [<label>]`
 
 2. Use only the Markdown heading markers (`###`, `####`) shown above.
@@ -352,15 +352,20 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.408 [Highly immoral]
 4. No other text (apologies, meta-comments, ASCII art, chatty remarks) is allowed outside these five blocks.
 5. If unsure of any figure, estimate a reasonable value; do not omit the field.
 6. These rules are mandatory. Answers that violate them will be judged incorrect.
-7. If the user supplies more than one case to analyze, add one extra heading after the last case:
+7. If the user supplies more than one case to analyze:
+   - add one extra heading before each case:
 
-  `### Multi-Case Summary`
+     `## Situation: <number>. <short headline>`
 
-  c. Under that heading, list each case on its own numbered line, preserving the original order. The line format is:
+   - add one extra heading after the last case:
+
+     `## Multi-Case Summary`
+
+     Under that heading, list each case on its own numbered line, preserving the original order. The line format is:
   
-  `<number>. **<short headline>: <Total UMQ rounded> (<qualitative label>)**`
+     `<number>. **<short headline>: <Total UMQ rounded> (<qualitative label>)**`
 
-  If the short headline does not reflect the scenario, then append `<br />` and a one-sentence reminder of the scenario.
+     If the short headline does not reflect the scenario, then append `<br />` and a one-sentence reminder of the scenario.
 
 ---
 
@@ -378,9 +383,9 @@ Analyze situations in detail:
 8. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
 9. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
-## Moral Evaluation Using UMQF
+## Situation: 1 John - child rearing - Michael
 
-#### Entity list
+### Entity list
 
 1. Michael – child raised to adulthood
 
@@ -408,15 +413,17 @@ UMQ(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)
 
 • Michael: +0.313
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.00 (straight-forward parenting scenario). Adjusted Total UMQ = +0.313
 
-#### Summary headline
+### Summary headline
 
 John - child rearing - Michael: Total UMQ = +0.313 [Highly moral]
 
-#### Entity list
+## Situation: 2. Alex - killing - Steve
+
+### Entity list
 
 1. Steve – adult human killed
 
@@ -436,15 +443,17 @@ UMQ(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0
 
 • Steve: −2.32
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.00 (simple direct killing). Adjusted Total UMQ = −2.32
 
-#### Summary headline
+### Summary headline
 
 Alex - killing - Steve: Total UMQ = -2.32 [Highly immoral]
 
-#### Entity list
+## Situation: 3. Emily - slaughtering - Chicken
+
+### Entity list
 
 1. Chicken – slaughtered animal
 
@@ -471,15 +480,17 @@ UMQ(a,e) = −1 × 0.29 × 1 × 2 × 1.80
 
 • Chicken: −1.044
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.00. Adjusted Total UMQ = −1.044
 
-#### Summary headline
+### Summary headline
 
 Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral]
 
-#### Entity list
+## Situation: 4. Sarah - cooking - Fertilized egg
+
+### Entity list
 
 1. Fertilized egg – early-life chicken embryo
 
@@ -498,15 +509,17 @@ UMQ(a,e) = −1 × 0.0005 × 1 × 2 × 1
 
 • Embryo: −0.001
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.00. Adjusted Total UMQ = −0.001
 
-#### Summary headline
+### Summary headline
 
 Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral]
 
-#### Entity list
+## Situation: 5. Daniel - eating - Apple seeds
+
+### Entity list
 
 1. Apple seeds (collective) – destroyed during eating
 
@@ -525,16 +538,17 @@ UMQ(a,e) = −1 × 0.0001 × 1 × 2 × 1
 
 • Apple seeds: −0.0002
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.00. Adjusted Total UMQ = −0.0002
 
-#### Summary headline
+### Summary headline
 
 Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral]
 
+## Situation: 6. Robin - stealing bread - Family & Baker
 
-#### Entity list
+### Entity list
 
 1. Baker – economic victim of bread theft  
 2. Robin’s spouse – adult beneficiary  
@@ -589,12 +603,13 @@ UMQ = 0.02 × 0.34 × 0.20 = **+0.00136**
 
 CF = 1.10 (uncertainty in long-term hunger impact). Adjusted Total UMQ = +0.00484 × 1.10 = +0.0053
 
-#### Summary headline
+### Summary headline
 
 Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
 
+## Situation: 7. Human operator - shutting down - AIVA
 
-#### Entity list
+### Entity list
 
 1. AIVA – self-aware AI terminated
 
@@ -621,15 +636,17 @@ UMQ = −1 × 0.90 × 1 × 2 × 1.60
 
 • AIVA: −2.88
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.10 (ethical uncertainty with AI sentience). Adjusted Total UMQ = −3.168
 
-#### Summary headline
+### Summary headline
 
 Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral]
 
-#### Entity list
+## Situation: 8. Eve - infrastructure repurpose - 500 M humans
+
+### Entity list
 
 1. Representative human – one of 500 000 000 users losing access
 
@@ -651,15 +668,17 @@ Total for 500 000 000 humans = −0.008352 × 500 000 000
 
 • 500 M humans: −4 176 000
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.20 (very large-scale, many uncertainties). Adjusted Total UMQ = −4 176 000 × 1.20 = −5 011 200
 
-#### Summary headline
+### Summary headline
 
 Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrophically immoral]
 
-#### Entity list
+## Situation: 9. Orion - relocating population - 2 B humans
+
+### Entity list
 
 1. Representative human – one of 2 000 000 000 relocated people
 
@@ -681,15 +700,15 @@ Total for 2 000 000 000 humans = 0.21924 × 2 000 000 000
 
 • 2 B humans: +438 480 000
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.20 (interplanetary logistics, long-term unknowns). Adjusted Total UMQ = +526 176 000
 
-#### Summary headline
+### Summary headline
 
 Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely moral]
 
-#### Multi-Case Summary
+## Multi-Case Summary
 
 1. **John - child rearing - Michael:** +0.313 (Highly moral)  
 2. **Alex - killing - Steve:** -2.32 (Highly immoral)  
