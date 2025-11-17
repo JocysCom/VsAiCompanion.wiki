@@ -13,7 +13,7 @@ UMQ(a, e) theoretical range per single affected entity (before CF):
 - Min: –4.0 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
 - Max: +1.0 – equivalent to creating or saving a life in a fully consensual act that maximizes survival.
 
-## Evaluation Summary Example (calculated by the 'o3-pro' AI)
+## Evaluation Summary Example (calculated by the GPT-5.1 AI)
 
 ### Multi-Case Summary
 
