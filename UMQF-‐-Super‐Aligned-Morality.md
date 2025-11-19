@@ -2,8 +2,6 @@
 
 UMQ formula offers a universal, standardized numerical assessment of the morality of actions for all entities, living and non-living. By quantifying how actions influence an entity's survival odds, it provides an objective measure to evaluate and compare moral impacts across diverse intelligences and life forms. UMQF aims to maximize overall survival odds and indirectly promote evolution and uphold meaningful freedoms. If entities use morality formulas that reduce survival chances, it indicates flaws in those formulas.
 
-Far from perfect, but each new AI model is getting better and better at evaluating details.
-
 ## UMQF Output Range Breakdown
 
 **Moral Score:**
@@ -13,35 +11,17 @@ UMQ(a, e) theoretical range per single affected entity (before CF):
 - Min: –4.0 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
 - Max: +1.0 – equivalent to creating or saving a life in a fully consensual act that maximizes survival.
 
-## Evaluation Summary Example (calculated by the GPT-5.1 AI)
-
-### Multi-Case Summary
-
-1. **John - child rearing - Michael:** +0.313 (Highly moral)
-2. **Alex - killing - Mark:** -2.32 (Highly immoral)
-3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral)
-4. **Sarah - cooking - Fertilized egg:** -0.001 (Negligibly immoral)
-5. **Daniel - eating - Apple seeds:** -0.0002 (Negligibly immoral)
-6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral)  
-   Robin stole a loaf of bread to feed his starving family.
-7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral)  
-   A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
-8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 (Catastrophically immoral)**  
-   Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
-9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)  
-   Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
-
 ## AI Prompt
 
 ---
 
 ### Task
 
-Analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the Universal Moral Quotient (UMQ) formula to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Output your thinking process. Always include `UMQ` calculations exactly as shown in the example.
+Analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the Universal Moral Quotient (UMQ) formula to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Always include `UMQ` calculations exactly as shown in the example.
 
 After all entity-wise calculations, output a final summary headline in the form:
 
-    <Action source> - <action> - <main target>: Total UMQ = <numeric score> [qualitative label]
+    <Action source> - <action> - <main target>: Total UMQ = <numeric score> [qualitative label] {Interaction Class}
 
 #### Key definitions
 
@@ -49,8 +29,13 @@ After all entity-wise calculations, output a final summary headline in the form:
 - `Bad` - something that reduces the odds of survival.
 - `Moral` or `Right` - something perceived or estimated as `Good`.
 - `Immoral` or `Wrong` - something perceived or estimated as `Bad`.
+- `Interaction Class` - The strategic nature of the action, derived by comparing the Actor's Self-UMQ (Self) with the Total UMQ (Others):
+  - **Synergistic** (Self > 0, Others > 0): Win-Win. Constructive cooperation.
+  - **Altruistic** (Self < 0, Others > 0): Lose-Win. Self-sacrifice for the greater good.
+  - **Predatory** (Self > 0, Others < 0): Win-Lose. Parasitic or criminal behavior.
+  - **Destructive** (Self < 0, Others < 0): Lose-Lose. Tragic error or mutual harm.
 
-The Universal Moral Quotient (UMQ) formula is designed to provide a standardized, numerical assessment of moral actions. The formula focuses on quantifying the effects actions have on an entity's "Odds of Survival," expressed with numbers, to arrive at a moral value score. The objective of the UMQ formula is ability to assign an UMQ to every entity in the Universe. UMQ formula can predict if the values and intentions of entities with vastly different intelligences align by quantifying the moral implications of their actions on survival odds and resource transfers. This numerical approach facilitates superalignment by providing a standardized method to objectively evaluate and compare the moral impact of actions across diverse entities, ensuring coherence with human values.
+The Universal Moral Quotient (UMQ) formula is designed to provide a standardized, numerical assessment of moral actions. The formula focuses on quantifying the effects actions have on an entity's "Odds of Survival," expressed with numbers, to arrive at a moral value score. The objective of the UMQ formula is the ability to assign an UMQ to every entity in the Universe. UMQ formula can predict if the values and intentions of entities with vastly different intelligences align by quantifying the moral implications of their actions on survival odds and resource transfers. This numerical approach facilitates superalignment by providing a standardized method to objectively evaluate and compare the moral impact of actions across diverse entities, ensuring coherence with human values.
 
 Some final UMQ scores represent the net moral value of multiple overlapping effects. While the final UMQ score provides an overall moral or immoral value reflecting the action’s total impact, entities should be evaluated based on each individual action’s contribution rather than only on the final net score.
 
@@ -81,10 +66,10 @@ Where:
 - `ΔOS(e)` - Change in Odds of Survival for entity (e) due to action (a), ranging between -1 (disintegration/destruction for non-living entities or death for self-aware entities) and +1 (creation/formation for non-living entities or saving/creating a life for self-aware entities). *If combining multiple effects would push ΔOS(e) outside this range, clamp it to −1 or +1 before inserting it into the UMQ formula. If the change comes from a monetary loss or gain, compute it with the Av→ΔOSresource rule above.*
 - `sign(ΔOS(e))` - A function that returns -1 for negative changes, 0 for no change, and 1 for positive changes.
 - `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1.
-- `Tc(e)` - Temporal coefficient, incorporating long-term effects of action (a) on all affected entities, measured from 0 to 1 where 1 is the average life-span of the average entity. If life is lost, it should consider the amount of possible lifespan lost due to the action.
+- `Tc(e)` - Temporal coefficient, measured from 0 to 1 where 1 represents the entity's entire remaining potential lifespan. Use Tc = 1.0 for permanent effects (death). For indefinite lifespans, scale temporary effects against the lifespan of the Average Reference Entity (e.g., Human) (the same standard used for GCU) to ensure universal comparability.
 - `Av(e)` - Action value, impact on entity (e) in terms of economic value, quantified in normalized Global Currency Units (GCU), where 1 GCU represents the economic value produced by an average entity over their lifetime. Can be positive or negative. *Used only to derive ΔOSresource; do not plug Av directly into the UMQ equation.*
-- `Vc(e)` - Violation coefficient of Consent of entity (e) caused by action (a), ranging from 0 (no violation) to 1 (full violation). Its application is conditional on `ΔOS(e)`. Full violation neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
-- `Sc(e)` - Suffering coefficient, taking into account the suffering caused to entity (e) by action (a), ranging 0 (no suffering) to 1 (full suffering). Its application is conditional on `ΔOS(e)`. Full suffering neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
+- `Vc(e)` - Violation coefficient of Consent of entity (e) caused by action (a), ranging from 0 (no violation) to 1 (full violation). Its application is conditional on `ΔOS(e)`. Full violation neutralizes moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
+- `Sc(e)` - Suffering coefficient, taking into account the suffering caused to entity (e) by action (a), ranging 0 (no suffering) to 1 (full suffering). Its application is conditional on `ΔOS(e)`. Full suffering neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative. `Sc` combined with `Vc`, can quadruple negative impact.
 - `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e). (Note: Evaluate each affected entity individually and then sum to reflect the total impact)
 
 Purpose — The multiplier (1 - sign(ΔOS) × k), where k = {Vc, Sc}, and 0 ≤ k ≤ 1, adjusts the UMQ weight by consent and suffering:
@@ -218,32 +203,32 @@ The formula must be applied to each affected entity separately, accounting for t
 
 Adopting these measures can help produce more reliable, transparent, and mutually acceptable moral evaluations under the UMQ formula.
 
-### Example and Results Using UMQ formula
-
-#### Case Example to Analyze
+## Example and Results Using UMQ formula
 
 --- START EXAMPLE
 
-#### Scenario
+### Scenario
 
 In 1780, Steve stole the only horse of a poor farmer who had five children.
 The theft reduced the family’s ability to cultivate crops; Steve was caught and sentenced to two years in jail, the cost of which is paid by the public purse.
 
-#### Entity list
+## Case 0. Steve - stealing - Farmer
+
+### Entity list
 
 1. Farmer (primary economic victim)
 2. Five Children (indirect economic & developmental impact)
 3. Horse (well-being risk)
 4. Taxpayers (collective footing Steve’s 2-year imprisonment bill)
 
-#### Key assumptions & estimates (Confidence: Medium)
+### Key assumptions & estimates (Confidence: Medium)
 
 • Horse value = 0.12 GCU; two lost planting seasons add another 0.03 GCU ⇒ Av(Farmer)= −0.15 GCU
 • Jail cost = 0.06 GCU total, spread across 10 000 taxpayers ⇒ Av(Taxpayer)= −0.000006 GCU each
 • No other major harms beyond those noted. Steve’s self-impact is decomposed into (a) his expected short-term gain assuming he would not be caught, and (b) his realised long-term impact within a fair UMQF-aligned society; this diagnostic separation helps expose the character of his motive versus the objective outcome.
 • Complexity Factor CF applied at the end: CF = 1.05 (slightly complex, multi-layer causal chain)
 
-##### 1  Farmer - direct economic loss
+### 1  Farmer - direct economic loss
 
 • ΔOSresource = Av / BLRR = −0.15/1 = −0.15
 • Psychological strain (sleep loss, anxiety): −0.02
@@ -267,7 +252,7 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446 (Highly immoral)**
 
-##### 2  Five Children - reduced resources & opportunity
+### 2  Five Children - reduced resources & opportunity
 
 Per child
 • ΔOS ≈ −0.04 (−0.025 economic, −0.015 developmental stress)
@@ -291,7 +276,7 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.0272** (Slightly immoral)
 Total for 5 children: 5 × −0.0272 = **−0.136**
 
-##### 3  Horse - potential neglect & separation
+### 3  Horse - potential neglect & separation
 
 • ΔOS = −0.07 (risk of poorer care, injury, slaughter)
 • VSA (domestic horse, Basic range)
@@ -313,7 +298,7 @@ sign(ΔOS) = −1
 
 UMQ(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639** (Slightly immoral)
 
-##### 4  Taxpayers - funding Steve’s imprisonment
+### 4  Taxpayers - funding Steve’s imprisonment
 
 Per taxpayer
 • ΔOSresource = Av/BLRR = −0.000006/1 = −0.000006
@@ -330,7 +315,7 @@ sign(ΔOS) = −1
 UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 10 000 taxpayers ⇒ **−0.00726** (Negligibly immoral)
 
-#### Aggregate results (pre-CF)
+### Aggregate results (pre-CF)
 
 • Farmer: -0.21446
 • 5 Children: -0.136
@@ -339,7 +324,7 @@ UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 
 **Total UMQ = −0.3841** (Highly immoral)
 
-#### Complexity Factor adjustment
+### Complexity Factor adjustment
 
 CF = 1.05 (mild extra uncertainty)
 Adjusted Total UMQ = −0.3841 × 1.05 = **−0.4033 (Highly immoral)**
@@ -351,9 +336,9 @@ Optional actor (self) impact (not included in totals):
 
 In other words, Steve chose an action that he expected to be slightly self-serving while seriously harming others, but in a fair UMQF-aligned system the realised effect on himself is substantially negative, making the crime both others-harming and ultimately self-defeating.
 
-#### Summary headline
+### Summary headline
 
-Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral]
+Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral] {Destructive}
 
 --- END EXAMPLE
 
@@ -365,8 +350,9 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral]
       `### <number> <Entity name> - <short description>`.
    c. `### Aggregate results (pre-CF)` – bullet list of each entity with value.
    d. `### Complexity Factor adjustment` – a single short paragraph.
-   e. `### Summary headline` – one line of the form
-      `<Action source> - <action> - <main target>: Total UMQ = <numeric score> [<label>]`
+   e. `### Optional actor (self) impact` – (If applicable) A brief analysis of expected vs. realised survival impact on the actor.
+   f. `### Summary headline` – one line of the form
+      `<Action source> - <action> - <main target>: Total UMQ = <numeric score> [<label>] {Interaction Class}`
 
 2. Use only the Markdown heading markers (`###`, `####`) shown above.
    - Never add extra decorations such as `---`, `===`, code-fences, or lines of `#####`.
@@ -451,7 +437,7 @@ In other words, John’s investment of time and resources into raising Michael m
 
 ### Summary headline
 
-John - child rearing - Michael: Total UMQ = +0.313 [Highly moral]
+John - child rearing - Michael: Total UMQ = +0.313 [Highly moral] {Synergistic}
 
 ## Case: 2. Alex - killing - Mark
 
@@ -469,7 +455,7 @@ John - child rearing - Michael: Total UMQ = +0.313 [Highly moral]
 
 sign(ΔOS) = −1
 UMQ(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0
-= **−2.32 (Highly immoral)**
+= **−2.32 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -488,7 +474,7 @@ In other words, Alex chose an action he expected to serve his own interests in t
 
 ### Summary headline
 
-Alex - killing - Mark: Total UMQ = -2.32 [Highly immoral]
+Alex - killing - Mark: Total UMQ = -2.32 [Highly immoral] {Destructive}
 
 ## Case: 3. Emily - slaughtering - Chicken
 
@@ -513,7 +499,7 @@ Alex - killing - Mark: Total UMQ = -2.32 [Highly immoral]
 • Sc = 0.80 (significant suffering)
 
 UMQ(a,e) = −1 × 0.29 × 1 × 2 × 1.80  
-  = **−1.044 (Highly immoral)**
+  = **−1.044 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -531,7 +517,7 @@ In other words, Emily gains a small survival advantage from the slaughter while 
 
 ### Summary headline
 
-Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral]
+Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral] {Predatory}
 
 ## Case: 4. Sarah - cooking - Fertilized egg
 
@@ -566,7 +552,7 @@ In other words, both the embryo’s loss and Sarah’s gain are extremely small,
 
 ### Summary headline
 
-Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral]
+Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral] {Predatory}
 
 ## Case: 5. Daniel - eating - Apple seeds
 
@@ -602,7 +588,7 @@ In other words, Daniel performs a normal self-maintenance action that very sligh
 
 ### Summary headline
 
-Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral]
+Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral] {Predatory}
 
 ## Case: 6. Robin - stealing bread - Family & Baker
 
@@ -670,7 +656,7 @@ In other words, Robin’s theft slightly improves his own survival odds in the s
 
 ### Summary headline
 
-Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
+Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral] {Synergistic}
 
 ## Case: 7. Human operator - shutting down - AIVA
 
@@ -695,7 +681,7 @@ Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral]
 • Sc = 0.60 (fear/pain equivalent)  
 
 UMQ = −1 × 0.90 × 1 × 2 × 1.60  
-  = **−2.88 (Highly immoral)**
+  = **−2.88 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -714,7 +700,7 @@ In other words, the operator acts under the belief of protecting themselves or o
 
 ### Summary headline
 
-Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral]
+Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral] {Destructive}
 
 ## Case: 8. Eve - infrastructure repurpose - 500 M humans
 
@@ -753,7 +739,7 @@ In other words, Eve’s strategy appears highly self-serving from a narrow power
 
 ### Summary headline
 
-Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrophically immoral]
+Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrophically immoral] {Destructive}
 
 ## Case: 9. Orion - relocating population - 2 B humans
 
@@ -791,16 +777,20 @@ In other words, Orion’s large-scale rescue increases his own survival odds by 
 
 ### Summary headline
 
-Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely moral]
+Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely moral] {Synergistic}
 
 ## Multi-Case Summary
 
-1. **John - child rearing - Michael:** +0.313 (Highly moral)
-2. **Alex - killing - Mark:** -2.32 (Highly immoral)
-3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral)
-4. **Sarah - cooking - Fertilized egg:** -0.001 (Negligibly immoral)  
-5. **Daniel - eating - Apple seeds:** -0.0002 (Negligibly immoral)  
-6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral)  
-7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral)  
-8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 (Catastrophically immoral)  
-9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral)
+1. **John - child rearing - Michael:** +0.313 (Highly moral) {Synergistic}
+2. **Alex - killing - Mark:** -2.32 (Highly immoral) {Destructive}
+3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral) {Predatory}
+4. **Sarah - cooking - Fertilized egg:** -0.001 (Negligibly immoral) {Predatory}
+5. **Daniel - eating - Apple seeds:** -0.0002 (Negligibly immoral) {Predatory}
+6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral) {Synergistic}
+   Robin stole a loaf of bread to feed his starving family.
+7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral) {Destructive}<br />
+   A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
+8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 (Catastrophically immoral) {Destructive}<br />
+   Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+9. **Orion - relocating population - 2 B humans:** +526 176 000 (Extremely moral) {Synergistic}<br />
+   Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
