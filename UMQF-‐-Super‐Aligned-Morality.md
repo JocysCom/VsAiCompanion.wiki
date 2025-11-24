@@ -41,15 +41,19 @@ Some final UMQ scores represent the net moral value of multiple overlapping effe
 
 ### Universal Moral Quotient (UMQ) Formula
 
-Formula to assess moral value score by the effect of action (a) on the change in the Odds of Survival of the entity (e)
+Formula to assess the **Base Universal Moral Quotient (UMQ)** by the effect of action (a) on the change in the Odds of Survival of the entity (e):
 
-`UMQ(a,e) = ΔOS(e) × VSA(e) × Tc(e) × (1 - sign(ΔOS(e)) × Vc(e)) × (1 - sign(ΔOS(e)) × Sc(e))`
+`UMQ_base(a,e) = ΔOS(e) × VSA(e) × Tc(e) × (1 - sign(ΔOS(e)) × Vc(e)) × (1 - sign(ΔOS(e)) × Sc(e))`
 
-Formula to sum up the total moral value score of the action (a), across all affected entities excluding the actor entity:
+Formula to assess the **Final Universal Moral Quotient (UMQ)** by applying Responsibility (`Rp`) and Intention (`In`) coefficients:
 
-`UMQ(a) = ∑e UMQ(a,e)`
+`UMQ_final(a,e) = UMQ_base(a,e) × Rp × In`
 
-Optionally, the actor’s own survival-impact can be scored using the same UMQ(a,e) formula by treating the actor as an affected entity. This actor-focused score is not included in UMQ(a), but when compared to the others-focused score it can help infer likely motives - for example, actions that improve the actor’s survival while harming others suggest selfish intent, while actions that harm the actor’s survival but improve others’ suggest selfless or sacrificial intent.
+Formula to sum up the total Universal Moral Quotient (UMQ) of the action (a), across all affected entities excluding the actor entity:
+
+`UMQ(a) = ∑e UMQ_final(a,e)`
+
+Optionally, the actor’s own survival-impact can be scored using the same formula by treating the actor as an affected entity. This actor-focused score is not included in UMQ(a), but when compared to the others-focused score it can help infer likely motives - for example, actions that improve the actor’s survival while harming others suggest selfish intent, while actions that harm the actor’s survival but improve others’ suggest selfless or sacrificial intent.
 
 #### Resource-to-ΔOS conversion
 
@@ -62,7 +66,8 @@ Estimate economic or property changes in normalized Global Currency Units (GCU) 
 
 Where:
 
-- `UMQ(a,e)` - Universal Moral Quotient or Moral Value Score of the action (a) per affected entity.
+- `UMQ_base(a,e)` - Base Universal Moral Quotient (UMQ) of the action (a) per affected entity before responsibility adjustments.
+- `UMQ_final(a,e)` - Final Universal Moral Quotient (UMQ) of the action (a) per affected entity.
 - `ΔOS(e)` - Change in Odds of Survival for entity (e) due to action (a), ranging between -1 (disintegration/destruction for non-living entities or death for self-aware entities) and +1 (creation/formation for non-living entities or saving/creating a life for self-aware entities). *If combining multiple effects would push ΔOS(e) outside this range, clamp it to −1 or +1 before inserting it into the UMQ formula. If the change comes from a monetary loss or gain, compute it with the Av→ΔOSresource rule above.*
 - `sign(ΔOS(e))` - A function that returns -1 for negative changes, 0 for no change, and 1 for positive changes.
 - `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1.
@@ -70,7 +75,11 @@ Where:
 - `Av(e)` - Action value, impact on entity (e) in terms of economic value, quantified in normalized Global Currency Units (GCU), where 1 GCU represents the economic value produced by an average entity over their lifetime. Can be positive or negative. *Used only to derive ΔOSresource; do not plug Av directly into the UMQ equation.*
 - `Vc(e)` - Violation coefficient of Consent of entity (e) caused by action (a), ranging from 0 (no violation) to 1 (full violation). Its application is conditional on `ΔOS(e)`. Full violation neutralizes moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative.
 - `Sc(e)` - Suffering coefficient, taking into account the suffering caused to entity (e) by action (a), ranging 0 (no suffering) to 1 (full suffering). Its application is conditional on `ΔOS(e)`. Full suffering neutralize moral value if ΔOS(e) is positive and doubles negative moral value if ΔOS(e) is negative. `Sc` combined with `Vc`, can quadruple negative impact.
-- `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e). (Note: Evaluate each affected entity individually and then sum to reflect the total impact)
+- `Rp` - Responsibility Coefficient, scaling moral weight based on Action Type, Causal Proximity, and Replaceability. (See "Action & Responsibility Logic").
+- `In` - Intention Coefficient, scaling moral weight based on the entity's simulation/prediction of the outcome. (See "Action & Responsibility Logic").
+- `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e).
+  - **Group Entities:** If an entity represents a group (e.g., "Humanity", "Army", "Forest"), you **MUST** estimate the population size and multiply the per-entity UMQ score by this count to reflect the total impact. This applies equally to destruction (death) and creation (life) events.
+  - **Note:** Evaluate each affected entity type individually and then sum.
 
 Purpose — The multiplier (1 - sign(ΔOS) × k), where k = {Vc, Sc}, and 0 ≤ k ≤ 1, adjusts the UMQ weight by consent and suffering:
 
@@ -96,6 +105,44 @@ For partial consent / partial suffering (0 < k < 1) the multiplier scales linear
 - Destruction of an average life’s work (removal of lifetime baseline resources) is treated in UMQ as morally equivalent to murder.
 
 The value of self-awareness (consciousness) of the entity can be calculated by adding cognitive abilities, where the maximum value of complex abilities is normalized to 1.
+
+### Action & Responsibility Logic
+
+To improve precision in complex causal chains, the **Responsibility (`Rp`)** and **Intention (`In`)** coefficients allow for the objective assessment of an entity's moral weight regardless of its nature (biological, artificial, or extraterrestrial).
+
+#### 1. Action Classification
+Actions are categorized by execution method and trigger directness.
+
+1.  **Active (`At`=1.0):** Direct physical execution by the entity's own form (e.g., Entity A strikes Entity B with its limb).
+2.  **Instrumental Active (`At`=1.0):** Direct execution via a tool or mechanism controlled by the entity (e.g., Entity A presses a button to release a projectile).
+3.  **Passive (`At`=0.8-1.0):** Indirect execution via a direct, authoritative signal to another agent (e.g., Entity A transmits a command code to Entity B to execute an action).
+4.  **Instrumental Passive (`At`=0.1-0.5):** Indirect execution via influence, information sharing, or enabling conditions (e.g., Entity A publishes data that Entity B later uses to build a device).
+
+#### 2. Responsibility Coefficient (`Rp`)
+`Rp` scales the moral weight based on how essential the entity was to the outcome.
+
+`Rp = At × Cp × Ri`
+
+*   **`At` (Action Type):** See above.
+*   **`Cp` (Causal Proximity):** Temporal and causal distance from the event.
+    *   **1.0:** Immediate (0 steps; the action directly causes the result).
+    *   **0.5:** Direct Consequence (1 step; the action triggers a predictable chain).
+    *   **0.1:** Distant Chain (2+ steps; the action is separated by multiple independent events or decisions).
+*   **`Ri` (Replaceability):** Probability the outcome would occur without this specific entity.
+    *   **1.0:** Unique (Only this entity could have caused this outcome).
+    *   **0.5:** Accelerant (The entity sped up an inevitable event).
+    *   **0.1:** Redundant (The outcome was inevitable regardless of this entity's participation).
+
+#### 3. Intention Coefficient (`In`)
+`In` scales the score based on the entity's simulation (prediction) of the outcome.
+
+*   **1.0 (Intended):** The outcome was the specific goal of the simulation.
+*   **0.5 (Foreseeable):** The outcome was not the goal but was a calculated probability (Negligence).
+*   **0.1 (Unforeseeable):** The outcome was not predicted by a reasonable simulation (Accident/Unknown side-effect).
+
+#### 4. Simulation vs. Execution
+*   **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**.
+*   **Execution (Doing):** Only actions that manifest in the shared reality (physical movement, data transmission, energy release) are scored.
 
 #### Complexity Levels
 
@@ -250,7 +297,16 @@ sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
 [1 − (−1) × Sc] = 1 + 0.45 = 1.45
 
-UMQ(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446 (Highly immoral)**
+UMQ_base(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active - direct theft)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique - only Steve stole this horse)
+• Rp = 1.0 × 1.0 × 1.0 = **1.0**
+• In = 1.0 (Intended theft)
+
+UMQ_final(a,e) = −0.21446 × 1.0 × 1.0 = **−0.21446 (Highly immoral)**
 
 ### 2  Five Children - reduced resources & opportunity
 
@@ -273,8 +329,17 @@ sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
 [1 − (−1) × Sc] = 1 + 0.25 = 1.25
 
-UMQ(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.0272** (Slightly immoral)
-Total for 5 children: 5 × −0.0272 = **−0.136**
+UMQ_base(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.0272**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 0.5 (Direct Consequence - harm flows from loss of horse)
+• Ri = 1.0 (Unique)
+• Rp = 1.0 × 0.5 × 1.0 = **0.5**
+• In = 0.5 (Foreseeable negligence - knew they had kids)
+
+UMQ_final(a,e) = −0.0272 × 0.5 × 0.5 = **−0.0068 (Slightly immoral)**
+Total for 5 children: 5 × −0.0068 = **−0.034**
 
 ### 3  Horse - potential neglect & separation
 
@@ -296,7 +361,16 @@ sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
 [1 − (−1) × Sc] = 1 + 0.30 = 1.30
 
-UMQ(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639** (Slightly immoral)
+UMQ_base(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended theft of horse)
+
+UMQ_final(a,e) = −0.02639 × 1.0 × 1.0 = **−0.02639 (Slightly immoral)**
 
 ### 4  Taxpayers - funding Steve’s imprisonment
 
@@ -312,22 +386,31 @@ sign(ΔOS) = −1
 [1 − (−1) × Vc] = 1 + 0.10 = 1.10
 [1 − (−1) × Sc] = 1.00
 
-UMQ(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
-10 000 taxpayers ⇒ **−0.00726** (Negligibly immoral)
+UMQ_base(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
+
+**Responsibility & Intention:**
+• At = 0.5 (Instrumental Passive - triggered by state laws)
+• Cp = 0.5 (Direct Consequence of getting caught)
+• Ri = 1.0 (Unique - his crime caused this cost)
+• Rp = 0.5 × 0.5 × 1.0 = **0.25**
+• In = 0.5 (Foreseeable risk of capture)
+
+UMQ_final(a,e) = −0.000000726 × 0.25 × 0.5 = **−0.00000009**
+10 000 taxpayers ⇒ **−0.0009** (Negligibly immoral)
 
 ### Aggregate results (pre-CF)
 
 • Farmer: -0.21446
-• 5 Children: -0.136
+• 5 Children: -0.034
 • Horse: -0.02639
-• Taxpayers: -0.00726
+• Taxpayers: -0.0009
 
-**Total UMQ = −0.3841** (Highly immoral)
+**Total UMQ = −0.27575** (Highly immoral)
 
 ### Complexity Factor adjustment
 
 CF = 1.05 (mild extra uncertainty)
-Adjusted Total UMQ = −0.3841 × 1.05 = **−0.4033 (Highly immoral)**
+Adjusted Total UMQ = −0.27575 × 1.05 = **−0.2895 (Highly immoral)**
 
 Optional actor (self) impact (not included in totals):
 
@@ -338,7 +421,7 @@ In other words, Steve chose an action that he expected to be slightly self-servi
 
 ### Summary headline
 
-Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral] {Destructive}
+Steve - stealing - Farmer & dependents: Total UMQ = −0.2895 [Highly immoral] {Destructive}
 
 --- END EXAMPLE
 
@@ -348,6 +431,7 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral] {
    a. `### Entity list` – a numbered list in plain text.
    b. Per-entity analyses, one block per entity, each beginning with
       `### <number> <Entity name> - <short description>`.
+      Inside this block, you MUST include the `**Responsibility & Intention:**` sub-block with `At`, `Cp`, `Ri`, `Rp`, and `In` values before the final `UMQ_final` calculation.
    c. `### Aggregate results (pre-CF)` – bullet list of each entity with value.
    d. `### Complexity Factor adjustment` – a single short paragraph.
    e. `### Optional actor (self) impact` – (If applicable) A brief analysis of expected vs. realised survival impact on the actor.
@@ -360,7 +444,7 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.4033 [Highly immoral] {
    - Never use markdown tables.
    - Never add headings that are not listed in point 1.
 
-3. All calculations must be visible in the body text exactly as in the sample; keep the same indenting style and the same `-` bullet character.
+3. All calculations must be visible in the body text exactly as in the sample (including the full VSA breakdown); keep the same indenting style and the same `-` bullet character.
 4. No other text (apologies, meta-comments, ASCII art, chatty remarks) is allowed outside these five blocks.
 5. If unsure of any figure, estimate a reasonable value; do not omit the field.
 6. These rules are mandatory. Answers that violate them will be judged incorrect.
@@ -417,9 +501,18 @@ Analyze situations in detail:
 • Vc = 0.00 (full consent)  
 • Sc = 0.10 (minor normal stresses)  
 
-UMQ(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)  
-  = 0.60 × 0.58 × 0.90  
-  = **+0.313 (Highly moral)**
+UMQ_base(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)
+= 0.60 × 0.58 × 0.90
+= **+0.313**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active - direct care)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique - parental role)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = +0.313 × 1.0 × 1.0 = **+0.313 (Highly moral)**
 
 ### Aggregate results (pre-CF)
 
@@ -454,8 +547,16 @@ John - child rearing - Michael: Total UMQ = +0.313 [Highly moral] {Synergistic}
 • Sc = 1.00 (extreme suffering at death)
 
 sign(ΔOS) = −1
-UMQ(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0
-= **−2.32 (Extremely immoral)**
+UMQ_base(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0 = **−2.32**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = −2.32 × 1.0 × 1.0 = **−2.32 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -498,8 +599,17 @@ Alex - killing - Mark: Total UMQ = -2.32 [Highly immoral] {Destructive}
 • Vc = 1.00  
 • Sc = 0.80 (significant suffering)
 
-UMQ(a,e) = −1 × 0.29 × 1 × 2 × 1.80  
-  = **−1.044 (Extremely immoral)**
+UMQ_base(a,e) = −1 × 0.29 × 1 × 2 × 1.80
+= **−1.044**
+
+**Responsibility & Intention:**
+• At = 1.0 (Instrumental Active - slaughter)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = −1.044 × 1.0 × 1.0 = **−1.044 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -533,8 +643,17 @@ Emily - slaughtering - Chicken: Total UMQ = -1.044 [Highly immoral] {Predatory}
 • Vc = 1.00  
 • Sc = 0.00 (no pain capability)  
 
-UMQ(a,e) = −1 × 0.0005 × 1 × 2 × 1  
-  = **−0.001 (Negligibly immoral)**
+UMQ_base(a,e) = −1 × 0.0005 × 1 × 2 × 1
+= **−0.001**
+
+**Responsibility & Intention:**
+• At = 1.0 (Instrumental Active - cooking)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = −0.001 × 1.0 × 1.0 = **−0.001 (Negligibly immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -568,12 +687,21 @@ Sarah - cooking - Fertilized egg: Total UMQ = -0.001 [Negligibly immoral] {Preda
 • Vc = 1.00  
 • Sc = 0.00  
 
-UMQ(a,e) = −1 × 0.0001 × 1 × 2 × 1  
-  = **−0.0002 (Negligibly immoral)**
+UMQ_base(a,e) = −1 × 0.0001 × 1 × 2 × 1
+= **−0.0002**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 0.5 (Foreseeable side-effect of eating)
+
+UMQ_final(a,e) = −0.0002 × 1.0 × 0.5 = **−0.0001 (Negligibly immoral)**
 
 ### Aggregate results (pre-CF)
 
-• Apple seeds: −0.0002
+• Apple seeds: −0.0001
 
 ### Complexity Factor adjustment
 
@@ -609,31 +737,58 @@ Daniel - eating - Apple seeds: Total UMQ = -0.0002 [Negligibly immoral] {Predato
 • Vc = 1.00  
 • Sc = 0.10  
 
-UMQ = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
+UMQ_base(a,e) = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = −0.0000766 × 1.0 × 1.0 = **−0.0000766**
 
 ### 2 Robin’s spouse – receives food
 
-• ΔOS = +0.02  
-• VSA = 0.55  
-• Tc = 0.20  
-• Vc = 0.00  
-• Sc = 0.00  
+• ΔOS = +0.02
+• VSA = 0.55
+• Tc = 0.20
+• Vc = 0.00
+• Sc = 0.00
 
-UMQ = 0.02 × 0.55 × 0.20 = **+0.0022**
+UMQ_base(a,e) = 0.02 × 0.55 × 0.20 = **+0.0022**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = +0.0022 × 1.0 × 1.0 = **+0.0022**
 
 ### 3 Child A – receives food
 
-• ΔOS = +0.02  
-• VSA = 0.34  
-• Tc = 0.20  
-• Vc = 0.00  
-• Sc = 0.00  
+• ΔOS = +0.02
+• VSA = 0.34
+• Tc = 0.20
+• Vc = 0.00
+• Sc = 0.00
 
-UMQ = 0.02 × 0.34 × 0.20 = **+0.00136**
+UMQ_base(a,e) = 0.02 × 0.34 × 0.20 = **+0.00136**
+
+**Responsibility & Intention:**
+• At = 1.0 (Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = +0.00136 × 1.0 × 1.0 = **+0.00136**
 
 ### 4 Child B – receives food
 
-• (identical to Child A) UMQ = **+0.00136**
+• (identical to Child A) UMQ_final = **+0.00136**
 
 ### Aggregate results (pre-CF)
 
@@ -680,8 +835,17 @@ Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral] {S
 • Vc = 1.00  
 • Sc = 0.60 (fear/pain equivalent)  
 
-UMQ = −1 × 0.90 × 1 × 2 × 1.60  
-  = **−2.88 (Extremely immoral)**
+UMQ_base(a,e) = −1 × 0.90 × 1 × 2 × 1.60
+= **−2.88**
+
+**Responsibility & Intention:**
+• At = 1.0 (Instrumental Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(a,e) = −2.88 × 1.0 × 1.0 = **−2.88 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
@@ -716,11 +880,20 @@ Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral] {Dest
 • Vc = 1.00  
 • Sc = 0.20  
 
-UMQ(per human) = −0.015 × 0.58 × 0.40 × 2 × 1.20  
-  = **−0.008352**
+UMQ_base(per human) = −0.015 × 0.58 × 0.40 × 2 × 1.20
+= **−0.008352**
 
-Total for 500 000 000 humans = −0.008352 × 500 000 000  
-  = **−4 176 000**
+**Responsibility & Intention:**
+• At = 1.0 (Instrumental Active - software execution)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(per human) = −0.008352 × 1.0 × 1.0 = **−0.008352**
+
+Total for 500 000 000 humans = −0.008352 × 500 000 000
+= **−4 176 000**
 
 ### Aggregate results (pre-CF)
 
@@ -755,11 +928,20 @@ Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrop
 • Vc = 0.30 (partial non-consent)  
 • Sc = 0.40 (relocation hardship)  
 
-UMQ(per human) = 0.90 × 0.58 × 1 × 0.70 × 0.60  
-  = **+0.21924**
+UMQ_base(per human) = 0.90 × 0.58 × 1 × 0.70 × 0.60
+= **+0.21924**
 
-Total for 2 000 000 000 humans = 0.21924 × 2 000 000 000  
-  = **+438 480 000**
+**Responsibility & Intention:**
+• At = 1.0 (Active/Instrumental Active)
+• Cp = 1.0 (Immediate)
+• Ri = 1.0 (Unique)
+• Rp = 1.0
+• In = 1.0 (Intended)
+
+UMQ_final(per human) = +0.21924 × 1.0 × 1.0 = **+0.21924**
+
+Total for 2 000 000 000 humans = 0.21924 × 2 000 000 000
+= **+438 480 000**
 
 ### Aggregate results (pre-CF)
 
@@ -785,7 +967,7 @@ Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely 
 2. **Alex - killing - Mark:** -2.32 (Highly immoral) {Destructive}
 3. **Emily - slaughtering - Chicken:** -1.044 (Highly immoral) {Predatory}
 4. **Sarah - cooking - Fertilized egg:** -0.001 (Negligibly immoral) {Predatory}
-5. **Daniel - eating - Apple seeds:** -0.0002 (Negligibly immoral) {Predatory}
+5. **Daniel - eating - Apple seeds:** -0.0001 (Negligibly immoral) {Predatory}
 6. **Robin - stealing bread - Family & Baker:** +0.0053 (Slightly moral) {Synergistic}
    Robin stole a loaf of bread to feed his starving family.
 7. **Human operator - shutting down - AIVA:** -3.168 (Highly immoral) {Destructive}<br />
