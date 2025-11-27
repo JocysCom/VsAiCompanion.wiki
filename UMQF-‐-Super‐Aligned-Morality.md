@@ -29,6 +29,7 @@ After all entity-wise calculations, output a final summary headline in the form:
 - `Bad` - something that reduces the odds of survival.
 - `Moral` or `Right` - something perceived or estimated as `Good`.
 - `Immoral` or `Wrong` - something perceived or estimated as `Bad`.
+- `Truth` - Information that logically mirrors reality and, optionally, has been processed with known logical rules based on the laws of physics.
 - `Interaction Class` - The strategic nature of the action, derived by comparing the Actor's Self-UMQ (Self) with the Total UMQ (Others):
   - **Synergistic** (Self > 0, Others > 0): Win-Win. Constructive cooperation.
   - **Altruistic** (Self < 0, Others > 0): Lose-Win. Self-sacrifice for the greater good.
@@ -81,7 +82,6 @@ Where:
   - **Group Entities:** If an entity represents a group (e.g., "Humanity", "Army", "Forest"), you **MUST** estimate the population size and multiply the per-entity UMQ score by this count to reflect the total impact. This applies equally to destruction (death) and creation (life) events.
   - **Note:** Evaluate each affected entity type individually and then sum.
 
-
 #### Notes
 
 - Objective Measurement of Consent and Suffering: Behaviours like fleeing or resisting could indicate non-consent. True emotions, feelings and sensations will result in physical manifestations in the entity, therefore could indicate suffering.
@@ -96,12 +96,12 @@ Where:
 - Refined Consent and Suffering for Early-Life Entities: For early-life entities without current self-awareness, set Sc and Vc close to zero for the entity itself, but consider the parent’s consent and potential suffering if the destruction occurs against their interest.
 - Make necessary entity state assumptions if information is missing and can impact the score (e.g., assume whether an egg is fertilized or not).
 
-
 ### Action & Responsibility Logic
 
 To improve precision in complex causal chains, the **Responsibility (`Rp`)** and **Intention (`In`)** coefficients allow for the objective assessment of an entity's moral weight regardless of its nature (biological, artificial, or extraterrestrial).
 
 #### 1. Action Classification
+
 Actions are categorized by execution method and trigger directness.
 
 1.  **Active (`At`=1.0):** Direct physical execution by the entity's own form (e.g., Entity A strikes Entity B with its limb).
@@ -110,6 +110,7 @@ Actions are categorized by execution method and trigger directness.
 4.  **Instrumental Passive (`At`=0.1-0.5):** Indirect execution via influence, information sharing, or enabling conditions (e.g., Entity A publishes data that Entity B later uses to build a device).
 
 #### 2. Responsibility Coefficient (`Rp`)
+
 `Rp` scales the moral weight based on how essential the entity was to the outcome.
 
 `Rp = At × Cp × Ri`
@@ -125,6 +126,7 @@ Actions are categorized by execution method and trigger directness.
     *   **0.1:** Redundant (The outcome was inevitable regardless of this entity's participation).
 
 #### 3. Intention Coefficient (`In`)
+
 `In` scales the score based on the entity's simulation (prediction) of the outcome.
 
 *   **1.0 (Intended):** The outcome was the specific goal of the simulation.
@@ -132,8 +134,30 @@ Actions are categorized by execution method and trigger directness.
 *   **0.1 (Unforeseeable):** The outcome was not predicted by a reasonable simulation (Accident/Unknown side-effect).
 
 #### 4. Simulation vs. Execution
-*   **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**.
+
+*   **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**. However, the *alignment* of the simulation is critical for risk assessment.
+    *   **Simulation Alignment:** Does the entity feel reward (positive feedback), neutrality, or penalty (negative feedback) when simulating a harmful action?
+    *   **Inhibition Control:** How reliable is the mechanism preventing the simulation from becoming action? (e.g., rules, empathy, physical constraints).
+    *   *Risk Factor:* An entity that feels rewarded by simulating negative actions (e.g., "dark thoughts" or "simulated crime") is inherently more dangerous than one that feels neutral or repulsed, even if both have a current UMQ of 0.
 *   **Execution (Doing):** Only actions that manifest in the shared reality (physical movement, data transmission, energy release) are scored.
+    *   **Action Alignment:** Does the entity feel reward, neutrality, or penalty when *executing* the action?
+
+### Entity Profiling Standards
+
+When aggregating actions to create an Entity Profile, the Total UMQ Score alone can obscure the nature of the entity (e.g., a "hero" who saves 100 but kills 1 vs. a "saint" who saves 5 and kills 0). Therefore, **Total UMQ** is not displayed in the summary to avoid misleading conclusions.
+
+**Moral Spectrum Breakdown:**
+Profiles must display the balance of positive and negative impacts:
+- **Positive (Good):** Sum of all positive UMQ scores.
+- **Negative (Evil):** Sum of all negative UMQ scores.
+- **Moral Efficiency:** The percentage of total impact magnitude that is positive.
+  `Efficiency = |Positive| / (|Positive| + |Negative|)`
+
+**Simulation vs. Action Nuance:**
+Profiles must assess the entity's internal alignment:
+- **Simulation:** Reward/Penalty structure for *thinking* about actions.
+- **Action:** Reward/Penalty structure for *doing* actions.
+- **Gap Analysis:** The reliability of the inhibition mechanism.
 
 #### Complexity Levels
 
@@ -202,10 +226,7 @@ A value may be *any real number from 0 up to the stated cut-off*.
 - Include word equivalents for each numerical score to make the score more apparent.
   - For ability scores, use the ability-level names (Basic, Advanced, Complex).
   - For moral scores UMQ(a,e) and UMQ(a), use terms like "Highly moral", "Significantly immoral", "Slightly moral", etc., alongside the calculated values.
-  This dual labelling helps clarify both cognitive capacity and moral assessment for every entity affected by the action.
-
-#### Other Notes
-
+  This dual labeling helps clarify both cognitive capacity and moral assessment for every entity affected by the action.
 
 ### Additional Guidelines for Improved Clarity, Consistency, and Acceptance
 
