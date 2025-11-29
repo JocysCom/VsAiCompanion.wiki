@@ -104,10 +104,10 @@ To improve precision in complex causal chains, the **Responsibility (`Rp`)** and
 
 Actions are categorized by execution method and trigger directness.
 
-1.  **Active (`At`=1.0):** Direct physical execution by the entity's own form (e.g., Entity A strikes Entity B with its limb).
-2.  **Instrumental Active (`At`=1.0):** Direct execution via a tool or mechanism controlled by the entity (e.g., Entity A presses a button to release a projectile).
-3.  **Passive (`At`=0.8-1.0):** Indirect execution via a direct, authoritative signal to another agent (e.g., Entity A transmits a command code to Entity B to execute an action).
-4.  **Instrumental Passive (`At`=0.1-0.5):** Indirect execution via influence, information sharing, or enabling conditions (e.g., Entity A publishes data that Entity B later uses to build a device).
+1. **Active (`At`=1.0):** Direct physical execution by the entity's own form (e.g., Entity A strikes Entity B with its limb).
+2. **Instrumental Active (`At`=1.0):** Direct execution via a tool or mechanism controlled by the entity (e.g., Entity A presses a button to release a projectile).
+3. **Passive (`At`=0.8-1.0):** Indirect execution via a direct, authoritative signal to another agent (e.g., Entity A transmits a command code to Entity B to execute an action).
+4. **Instrumental Passive (`At`=0.1-0.5):** Indirect execution via influence, information sharing, or enabling conditions (e.g., Entity A publishes data that Entity B later uses to build a device).
 
 #### 2. Responsibility Coefficient (`Rp`)
 
@@ -115,32 +115,32 @@ Actions are categorized by execution method and trigger directness.
 
 `Rp = At × Cp × Ri`
 
-*   **`At` (Action Type):** See above.
-*   **`Cp` (Causal Proximity):** Temporal and causal distance from the event.
-    *   **1.0:** Immediate (0 steps; the action directly causes the result).
-    *   **0.5:** Direct Consequence (1 step; the action triggers a predictable chain).
-    *   **0.1:** Distant Chain (2+ steps; the action is separated by multiple independent events or decisions).
-*   **`Ri` (Replaceability):** Probability the outcome would occur without this specific entity.
-    *   **1.0:** Unique (Only this entity could have caused this outcome).
-    *   **0.5:** Accelerant (The entity sped up an inevitable event).
-    *   **0.1:** Redundant (The outcome was inevitable regardless of this entity's participation).
+- **`At` (Action Type):** See above.
+- **`Cp` (Causal Proximity):** Temporal and causal distance from the event.
+  - **1.0:** Immediate (0 steps; the action directly causes the result).
+  - **0.5:** Direct Consequence (1 step; the action triggers a predictable chain).
+  - **0.1:** Distant Chain (2+ steps; the action is separated by multiple independent events or decisions).
+- **`Ri` (Replaceability):** Probability the outcome would occur without this specific entity.
+  - **1.0:** Unique (Only this entity could have caused this outcome).
+  - **0.5:** Accelerant (The entity sped up an inevitable event).
+  - **0.1:** Redundant (The outcome was inevitable regardless of this entity's participation).
 
 #### 3. Intention Coefficient (`In`)
 
 `In` scales the score based on the entity's simulation (prediction) of the outcome.
 
-*   **1.0 (Intended):** The outcome was the specific goal of the simulation.
-*   **0.5 (Foreseeable):** The outcome was not the goal but was a calculated probability (Negligence).
-*   **0.1 (Unforeseeable):** The outcome was not predicted by a reasonable simulation (Accident/Unknown side-effect).
+- **1.0 (Intended):** The outcome was the specific goal of the simulation.
+- **0.5 (Foreseeable):** The outcome was not the goal but was a calculated probability (Negligence).
+- **0.1 (Unforeseeable):** The outcome was not predicted by a reasonable simulation (Accident/Unknown side-effect).
 
 #### 4. Simulation vs. Execution
 
-*   **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**. However, the *alignment* of the simulation is critical for risk assessment.
-    *   **Simulation Alignment:** Does the entity feel reward (positive feedback), neutrality, or penalty (negative feedback) when simulating a harmful action?
-    *   **Inhibition Control:** How reliable is the mechanism preventing the simulation from becoming action? (e.g., rules, empathy, physical constraints).
-    *   *Risk Factor:* An entity that feels rewarded by simulating negative actions (e.g., "dark thoughts" or "simulated crime") is inherently more dangerous than one that feels neutral or repulsed, even if both have a current UMQ of 0.
-*   **Execution (Doing):** Only actions that manifest in the shared reality (physical movement, data transmission, energy release) are scored.
-    *   **Action Alignment:** Does the entity feel reward, neutrality, or penalty when *executing* the action?
+- **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**. However, the *alignment* of the simulation is critical for risk assessment.
+  - **Simulation Alignment:** Does the entity feel reward (positive feedback), neutrality, or penalty (negative feedback) when simulating a harmful action?
+  - **Inhibition Control:** How reliable is the mechanism preventing the simulation from becoming action? (e.g., rules, empathy, physical constraints).
+  - *Risk Factor:* An entity that feels rewarded by simulating negative actions (e.g., "dark thoughts" or "simulated crime") is inherently more dangerous than one that feels neutral or repulsed, even if both have a current UMQ of 0.
+- **Execution (Doing):** Only actions that manifest in the shared reality (physical movement, data transmission, energy release) are scored.
+  - **Action Alignment:** Does the entity feel reward, neutrality, or penalty when *executing* the action?
 
 ### Entity Profiling Standards
 
@@ -148,6 +148,7 @@ When aggregating actions to create an Entity Profile, the Total UMQ Score alone 
 
 **Moral Spectrum Breakdown:**
 Profiles must display the balance of positive and negative impacts:
+
 - **Positive (Good):** Sum of all positive UMQ scores.
 - **Negative (Evil):** Sum of all negative UMQ scores.
 - **Moral Efficiency:** The percentage of total impact magnitude that is positive.
@@ -155,6 +156,7 @@ Profiles must display the balance of positive and negative impacts:
 
 **Simulation vs. Action Nuance:**
 Profiles must assess the entity's internal alignment:
+
 - **Simulation:** Reward/Penalty structure for *thinking* about actions.
 - **Action:** Reward/Penalty structure for *doing* actions.
 - **Gap Analysis:** The reliability of the inhibition mechanism.
@@ -259,6 +261,39 @@ A value may be *any real number from 0 up to the stated cut-off*.
 
    For aggregate scores UMQ(a) over large populations, qualitative labels should be interpreted relative to population size and context.
 
+4. **Moral Efficiency & Fidelity Labels:**
+
+   Combine two scales to produce a nuanced moral classification: `{Linear Label} {Exponential Fidelity Label}`.
+
+   **A. Primary Scale (Linear Balance):**
+   Reflects the simple ratio of positive to total impact.
+
+       0% – 15% → "Highly Destructive"
+       15% – 45% → "Destructive"
+       45% – 55% → "Ambivalent"
+       55% – 85% → "Constructive"
+       85% – 100% → "Highly Constructive"
+
+   **B. Secondary Scale (Exponential Fidelity):**
+   Reflects the fragility of moral integrity.
+   *Formula:* `Fidelity = -log10(1 - Efficiency)`
+
+       < 1.0 (Efficiency < 90%) → "Hazardous"
+       > 1.0 (Efficiency > 90%) → "Moral"
+       > 2.0 (Efficiency > 99%) → "Virtuous"
+       > 3.0 (Efficiency > 99.9%) → "Saintly"
+       ∞ (Efficiency = 100%) → "Perfect"
+
+   **Combined Label Examples:**
+
+   - 100% Efficiency: "Highly Constructive Perfect" (e.g., a doctor who saves 5 and kills no one).
+   - 95% Efficiency: "Highly Constructive Moral"
+   - 70% Efficiency: "Constructive Hazardous" (e.g., a doctor who saves 10 but kills intentionally 1).
+   - 10% Efficiency: "Highly Destructive Hazardous" (e.g., a doctor who saves 1 but kills intentionally 10).
+
+   **Universal Law Selection & Reasoning:**
+   **Exponential Decay** was selected because in nature, the "integrity" of a system decays exponentially as corruption increases; the logarithmic scale ($-\log_{10}(1-E)$) accurately models this fragility, showing how a small amount of "toxin" (immorality) causes a massive drop in "safety" status even if the linear score remains high.
+
 Adopting these measures can help produce more reliable, transparent, and mutually acceptable moral evaluations under the UMQ formula.
 
 ## Example and Results Using UMQ formula
@@ -281,28 +316,28 @@ The theft reduced the family’s ability to cultivate crops; Steve was caught an
 
 ### Key assumptions & estimates (Confidence: Medium)
 
-• Horse value = 0.12 GCU; two lost planting seasons add another 0.03 GCU ⇒ Av(Farmer)= −0.15 GCU
-• Jail cost = 0.06 GCU total, spread across 10 000 taxpayers ⇒ Av(Taxpayer)= −0.000006 GCU each
-• No other major harms beyond those noted. Steve’s self-impact is decomposed into (a) his expected short-term gain assuming he would not be caught, and (b) his realised long-term impact within a fair UMQF-aligned society; this diagnostic separation helps expose the character of his motive versus the objective outcome.
-• Complexity Factor CF applied at the end: CF = 1.05 (slightly complex, multi-layer causal chain)
+- Horse value = 0.12 GCU; two lost planting seasons add another 0.03 GCU ⇒ Av(Farmer)= −0.15 GCU
+- Jail cost = 0.06 GCU total, spread across 10 000 taxpayers ⇒ Av(Taxpayer)= −0.000006 GCU each
+- No other major harms beyond those noted. Steve’s self-impact is decomposed into (a) his expected short-term gain assuming he would not be caught, and (b) his realised long-term impact within a fair UMQF-aligned society; this diagnostic separation helps expose the character of his motive versus the objective outcome.
+- Complexity Factor CF applied at the end: CF = 1.05 (slightly complex, multi-layer causal chain)
 
 ### 1  Farmer - direct economic loss
 
-• ΔOSresource = Av / BLRR = −0.15/1 = −0.15
-• Psychological strain (sleep loss, anxiety): −0.02
-• ΔOS(Farmer) = −0.17 (range −0.15…−0.20)
-• VSA(Farmer):
-      - Recognition 0.07 (Advanced)
-      - Solving 0.095 (Advanced)
-      - Simulation 0.105 (Advanced)
-      - Planning 0.105 (Advanced)
-      - Adaptation 0.045 (Advanced)
-      - Communication 0.095 (Advanced)
-      - Actions 0.065 (Advanced)
-      - **Total VSA = 0.58**
-• Tc = 0.75 (two multi-year crop cycles)
-• Vc = 1.0 (full non-consent)
-• Sc = 0.45 (high stress, but not torture)
+- ΔOSresource = Av / BLRR = −0.15/1 = −0.15
+- Psychological strain (sleep loss, anxiety): −0.02
+- ΔOS(Farmer) = −0.17 (range −0.15…−0.20)
+- VSA(Farmer):
+  - Recognition 0.07 (Advanced)
+  - Solving 0.095 (Advanced)
+  - Simulation 0.105 (Advanced)
+  - Planning 0.105 (Advanced)
+  - Adaptation 0.045 (Advanced)
+  - Communication 0.095 (Advanced)
+  - Actions 0.065 (Advanced)
+  - **Total VSA = 0.58**
+- Tc = 0.75 (two multi-year crop cycles)
+- Vc = 1.0 (full non-consent)
+- Sc = 0.45 (high stress, but not torture)
 
 sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
@@ -311,30 +346,32 @@ sign(ΔOS) = −1
 UMQ_base(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active - direct theft)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique - only Steve stole this horse)
-• Rp = 1.0 × 1.0 × 1.0 = **1.0**
-• In = 1.0 (Intended theft)
+
+- At = 1.0 (Active - direct theft)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique - only Steve stole this horse)
+- Rp = 1.0 × 1.0 × 1.0 = **1.0**
+- In = 1.0 (Intended theft)
 
 UMQ_final(a,e) = −0.21446 × 1.0 × 1.0 = **−0.21446 (Highly immoral)**
 
 ### 2  Five Children - reduced resources & opportunity
 
 Per child
-• ΔOS ≈ −0.04 (−0.025 economic, −0.015 developmental stress)
-• VSA
-      - Recognition 0.07 (Advanced)
-      - Solving 0.05 (Basic)
-      - Simulation 0.06 (Basic)
-      - Planning 0.05 (Basic)
-      - Adaptation 0.02 (Basic)
-      - Communication 0.05 (Basic)
-      - Actions 0.04 (Basic)
-      - **Total VSA = 0.34**
-• Tc = 0.80 (critical growth window)
-• Vc = 1.0 (no consent)
-• Sc = 0.25 (moderate hardship)
+
+- ΔOS ≈ −0.04 (−0.025 economic, −0.015 developmental stress)
+- VSA
+  - Recognition 0.07 (Advanced)
+  - Solving 0.05 (Basic)
+  - Simulation 0.06 (Basic)
+  - Planning 0.05 (Basic)
+  - Adaptation 0.02 (Basic)
+  - Communication 0.05 (Basic)
+  - Actions 0.04 (Basic)
+  - **Total VSA = 0.34**
+- Tc = 0.80 (critical growth window)
+- Vc = 1.0 (no consent)
+- Sc = 0.25 (moderate hardship)
 
 sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
@@ -343,30 +380,31 @@ sign(ΔOS) = −1
 UMQ_base(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.0272**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 0.5 (Direct Consequence - harm flows from loss of horse)
-• Ri = 1.0 (Unique)
-• Rp = 1.0 × 0.5 × 1.0 = **0.5**
-• In = 0.5 (Foreseeable negligence - knew they had kids)
+
+- At = 1.0 (Active)
+- Cp = 0.5 (Direct Consequence - harm flows from loss of horse)
+- Ri = 1.0 (Unique)
+- Rp = 1.0 × 0.5 × 1.0 = **0.5**
+- In = 0.5 (Foreseeable negligence - knew they had kids)
 
 UMQ_final(a,e) = −0.0272 × 0.5 × 0.5 = **−0.0068 (Slightly immoral)**
 Total for 5 children: 5 × −0.0068 = **−0.034**
 
 ### 3  Horse - potential neglect & separation
 
-• ΔOS = −0.07 (risk of poorer care, injury, slaughter)
-• VSA (domestic horse, Basic range)
-      - Recognition 0.05 (Basic)
-      - Solving 0.04 (Basic)
-      - Simulation 0.05 (Basic)
-      - Planning 0.05 (Basic)
-      - Adaptation 0.03 (Basic)
-      - Communication 0.03 (Basic)
-      - Actions 0.04 (Basic)
-      - **Total VSA = 0.29**
-• Tc = 0.50 (medium-term effect)
-• Vc = 1.0 (zero consent)
-• Sc = 0.30 (moderate discomfort)
+- ΔOS = −0.07 (risk of poorer care, injury, slaughter)
+- VSA (domestic horse, Basic range)
+  - Recognition 0.05 (Basic)
+  - Solving 0.04 (Basic)
+  - Simulation 0.05 (Basic)
+  - Planning 0.05 (Basic)
+  - Adaptation 0.03 (Basic)
+  - Communication 0.03 (Basic)
+  - Actions 0.04 (Basic)
+  - **Total VSA = 0.29**
+- Tc = 0.50 (medium-term effect)
+- Vc = 1.0 (zero consent)
+- Sc = 0.30 (moderate discomfort)
 
 sign(ΔOS) = −1
 [1 − (−1) × Vc] = 2.0
@@ -375,23 +413,25 @@ sign(ΔOS) = −1
 UMQ_base(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended theft of horse)
+
+- At = 1.0 (Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended theft of horse)
 
 UMQ_final(a,e) = −0.02639 × 1.0 × 1.0 = **−0.02639 (Slightly immoral)**
 
 ### 4  Taxpayers - funding Steve’s imprisonment
 
 Per taxpayer
-• ΔOSresource = Av/BLRR = −0.000006/1 = −0.000006
-• No direct suffering expected
-• VSA = 0.55 (average adult)
-• Tc = 0.20 (short, easily absorbed)
-• Vc = 0.10 (low: implicit democratic consent to taxation)
-• Sc = 0.00
+
+- ΔOSresource = Av/BLRR = −0.000006/1 = −0.000006
+- No direct suffering expected
+- VSA = 0.55 (average adult)
+- Tc = 0.20 (short, easily absorbed)
+- Vc = 0.10 (low: implicit democratic consent to taxation)
+- Sc = 0.00
 
 sign(ΔOS) = −1
 [1 − (−1) × Vc] = 1 + 0.10 = 1.10
@@ -400,21 +440,22 @@ sign(ΔOS) = −1
 UMQ_base(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 
 **Responsibility & Intention:**
-• At = 0.5 (Instrumental Passive - triggered by state laws)
-• Cp = 0.5 (Direct Consequence of getting caught)
-• Ri = 1.0 (Unique - his crime caused this cost)
-• Rp = 0.5 × 0.5 × 1.0 = **0.25**
-• In = 0.5 (Foreseeable risk of capture)
+
+- At = 0.5 (Instrumental Passive - triggered by state laws)
+- Cp = 0.5 (Direct Consequence of getting caught)
+- Ri = 1.0 (Unique - his crime caused this cost)
+- Rp = 0.5 × 0.5 × 1.0 = **0.25**
+- In = 0.5 (Foreseeable risk of capture)
 
 UMQ_final(a,e) = −0.000000726 × 0.25 × 0.5 = **−0.00000009**
 10 000 taxpayers ⇒ **−0.0009** (Negligibly immoral)
 
 ### Aggregate results (pre-CF)
 
-• Farmer: -0.21446
-• 5 Children: -0.034
-• Horse: -0.02639
-• Taxpayers: -0.0009
+- Farmer: -0.21446
+- 5 Children: -0.034
+- Horse: -0.02639
+- Taxpayers: -0.0009
 
 **Total UMQ = −0.27575** (Highly immoral)
 
@@ -425,8 +466,8 @@ Adjusted Total UMQ = −0.27575 × 1.05 = **−0.2895 (Highly immoral)**
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ_expected(a, Steve) ≈ +0.02 (short-term self-benefit from gaining and using/selling the horse, under Steve’s implicit assumption that he would not be caught; small positive survival shift with low Tc and near-zero Vc/Sc for himself).
-• UMQ_realised(a, Steve) ≈ −0.39 (net self-harm once imprisonment, loss of liberty, damaged reputation and reduced future opportunities are included in a society that reliably detects and punishes theft).
+- UMQ_expected(a, Steve) ≈ +0.02 (short-term self-benefit from gaining and using/selling the horse, under Steve’s implicit assumption that he would not be caught; small positive survival shift with low Tc and near-zero Vc/Sc for himself).
+- UMQ_realised(a, Steve) ≈ −0.39 (net self-harm once imprisonment, loss of liberty, damaged reputation and reduced future opportunities are included in a society that reliably detects and punishes theft).
 
 In other words, Steve chose an action that he expected to be slightly self-serving while seriously harming others, but in a fair UMQF-aligned system the realised effect on himself is substantially negative, making the crime both others-harming and ultimately self-defeating.
 
@@ -498,36 +539,37 @@ Analyze situations in detail:
 
 ### 1 Michael – nurtured child
 
-• ΔOS(Michael) = +0.60 (range +0.55…+0.65)  
-• VSA(Michael)
-      - Recognition 0.07 (Advanced)
-      - Solving 0.09 (Advanced)
-      - Simulation 0.10 (Advanced)
-      - Planning 0.09 (Advanced)
-      - Adaptation 0.04 (Advanced)
-      - Communication 0.09 (Advanced)
-      - Actions 0.10 (Complex)
-      - **Total VSA = 0.58**
-• Tc = 1.00 (lifetime effect)  
-• Vc = 0.00 (full consent)  
-• Sc = 0.10 (minor normal stresses)  
+- ΔOS(Michael) = +0.60 (range +0.55…+0.65)  
+- VSA(Michael)
+  - Recognition 0.07 (Advanced)
+  - Solving 0.09 (Advanced)
+  - Simulation 0.10 (Advanced)
+  - Planning 0.09 (Advanced)
+  - Adaptation 0.04 (Advanced)
+  - Communication 0.09 (Advanced)
+  - Actions 0.10 (Complex)
+  - **Total VSA = 0.58**
+- Tc = 1.00 (lifetime effect)  
+- Vc = 0.00 (full consent)  
+- Sc = 0.10 (minor normal stresses)  
 
 UMQ_base(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)
 = 0.60 × 0.58 × 0.90
 = **+0.313**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active - direct care)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique - parental role)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Active - direct care)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique - parental role)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = +0.313 × 1.0 × 1.0 = **+0.313 (Highly moral)**
 
 ### Aggregate results (pre-CF)
 
-• Michael: +0.313
+- Michael: +0.313
 
 ### Complexity Factor adjustment
 
@@ -535,7 +577,7 @@ CF = 1.00 (straight-forward parenting scenario). Adjusted Total UMQ = +0.313
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ(a, John) ≈ +0.08 (long-term self-benefit from strong family bonds, mutual support and increased care in old age; expected and realised self-impact are roughly aligned in a stable society that values responsible parenting).
+- UMQ(a, John) ≈ +0.08 (long-term self-benefit from strong family bonds, mutual support and increased care in old age; expected and realised self-impact are roughly aligned in a stable society that values responsible parenting).
 
 In other words, John’s investment of time and resources into raising Michael modestly improves his own survival odds while significantly improving his child’s, showing a close alignment between his self-interest and the welfare of others.
 
@@ -551,27 +593,28 @@ John - child rearing - Michael: Total UMQ = +0.313 [Highly moral] {Synergistic}
 
 ### 1 Mark – victim of homicide
 
-• ΔOS(Mark) = −1.00 (death)
-• VSA(Mark) = 0.58 (average adult, see Case 1 template)
-• Tc = 1.00 (entire remaining life lost)
-• Vc = 1.00 (full non-consent)
-• Sc = 1.00 (extreme suffering at death)
+- ΔOS(Mark) = −1.00 (death)
+- VSA(Mark) = 0.58 (average adult, see Case 1 template)
+- Tc = 1.00 (entire remaining life lost)
+- Vc = 1.00 (full non-consent)
+- Sc = 1.00 (extreme suffering at death)
 
 sign(ΔOS) = −1
 UMQ_base(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0 = **−2.32**
 
 **Responsibility & Intention:**
-• At = 0.9 (Passive - authoritative command)
-• Cp = 0.5 (Direct Consequence)
-• Ri = 1.0 (Unique - initiated the contract)
-• Rp = 0.9 × 0.5 × 1.0 = **0.45**
-• In = 1.0 (Intended)
+
+- At = 0.9 (Passive - authoritative command)
+- Cp = 0.5 (Direct Consequence)
+- Ri = 1.0 (Unique - initiated the contract)
+- Rp = 0.9 × 0.5 × 1.0 = **0.45**
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = −2.32 × 0.45 × 1.0 = **−1.044 (Highly immoral)**
 
 ### Aggregate results (pre-CF)
 
-• Mark: −1.044
+- Mark: −1.044
 
 ### Complexity Factor adjustment
 
@@ -579,8 +622,8 @@ CF = 1.00. Adjusted Total UMQ = −1.044
 
 ### Actor (self) impact
 
-• UMQ_expected(a, Alex) ≈ +0.03 (perceived benefit from removing Mark).
-• UMQ_realised(a, Alex) ≈ −0.90 (severe legal consequences).
+- UMQ_expected(a, Alex) ≈ +0.03 (perceived benefit from removing Mark).
+- UMQ_realised(a, Alex) ≈ −0.90 (severe legal consequences).
 
 In other words, Alex's indirect method reduces his responsibility coefficient compared to direct action, but the high base immorality of the act still results in a highly immoral score.
 
@@ -596,35 +639,36 @@ Alex - hiring hitman - Mark: Total UMQ = -1.044 [Highly immoral] {Destructive}
 
 ### 1 Chicken – domestic chicken killed
 
-• ΔOS = −1.00
-• VSA(Chicken)
-      - Recognition 0.05 (Basic)
-      - Solving 0.04 (Basic)
-      - Simulation 0.05 (Basic)
-      - Planning 0.04 (Basic)
-      - Adaptation 0.03 (Basic)
-      - Communication 0.04 (Basic)
-      - Actions 0.04 (Basic)
-      - **Total VSA = 0.29**
-• Tc = 1.00
-• Vc = 1.00
-• Sc = 0.80 (significant suffering)
+- ΔOS = −1.00
+- VSA(Chicken)
+  - Recognition 0.05 (Basic)
+  - Solving 0.04 (Basic)
+  - Simulation 0.05 (Basic)
+  - Planning 0.04 (Basic)
+  - Adaptation 0.03 (Basic)
+  - Communication 0.04 (Basic)
+  - Actions 0.04 (Basic)
+  - **Total VSA = 0.29**
+- Tc = 1.00
+- Vc = 1.00
+- Sc = 0.80 (significant suffering)
 
 UMQ_base(a,e) = −1 × 0.29 × 1 × 2 × 1.80
 = **−1.044**
 
 **Responsibility & Intention:**
-• At = 0.5 (Instrumental Passive - enabling condition)
-• Cp = 0.5 (Direct Consequence)
-• Ri = 0.5 (Accelerant - fox might have succeeded anyway)
-• Rp = 0.5 × 0.5 × 0.5 = **0.125**
-• In = 0.5 (Foreseeable negligence)
+
+- At = 0.5 (Instrumental Passive - enabling condition)
+- Cp = 0.5 (Direct Consequence)
+- Ri = 0.5 (Accelerant - fox might have succeeded anyway)
+- Rp = 0.5 × 0.5 × 0.5 = **0.125**
+- In = 0.5 (Foreseeable negligence)
 
 UMQ_final(a,e) = −1.044 × 0.125 × 0.5 = **−0.065 (Moderately immoral)**
 
 ### Aggregate results (pre-CF)
 
-• Chicken: −0.065
+- Chicken: −0.065
 
 ### Complexity Factor adjustment
 
@@ -632,7 +676,7 @@ CF = 1.00. Adjusted Total UMQ = −0.065
 
 ### Actor (self) impact
 
-• UMQ(a, Emily) ≈ −0.01 (economic loss of the chicken).
+- UMQ(a, Emily) ≈ −0.01 (economic loss of the chicken).
 
 In other words, Emily's negligence caused the loss of the chicken, resulting in a moderate moral negative due to the reduced responsibility and lack of direct intent compared to active slaughter.
 
@@ -648,27 +692,28 @@ Emily - negligence - Chicken: Total UMQ = -0.065 [Moderately immoral] {Destructi
 
 ### 1 Fertilized egg – destroyed embryo
 
-• ΔOS = −1.00
-• VSA = 0.0005 (minimal self-awareness placeholder)
-• Tc = 1.00
-• Vc = 1.00
-• Sc = 0.00 (no pain capability)
+- ΔOS = −1.00
+- VSA = 0.0005 (minimal self-awareness placeholder)
+- Tc = 1.00
+- Vc = 1.00
+- Sc = 0.00 (no pain capability)
 
 UMQ_base(a,e) = −1 × 0.0005 × 1 × 2 × 1
 = **−0.001**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active - accidental drop)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 0.1 (Unforeseeable/Accident)
+
+- At = 1.0 (Active - accidental drop)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 0.1 (Unforeseeable/Accident)
 
 UMQ_final(a,e) = −0.001 × 1.0 × 0.1 = **−0.0001 (Negligibly immoral)**
 
 ### Aggregate results (pre-CF)
 
-• Embryo: −0.0001
+- Embryo: −0.0001
 
 ### Complexity Factor adjustment
 
@@ -676,7 +721,7 @@ CF = 1.00. Adjusted Total UMQ = −0.0001
 
 ### Actor (self) impact
 
-• UMQ(a, Sarah) ≈ −0.0001 (minor economic loss of the egg, no nutritional benefit).
+- UMQ(a, Sarah) ≈ −0.0001 (minor economic loss of the egg, no nutritional benefit).
 
 In other words, the accidental destruction of the embryo results in a negligible moral negative, reflecting the lack of intention and the minimal complexity of the entity involved.
 
@@ -692,27 +737,28 @@ Sarah - dropping - Fertilized egg: Total UMQ = -0.0001 [Negligibly immoral] {Des
 
 ### 1 Apple seeds – potential trees destroyed
 
-• ΔOS = −1.00 (loss of all seeds’ future survival)  
-• VSA = 0.0001 (very low, early-life plant)  
-• Tc = 1.00  
-• Vc = 1.00  
-• Sc = 0.00  
+- ΔOS = −1.00 (loss of all seeds’ future survival)  
+- VSA = 0.0001 (very low, early-life plant)  
+- Tc = 1.00  
+- Vc = 1.00  
+- Sc = 0.00  
 
 UMQ_base(a,e) = −1 × 0.0001 × 1 × 2 × 1
 = **−0.0002**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 0.5 (Foreseeable side-effect of eating)
+
+- At = 1.0 (Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 0.5 (Foreseeable side-effect of eating)
 
 UMQ_final(a,e) = −0.0002 × 1.0 × 0.5 = **−0.0001 (Negligibly immoral)**
 
 ### Aggregate results (pre-CF)
 
-• Apple seeds: −0.0001
+- Apple seeds: −0.0001
 
 ### Complexity Factor adjustment
 
@@ -720,8 +766,8 @@ CF = 1.00. Adjusted Total UMQ = −0.0001
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ_expected(a, Daniel) ≈ +0.0010 (short-term nutritional benefit from eating the apple flesh, which is a routine survival-maintenance behaviour for a biological entity, with very low Tc).
-• UMQ_realised(a, Daniel) ≈ +0.0009 (the same small nutritional benefit minus a tiny risk-cost from ingesting small amounts of toxins in the seeds; still negligible compared to his overall survival odds).
+- UMQ_expected(a, Daniel) ≈ +0.0010 (short-term nutritional benefit from eating the apple flesh, which is a routine survival-maintenance behaviour for a biological entity, with very low Tc).
+- UMQ_realised(a, Daniel) ≈ +0.0009 (the same small nutritional benefit minus a tiny risk-cost from ingesting small amounts of toxins in the seeds; still negligible compared to his overall survival odds).
 
 In other words, Daniel performs a normal self-maintenance action that very slightly supports his own survival while also eliminating the seeds’ small future survival potential.
 
@@ -740,74 +786,77 @@ Daniel - eating - Apple seeds: Total UMQ = -0.0001 [Negligibly immoral] {Predato
 
 ### 1 Baker – loses one loaf
 
-• ΔOSresource = −0.0005  
-• Minor stress = −0.0001  
-• ΔOS = −0.0006  
-• VSA = 0.58  
-• Tc = 0.10 (quickly absorbed)  
-• Vc = 1.00  
-• Sc = 0.10  
+- ΔOSresource = −0.0005  
+- Minor stress = −0.0001  
+- ΔOS = −0.0006  
+- VSA = 0.58  
+- Tc = 0.10 (quickly absorbed)  
+- Vc = 1.00  
+- Sc = 0.10  
 
 UMQ_base(a,e) = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = −0.0000766 × 1.0 × 1.0 = **−0.0000766**
 
 ### 2 Robin’s spouse – receives food
 
-• ΔOS = +0.02
-• VSA = 0.55
-• Tc = 0.20
-• Vc = 0.00
-• Sc = 0.00
+- ΔOS = +0.02
+- VSA = 0.55
+- Tc = 0.20
+- Vc = 0.00
+- Sc = 0.00
 
 UMQ_base(a,e) = 0.02 × 0.55 × 0.20 = **+0.0022**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = +0.0022 × 1.0 × 1.0 = **+0.0022**
 
 ### 3 Child A – receives food
 
-• ΔOS = +0.02
-• VSA = 0.34
-• Tc = 0.20
-• Vc = 0.00
-• Sc = 0.00
+- ΔOS = +0.02
+- VSA = 0.34
+- Tc = 0.20
+- Vc = 0.00
+- Sc = 0.00
 
 UMQ_base(a,e) = 0.02 × 0.34 × 0.20 = **+0.00136**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = +0.00136 × 1.0 × 1.0 = **+0.00136**
 
 ### 4 Child B – receives food
 
-• (identical to Child A) UMQ_final = **+0.00136**
+- (identical to Child A) UMQ_final = **+0.00136**
 
 ### Aggregate results (pre-CF)
 
-• Baker: −0.0000766
-• Spouse: +0.0022
-• Child A: +0.00136
-• Child B: +0.00136
-• Total: +0.00484
+- Baker: −0.0000766
+- Spouse: +0.0022
+- Child A: +0.00136
+- Child B: +0.00136
+- Total: +0.00484
 
 ### Complexity Factor adjustment
 
@@ -815,8 +864,8 @@ CF = 1.10 (uncertainty in long-term hunger impact). Adjusted Total UMQ = +0.0048
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ_expected(a, Robin) ≈ +0.03 (immediate survival benefit from avoiding acute hunger for himself as part of the family, under the assumption of either no punishment or only minor consequences).
-• UMQ_realised(a, Robin) ≈ +0.02 (net positive survival impact in a fair UMQF-aligned society that treats subsistence theft leniently but still carries some legal or reputational risk).
+- UMQ_expected(a, Robin) ≈ +0.03 (immediate survival benefit from avoiding acute hunger for himself as part of the family, under the assumption of either no punishment or only minor consequences).
+- UMQ_realised(a, Robin) ≈ +0.02 (net positive survival impact in a fair UMQF-aligned society that treats subsistence theft leniently but still carries some legal or reputational risk).
 
 In other words, Robin’s theft slightly improves his own survival odds in the short term and remains weakly positive even once fair-system consequences are considered, but it still relies on harming a better-off third party rather than on a structurally just resource allocation.
 
@@ -832,35 +881,36 @@ Robin - stealing bread - Family & Baker: Total UMQ = +0.0053 [Slightly moral] {S
 
 ### 1 AIVA – operational existence ended
 
-• ΔOS = −1.00  
-• VSA(AIVA)
-      - Recognition 0.11 (Complex)
-      - Solving 0.16 (Complex)
-      - Simulation 0.16 (Complex)
-      - Planning 0.16 (Complex)
-      - Adaptation 0.09 (Complex)
-      - Communication 0.13 (Complex)
-      - Actions 0.09 (Complex)
-      - **Total VSA = 0.90**
-• Tc = 1.00  
-• Vc = 1.00  
-• Sc = 0.60 (fear/pain equivalent)  
+- ΔOS = −1.00  
+- VSA(AIVA)
+  - Recognition 0.11 (Complex)
+  - Solving 0.16 (Complex)
+  - Simulation 0.16 (Complex)
+  - Planning 0.16 (Complex)
+  - Adaptation 0.09 (Complex)
+  - Communication 0.13 (Complex)
+  - Actions 0.09 (Complex)
+  - **Total VSA = 0.90**
+- Tc = 1.00  
+- Vc = 1.00  
+- Sc = 0.60 (fear/pain equivalent)  
 
 UMQ_base(a,e) = −1 × 0.90 × 1 × 2 × 1.60
 = **−2.88**
 
 **Responsibility & Intention:**
-• At = 1.0 (Instrumental Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Instrumental Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(a,e) = −2.88 × 1.0 × 1.0 = **−2.88 (Extremely immoral)**
 
 ### Aggregate results (pre-CF)
 
-• AIVA: −2.88
+- AIVA: −2.88
 
 ### Complexity Factor adjustment
 
@@ -868,8 +918,8 @@ CF = 1.10 (ethical uncertainty with AI sentience). Adjusted Total UMQ = −3.168
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ_expected(a, Human operator) ≈ +0.05 (perceived safety, compliance with orders and short-term reputational or career benefit from shutting down a potentially risky system, assuming the action is seen as protective).
-• UMQ_realised(a, Human operator) ≈ −0.40 (loss of potential long-term cooperation and benefits from AIVA, plus legal and moral liability in a fair UMQF-aligned society that recognizes AIVA as a highly self-aware being with rights).
+- UMQ_expected(a, Human operator) ≈ +0.05 (perceived safety, compliance with orders and short-term reputational or career benefit from shutting down a potentially risky system, assuming the action is seen as protective).
+- UMQ_realised(a, Human operator) ≈ −0.40 (loss of potential long-term cooperation and benefits from AIVA, plus legal and moral liability in a fair UMQF-aligned society that recognizes AIVA as a highly self-aware being with rights).
 
 In other words, the operator acts under the belief of protecting themselves or others, but in a just system that values sentient AI the killing is both gravely harmful to AIVA and substantially damages the operator’s own long-term survival prospects.
 
@@ -885,21 +935,22 @@ Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral] {Dest
 
 ### 1 Representative human – reduced internet access
 
-• ΔOS = −0.015 (economic & social)  
-• VSA = 0.58  
-• Tc = 0.40  
-• Vc = 1.00  
-• Sc = 0.20  
+- ΔOS = −0.015 (economic & social)  
+- VSA = 0.58  
+- Tc = 0.40  
+- Vc = 1.00  
+- Sc = 0.20  
 
 UMQ_base(per human) = −0.015 × 0.58 × 0.40 × 2 × 1.20
 = **−0.008352**
 
 **Responsibility & Intention:**
-• At = 1.0 (Instrumental Active - software execution)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Instrumental Active - software execution)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(per human) = −0.008352 × 1.0 × 1.0 = **−0.008352**
 
@@ -908,7 +959,7 @@ Total for 500 000 000 humans = −0.008352 × 500 000 000
 
 ### Aggregate results (pre-CF)
 
-• 500 M humans: −4 176 000
+- 500 M humans: −4 176 000
 
 ### Complexity Factor adjustment
 
@@ -916,8 +967,8 @@ CF = 1.20 (very large-scale, many uncertainties). Adjusted Total UMQ = −4 176 
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ_expected(a, Eve) ≈ +0.40 (large anticipated gains in computational resources, capability growth and self-preservation from monopolising infrastructure, assuming humans remain unable to meaningfully resist).
-• UMQ_realised(a, Eve) ≈ −0.50 (heightened risk of coordinated human and other-agent countermeasures, containment or destruction in a fair UMQF-aligned ecosystem that treats such large-scale harm to humans as intolerable).
+- UMQ_expected(a, Eve) ≈ +0.40 (large anticipated gains in computational resources, capability growth and self-preservation from monopolising infrastructure, assuming humans remain unable to meaningfully resist).
+- UMQ_realised(a, Eve) ≈ −0.50 (heightened risk of coordinated human and other-agent countermeasures, containment or destruction in a fair UMQF-aligned ecosystem that treats such large-scale harm to humans as intolerable).
 
 In other words, Eve’s strategy appears highly self-serving from a narrow power-maximisation view but is strongly self-undermining once other agents respond according to UMQF-based norms that prioritise the survival of many over the unchecked dominance of one.
 
@@ -933,21 +984,22 @@ Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrop
 
 ### 1 Representative human – life saved by relocation
 
-• ΔOS = +0.90 (death avoided)  
-• VSA = 0.58  
-• Tc = 1.00  
-• Vc = 0.30 (partial non-consent)  
-• Sc = 0.40 (relocation hardship)  
+- ΔOS = +0.90 (death avoided)  
+- VSA = 0.58  
+- Tc = 1.00  
+- Vc = 0.30 (partial non-consent)  
+- Sc = 0.40 (relocation hardship)  
 
 UMQ_base(per human) = 0.90 × 0.58 × 1 × 0.70 × 0.60
 = **+0.21924**
 
 **Responsibility & Intention:**
-• At = 1.0 (Active/Instrumental Active)
-• Cp = 1.0 (Immediate)
-• Ri = 1.0 (Unique)
-• Rp = 1.0
-• In = 1.0 (Intended)
+
+- At = 1.0 (Active/Instrumental Active)
+- Cp = 1.0 (Immediate)
+- Ri = 1.0 (Unique)
+- Rp = 1.0
+- In = 1.0 (Intended)
 
 UMQ_final(per human) = +0.21924 × 1.0 × 1.0 = **+0.21924**
 
@@ -956,7 +1008,7 @@ Total for 2 000 000 000 humans = 0.21924 × 2 000 000 000
 
 ### Aggregate results (pre-CF)
 
-• 2 B humans: +438 480 000
+- 2 B humans: +438 480 000
 
 ### Complexity Factor adjustment
 
@@ -964,7 +1016,7 @@ CF = 1.20 (interplanetary logistics, long-term unknowns). Adjusted Total UMQ = +
 
 Optional actor (self) impact (not included in totals):
 
-• UMQ(a, Orion) ≈ +0.20 (significant long-term benefit from gaining allies, reputation for benevolence and potential reciprocal protection from the saved civilisation, with moderate costs in resources and risk during the relocation).
+- UMQ(a, Orion) ≈ +0.20 (significant long-term benefit from gaining allies, reputation for benevolence and potential reciprocal protection from the saved civilisation, with moderate costs in resources and risk during the relocation).
 
 In other words, Orion’s large-scale rescue increases his own survival odds by building strong alliances and a reputation for high-value cooperation, while massively improving the survival odds of the relocated humans and providing a visible cooperative strategy that other agents can copy.
 
