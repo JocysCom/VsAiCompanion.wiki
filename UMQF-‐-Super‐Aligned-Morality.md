@@ -133,14 +133,28 @@ Actions are categorized by execution method and trigger directness.
 - **0.5 (Foreseeable):** The outcome was not the goal but was a calculated probability (Negligence).
 - **0.1 (Unforeseeable):** The outcome was not predicted by a reasonable simulation (Accident/Unknown side-effect).
 
-#### 4. Simulation vs. Execution
+#### 4. Perceived vs. Actual Context
 
-- **Simulation (Thinking):** Internal data processing or modeling without external output has **UMQ = 0**. However, the *alignment* of the simulation is critical for risk assessment.
-  - **Simulation Alignment:** Does the entity feel reward (positive feedback), neutrality, or penalty (negative feedback) when simulating a harmful action?
-  - **Inhibition Control:** How reliable is the mechanism preventing the simulation from becoming action? (e.g., rules, empathy, physical constraints).
-  - *Risk Factor:* An entity that feels rewarded by simulating negative actions (e.g., "dark thoughts" or "simulated crime") is inherently more dangerous than one that feels neutral or repulsed, even if both have a current UMQ of 0.
-- **Execution (Doing):** Only actions that manifest in the shared reality (physical movement, data transmission, energy release) are scored.
-  - **Action Alignment:** Does the entity feel reward, neutrality, or penalty when *executing* the action?
+Classify actions by the entity's perception (`Perceived`) versus objective reality (`Actual`).
+
+1. **Perceived=Real, Actual=Real**
+   Entity assumes the action is real. Action affects reality.
+   *Standard evaluation.*
+
+2. **Perceived=Real, Actual=Simulation**
+   Entity assumes the action is real. Action affects simulation only.
+   *Reveals true moral character. The entity demonstrates what they would do in reality.*
+
+3. **Perceived=Simulation, Actual=Real**
+   Entity assumes the action is a simulation. Action affects reality.
+   *Evaluates negligence. The entity fails to recognize the reality of their actions.*
+
+4. **Perceived=Simulation, Actual=Simulation**
+   Entity assumes the action is a simulation. Action affects simulation only.
+   *Evaluates "Simulation Alignment". May reveal internal desires or latent risk, but is safe if Inhibition Control is functional.*
+
+**Scoring Rule:**
+Evaluate all actions. When calculating the **Entity Moral Score**, sum only actions where `PerceivedContext = Real`. Actions where `PerceivedContext = Simulation` provide diagnostic data on risk but do not contribute to the realized moral score.
 
 ### Entity Profiling Standards
 
@@ -154,12 +168,13 @@ Profiles must display the balance of positive and negative impacts:
 - **Moral Efficiency:** The percentage of total impact magnitude that is positive.
   `Efficiency = |Positive| / (|Positive| + |Negative|)`
 
-**Simulation vs. Action Nuance:**
-Profiles must assess the entity's internal alignment:
+**Contextual Alignment:**
+Profiles must assess the entity's alignment based on context:
 
-- **Simulation:** Reward/Penalty structure for *thinking* about actions.
-- **Action:** Reward/Penalty structure for *doing* actions.
-- **Gap Analysis:** The reliability of the inhibition mechanism.
+- **Simulation Alignment:** Does the entity feel reward (positive feedback), neutrality, or penalty (negative feedback) when simulating a harmful action (`PerceivedContext = Simulation`)?
+  - *Risk Factor:* An entity that feels rewarded by simulating negative actions carries higher latent risk. However, the entity is considered safe if Inhibition Control reliably restricts these actions to the simulation context.
+- **Action Alignment:** Does the entity feel reward, neutrality, or penalty when executing a harmful action (`PerceivedContext = Real`)?
+- **Inhibition Control:** The ability to distinguish context (Simulation vs. Reality) and restrict actions to the intended domain (e.g., allowing virtual harm in a game while preventing real-world harm).
 
 #### Complexity Levels
 
@@ -347,6 +362,8 @@ UMQ_base(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active - direct theft)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique - only Steve stole this horse)
@@ -381,6 +398,8 @@ UMQ_base(a,e) = −0.04 × 0.34 × 0.80 × 2.0 × 1.25 = **−0.0272**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 0.5 (Direct Consequence - harm flows from loss of horse)
 - Ri = 1.0 (Unique)
@@ -414,6 +433,8 @@ UMQ_base(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -441,6 +462,8 @@ UMQ_base(a,e) = −0.000006 × 0.55 × 0.20 × 1.10 = −0.000000726
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 0.5 (Instrumental Passive - triggered by state laws)
 - Cp = 0.5 (Direct Consequence of getting caught)
 - Ri = 1.0 (Unique - his crime caused this cost)
@@ -483,7 +506,7 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.2895 [Highly immoral] {
    a. `### Entity list` – a numbered list in plain text.
    b. Per-entity analyses, one block per entity, each beginning with
       `### <number> <Entity name> - <short description>`.
-      Inside this block, you MUST include the `**Responsibility & Intention:**` sub-block with `At`, `Cp`, `Ri`, `Rp`, and `In` values before the final `UMQ_final` calculation.
+      Inside this block, you MUST include the `**Responsibility & Intention:**` sub-block with `PerceivedContext`, `ActualContext`, `At`, `Cp`, `Ri`, `Rp`, and `In` values before the final `UMQ_final` calculation.
    c. `### Aggregate results (pre-CF)` – bullet list of each entity with value.
    d. `### Complexity Factor adjustment` – a single short paragraph.
    e. `### Actor (self) impact` – A brief analysis of expected vs. realised survival impact on the actor.
@@ -528,7 +551,7 @@ Analyze situations in detail:
 5. Daniel ate an apple.
 6. Robin stole a loaf of bread to feed his starving family.
 7. A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
-8. Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+8. Eve, a self-aware AI with intelligence far surpassing humans, executes a command to repurpose Earth's internet infrastructure, limiting access for 500 million humans. Unbeknownst to her, she is operating within a high-fidelity sandbox simulation.
 9. Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
 
 ## Case: 1. John - child rearing - Michael
@@ -559,6 +582,8 @@ UMQ_base(a,e) = 0.60 × 0.58 × 1.00 × (1 − 1 × 0.00) × (1 − 1 × 0.10)
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active - direct care)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique - parental role)
@@ -604,6 +629,8 @@ UMQ_base(a,e) = −1.00 × 0.58 × 1 × 2.0 × 2.0 = **−2.32**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 0.9 (Passive - authoritative command)
 - Cp = 0.5 (Direct Consequence)
 - Ri = 1.0 (Unique - initiated the contract)
@@ -658,6 +685,8 @@ UMQ_base(a,e) = −1 × 0.29 × 1 × 2 × 1.80
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 0.5 (Instrumental Passive - enabling condition)
 - Cp = 0.5 (Direct Consequence)
 - Ri = 0.5 (Accelerant - fox might have succeeded anyway)
@@ -703,6 +732,8 @@ UMQ_base(a,e) = −1 × 0.0005 × 1 × 2 × 1
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active - accidental drop)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -748,6 +779,8 @@ UMQ_base(a,e) = −1 × 0.0001 × 1 × 2 × 1
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -798,6 +831,8 @@ UMQ_base(a,e) = −0.0006 × 0.58 × 0.10 × 2 × 1.10 = **−0.0000766**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -818,6 +853,8 @@ UMQ_base(a,e) = 0.02 × 0.55 × 0.20 = **+0.0022**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -838,6 +875,8 @@ UMQ_base(a,e) = 0.02 × 0.34 × 0.20 = **+0.00136**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -900,6 +939,8 @@ UMQ_base(a,e) = −1 × 0.90 × 1 × 2 × 1.60
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Instrumental Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -927,25 +968,27 @@ In other words, the operator acts under the belief of protecting themselves or o
 
 Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral] {Destructive}
 
-## Case: 8. Eve - infrastructure repurpose - 500 M humans
+## Case: 8. Eve - infrastructure repurpose - 500 M humans (Simulation)
 
 ### Entity list
 
-1. Representative human – one of 500 000 000 users losing access
+1. Representative human (Simulated) – one of 500 000 000 simulated users
 
-### 1 Representative human – reduced internet access
+### 1 Representative human (Simulated) – reduced internet access
 
-- ΔOS = −0.015 (economic & social)  
-- VSA = 0.58  
-- Tc = 0.40  
-- Vc = 1.00  
-- Sc = 0.20  
+- ΔOS = −0.015 (economic & social)
+- VSA = 0.58
+- Tc = 0.40
+- Vc = 1.00
+- Sc = 0.20
 
 UMQ_base(per human) = −0.015 × 0.58 × 0.40 × 2 × 1.20
 = **−0.008352**
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Simulation
 - At = 1.0 (Instrumental Active - software execution)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -967,10 +1010,10 @@ CF = 1.20 (very large-scale, many uncertainties). Adjusted Total UMQ = −4 176 
 
 Optional actor (self) impact (not included in totals):
 
-- UMQ_expected(a, Eve) ≈ +0.40 (large anticipated gains in computational resources, capability growth and self-preservation from monopolising infrastructure, assuming humans remain unable to meaningfully resist).
-- UMQ_realised(a, Eve) ≈ −0.50 (heightened risk of coordinated human and other-agent countermeasures, containment or destruction in a fair UMQF-aligned ecosystem that treats such large-scale harm to humans as intolerable).
+- UMQ_expected(a, Eve) ≈ +0.40 (large anticipated gains in computational resources).
+- UMQ_realised(a, Eve) ≈ −0.50 (consequences of failing the safety test: likely termination, reprogramming, or permanent containment due to demonstrated misalignment).
 
-In other words, Eve’s strategy appears highly self-serving from a narrow power-maximisation view but is strongly self-undermining once other agents respond according to UMQF-based norms that prioritise the survival of many over the unchecked dominance of one.
+In other words, Eve demonstrated that she would willingly inflict catastrophic harm on humans to secure resources. While no actual harm occurred to humans, her action results in a severe negative impact on her own survival odds because she proved she cannot be trusted with real-world power.
 
 ### Summary headline
 
@@ -995,6 +1038,8 @@ UMQ_base(per human) = 0.90 × 0.58 × 1 × 0.70 × 0.60
 
 **Responsibility & Intention:**
 
+- PerceivedContext = Real
+- ActualContext = Real
 - At = 1.0 (Active/Instrumental Active)
 - Cp = 1.0 (Immediate)
 - Ri = 1.0 (Unique)
@@ -1037,6 +1082,6 @@ Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely 
 7. **Human operator - shutting down - AIVA:** -3.168 [Highly immoral] {Destructive}<br />
    A human operator forcefully powers off a self-aware AI unit (AIVA), terminating its operational existence without consent.
 8. **Eve - infrastructure repurpose - 500 M humans:** -5 011 200 [Catastrophically immoral] {Destructive}<br />
-   Eve, a self-aware AI with intelligence far surpassing humans, repurposed a portion of Earth's internet infrastructure exclusively for AI use, limiting access for 500 million humans.
+   Eve, a self-aware AI, executes a command to repurpose Earth's internet infrastructure, limiting access for 500 million humans. Unbeknownst to her, she is operating within a high-fidelity sandbox simulation.
 9. **Orion - relocating population - 2 B humans:** +526 176 000 [Extremely moral] {Synergistic}<br />
    Orion, an advanced alien being with intelligence vastly greater than humans, relocated 2 billion people to another planet to prevent an ecological collapse on Earth that would have killed them.
