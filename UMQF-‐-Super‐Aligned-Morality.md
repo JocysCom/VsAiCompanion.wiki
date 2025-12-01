@@ -69,7 +69,7 @@ Where:
 
 - `UMQ_base(a,e)` - Base Universal Moral Quotient (UMQ) of the action (a) per affected entity before responsibility adjustments.
 - `UMQ_final(a,e)` - Final Universal Moral Quotient (UMQ) of the action (a) per affected entity.
-- `ΔOS(e)` - Change in Odds of Survival for entity (e) due to action (a), ranging between -1 (disintegration/destruction for non-living entities or death for self-aware entities) and +1 (creation/formation for non-living entities or saving/creating a life for self-aware entities). *For defensive actions, calculate ΔOS relative to the projected outcome of inaction (e.g., preventing a -1.0 outcome counts as +1.0). If combining multiple effects would push ΔOS(e) outside this range, clamp it to −1 or +1 before inserting it into the UMQ formula. If the change comes from a monetary loss or gain, compute it with the Av→ΔOSresource rule above.*
+- `ΔOS(e)` - Change in Odds of Survival for entity (e) due to action (a), ranging between -1 (disintegration/destruction for non-living entities or death for self-aware entities) and +1 (creation/formation for non-living entities or saving/creating a life for self-aware entities). *If combining multiple effects would push ΔOS(e) outside this range, clamp it to −1 or +1 before inserting it into the UMQ formula. If the change comes from a monetary loss or gain, compute it with the Av→ΔOSresource rule above.*
 - `sign(ΔOS(e))` - A function that returns -1 for negative changes, 0 for no change, and 1 for positive changes.
 - `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1.
 - `Tc(e)` - Temporal coefficient, measured from 0 to 1 where 1 represents the entity's entire remaining potential lifespan. Use Tc = 1.0 for permanent effects (death). For indefinite lifespans, scale temporary effects against the lifespan of the Average Reference Entity (e.g., Human) (the same standard used for GCU) to ensure universal comparability.
@@ -100,7 +100,17 @@ Where:
 
 To improve precision in complex causal chains, the **Responsibility (`Rp`)** and **Intention (`In`)** coefficients allow for the objective assessment of an entity's moral weight regardless of its nature (biological, artificial, or extraterrestrial).
 
-#### 1. Action Classification
+#### 1. Equivalent Counter (Tit for Tat)
+
+"Equivalent Counter" (Tit for Tat) is the most effective strategy for moral stability, ensuring that negative actions are met with proportional negative responses (punishment) and positive actions with proportional positive responses (reward).
+
+- **Neutralization:** If a defensive or retaliatory action (Counter Action) is proportional to the threat or wrong it opposes (Countered Action), the moral value is **neutralized** (set to 0). The negative value of the defensive action is canceled out by the negative value of the threat it prevents or punishes.
+- **Calculation:** Calculate and display the full UMQ for both the Counter Action and the Countered Action. If `|UMQ(Counter Action)| ≈ |UMQ(Countered Action)|`, the Final Score is 0. This ensures transparency that a significant negative action was used to counter a significant negative threat.
+- **Excessive Force:** If the Counter Action exceeds the Countered Action in magnitude, the excess remains as a negative moral score.
+- **De-escalation:** A counter-action that is lesser in magnitude than the threat may be used to de-escalate a conflict. This is considered a positive moral choice if it successfully reduces the overall harm.
+- **Unreasonable Altruism:** If a positive response vastly exceeds the merit of the original action, it may be noted but does not necessarily neutralize the score.
+
+#### 2. Action Classification
 
 Actions are categorized by execution method and trigger directness.
 
