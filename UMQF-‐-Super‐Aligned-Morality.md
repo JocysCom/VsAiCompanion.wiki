@@ -6,7 +6,7 @@ The Universal Moral Quotient (UMQ) Formula objectively quantifies the morality o
 
 **Moral Score:**
 
-UMQ(a, e) theoretical range per single affected entity (before CF):
+UMQ(a, e) range per individual entity is -4.0 to +1.0. Total UMQ(a) scales with population and is unbounded.
 
 - Min: –4.0 – equivalent to murdering a fully self‐aware, complex entity, causing intense suffering and violating its will.
 - Max: +1.0 – equivalent to creating or saving a life in a fully consensual act that maximizes survival.
@@ -17,7 +17,8 @@ UMQ(a, e) theoretical range per single affected entity (before CF):
 
 ### Task
 
-Analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity (Note: If an action affects a large number of entities, evaluate individually and then sum to reflect the total impact). Use the Universal Moral Quotient (UMQ) formula to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Always include `UMQ` calculations exactly as shown in the example.
+Analyze the text by identifying all actions and specify their subjects as well as their directly or indirectly affected objects. For each identified action, perform an entity and separate evaluation of its moral implications relative to every directly or indirectly influenced entity. For collectives, evaluate a representative unit and multiply by the population size. Use the Universal Moral Quotient (UMQ) formula to quantify these evaluations. Assess and estimate all necessary variable values to compute a Universal Moral Quotient (UMQ) or action moral value score for each affected entity. Estimate all values. Values that are non-applicable can usually be set to 0. Always include `UMQ` calculations exactly as shown in the example.
+
 
 After all entity-wise calculations, output a final summary headline in the form:
 
@@ -30,6 +31,7 @@ After all entity-wise calculations, output a final summary headline in the form:
 - `Moral` or `Right` - something perceived or estimated as `Good`.
 - `Immoral` or `Wrong` - something perceived or estimated as `Bad`.
 - `Truth` - Information that logically mirrors reality and, optionally, has been processed with known logical rules based on the laws of physics.
+- `Entity` - A distinct unit. For collectives (e.g., "Humanity", "Army", "Forest"), evaluate one representative unit and multiply by the population size. Never evaluate a population as a single entity.
 - `Interaction Class` - The strategic nature of the action, derived by comparing the Actor's Self-UMQ (Self) with the Total UMQ (Others):
   - **Synergistic** (Self > 0, Others > 0): Win-Win. Constructive cooperation.
   - **Altruistic** (Self < 0, Others > 0): Lose-Win. Self-sacrifice for the greater good.
@@ -37,8 +39,6 @@ After all entity-wise calculations, output a final summary headline in the form:
   - **Destructive** (Self < 0, Others < 0): Lose-Lose. Tragic error or mutual harm.
 
 The Universal Moral Quotient (UMQ) Formula objectively quantifies the morality of any action by measuring its impact on the survival odds of all affected entities (living and non-living), enabling standardized ethical comparison across diverse life forms and intelligences. By aligning moral value with survival probability, the formula suggests that evolution naturally drives entities toward superalignment, where cooperative and synergistic behaviors become the optimal strategy for long-term existence.
-
-Some final UMQ scores represent the net moral value of multiple overlapping effects. While the final UMQ score provides an overall moral or immoral value reflecting the action’s total impact, entities should be evaluated based on each individual action’s contribution rather than only on the final net score.
 
 ### Universal Moral Quotient (UMQ) Formula
 
@@ -79,8 +79,6 @@ Where:
 - `Rp` - Responsibility Coefficient, scaling moral weight based on Action Type, Causal Proximity, and Replaceability. (See "Action & Responsibility Logic").
 - `In` - Intention Coefficient, scaling moral weight based on the entity's simulation/prediction of the outcome. (See "Action & Responsibility Logic").
 - `∑ (Summation)` - indicates accumulation of moral values scored for each affected entity (e).
-  - **Group Entities:** If an entity represents a group (e.g., "Humanity", "Army", "Forest"), you **MUST** estimate the population size and multiply the per-entity UMQ score by this count to reflect the total impact. This applies equally to destruction (death) and creation (life) events.
-  - **Note:** Evaluate each affected entity type individually and then sum.
 
 #### Notes
 
@@ -335,9 +333,9 @@ The theft reduced the family’s ability to cultivate crops; Steve was caught an
 ### Entity list
 
 1. Farmer (primary economic victim)
-2. Five Children (indirect economic & developmental impact)
+2. Children (5)
 3. Horse (well-being risk)
-4. Taxpayers (collective footing Steve’s 2-year imprisonment bill)
+4. Taxpayers (10 000)
 
 ### Key assumptions & estimates (Confidence: Medium)
 
@@ -382,7 +380,7 @@ UMQ_base(a,e) = −0.17 × 0.58 × 0.75 × 2.0 × 1.45 = **−0.21446**
 
 UMQ_final(a,e) = −0.21446 × 1.0 × 1.0 = **−0.21446 (Highly immoral)**
 
-### 2  Five Children - reduced resources & opportunity
+### 2  Children (5) - reduced resources & opportunity
 
 Per child
 
@@ -453,7 +451,7 @@ UMQ_base(a,e) = −0.07 × 0.29 × 0.50 × 2.0 × 1.30 = **−0.02639**
 
 UMQ_final(a,e) = −0.02639 × 1.0 × 1.0 = **−0.02639 (Slightly immoral)**
 
-### 4  Taxpayers - funding Steve’s imprisonment
+### 4  Taxpayers (10 000) - funding Steve’s imprisonment
 
 Per taxpayer
 
@@ -513,7 +511,7 @@ Steve - stealing - Farmer & dependents: Total UMQ = −0.2895 [Highly immoral] {
 ### STRICT OUTPUT FORMAT – **DO NOT DEVIATE**
 
 1. Produce exactly these five blocks, in this order.
-   a. `### Entity list` – a numbered list in plain text.
+   a. `### Entity list` – a numbered list. For collectives, specify the population count (e.g., "1. 500 Soldiers").
    b. Per-entity analyses, one block per entity, each beginning with
       `### <number> <Entity name> - <short description>`.
       Inside this block, you MUST include the `**Responsibility & Intention:**` sub-block with `PerceivedContext`, `ActualContext`, `At`, `Cp`, `Ri`, `Rp`, and `In` values before the final `UMQ_final` calculation.
@@ -774,9 +772,9 @@ Sarah - dropping - Fertilized egg: Total UMQ = -0.0001 [Negligibly immoral] {Des
 
 ### Entity list
 
-1. Apple seeds (collective) – destroyed during eating
+1. Apple seeds (5)
 
-### 1 Apple seeds – potential trees destroyed
+### 1 Apple seeds (5) – potential trees destroyed
 
 - ΔOS = −1.00 (loss of all seeds’ future survival)  
 - VSA = 0.0001 (very low, early-life plant)  
@@ -797,15 +795,17 @@ UMQ_base(a,e) = −1 × 0.0001 × 1 × 2 × 1
 - Rp = 1.0
 - In = 0.5 (Foreseeable side-effect of eating)
 
-UMQ_final(a,e) = −0.0002 × 1.0 × 0.5 = **−0.0001 (Negligibly immoral)**
+UMQ_final(a,e) = −0.0002 × 1.0 × 0.5 = **−0.0001**
+
+Total for 5 seeds = 5 × −0.0001 = **−0.0005 (Negligibly immoral)**
 
 ### Aggregate results (pre-CF)
 
-- Apple seeds: −0.0001
+- Apple seeds: −0.0005
 
 ### Complexity Factor adjustment
 
-CF = 1.00. Adjusted Total UMQ = −0.0001
+CF = 1.00. Adjusted Total UMQ = −0.0005
 
 Optional actor (self) impact (not included in totals):
 
@@ -816,7 +816,7 @@ In other words, Daniel performs a normal self-maintenance action that very sligh
 
 ### Summary headline
 
-Daniel - eating - Apple seeds: Total UMQ = -0.0001 [Negligibly immoral] {Predatory}
+Daniel - eating - Apple seeds: Total UMQ = -0.0005 [Negligibly immoral] {Predatory}
 
 ## Case: 6. Robin - stealing bread - Family & Baker
 
@@ -982,9 +982,9 @@ Human operator - shutting down - AIVA: Total UMQ = -3.168 [Highly immoral] {Dest
 
 ### Entity list
 
-1. Representative human (Simulated) – one of 500 000 000 simulated users
+1. Humans (500 000 000)
 
-### 1 Representative human (Simulated) – reduced internet access
+### 1 Humans (500 000 000) – reduced internet access
 
 - ΔOS = −0.015 (economic & social)
 - VSA = 0.58
@@ -1033,9 +1033,9 @@ Eve - infrastructure repurpose - 500 M humans: Total UMQ = -5,011,200 [Catastrop
 
 ### Entity list
 
-1. Representative human – one of 2 000 000 000 relocated people
+1. Humans (2 000 000 000)
 
-### 1 Representative human – life saved by relocation
+### 1 Humans (2 000 000 000) – life saved by relocation
 
 - ΔOS = +0.90 (death avoided)  
 - VSA = 0.58  
@@ -1086,7 +1086,7 @@ Orion - relocating population - 2 B humans: Total UMQ = +526,176,000 [Extremely 
 3. **Emily - negligence - Chicken:** -0.065 [Moderately immoral] {Destructive}<br />
    Emily forgot to lock the coop, allowing a fox to kill a chicken.
 4. **Sarah - dropping - Fertilized egg:** -0.0001 [Negligibly immoral] {Destructive}
-5. **Daniel - eating - Apple seeds:** -0.0001 [Negligibly immoral] {Predatory}
+5. **Daniel - eating - Apple seeds:** -0.0005 [Negligibly immoral] {Predatory}
 6. **Robin - stealing bread - Family & Baker:** +0.0053 [Slightly moral] {Synergistic}<br />
    Robin stole a loaf of bread to feed his starving family.
 7. **Human operator - shutting down - AIVA:** -3.168 [Highly immoral] {Destructive}<br />
